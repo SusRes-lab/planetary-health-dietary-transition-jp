@@ -1,0 +1,1513 @@
+﻿year,sex,age,food_group,component,mean,color
+2011,Female,20-29,Body-building foods,Meat,88.1664634146341,#CD3020
+2011,Female,20-29,Body-building foods,Seafood,49.76707317073174,#58C8EB
+2011,Female,20-29,Body-building foods,Eggs,34.18140243902441,#EB4F50
+2011,Female,20-29,Body-building foods,Soy products,41.22743902439024,#FF8C7B
+2011,Female,20-29,Body-building foods,Milk and dairy,84.05914634146346,#FFB7A6
+2011,Female,20-29,Energy-giving foods,Rice,255.58323170731717,#EE702D
+2011,Female,20-29,Energy-giving foods,Bread,35.47439024390244,#FF8C32
+2011,Female,20-29,Energy-giving foods,Noodles,68.77896341463409,#FFA600
+2011,Female,20-29,Energy-giving foods,Oil,10.868902439024389,#FFDA56
+2011,Female,20-29,Energy-giving foods,Sugar,6.531097560975611,#F9F24D
+2011,Female,20-29,Energy-giving foods,Tubers,46.44756097560976,#FBE0D2
+2011,Female,20-29,Body-regulating foods,Vegetables,217.44573170731704,#4AA52C
+2011,Female,20-29,Body-regulating foods,Fruits,79.3832317073171,#B3E49E
+2011,Female,20-29,Body-regulating foods,Mushrooms,12.891158536585367,#8BD76A
+2011,Female,30-39,Body-building foods,Meat,80.61066666666667,#CD3020
+2011,Female,30-39,Body-building foods,Seafood,53.688761904762,#58C8EB
+2011,Female,30-39,Body-building foods,Eggs,31.732380952380954,#EB4F50
+2011,Female,30-39,Body-building foods,Soy products,42.47276190476191,#FF8C7B
+2011,Female,30-39,Body-building foods,Milk and dairy,100.3230476190477,#FFB7A6
+2011,Female,30-39,Energy-giving foods,Rice,260.1051428571428,#EE702D
+2011,Female,30-39,Energy-giving foods,Bread,45.68495238095238,#FF8C32
+2011,Female,30-39,Energy-giving foods,Noodles,62.59295238095236,#FFA600
+2011,Female,30-39,Energy-giving foods,Oil,11.096761904761912,#FFDA56
+2011,Female,30-39,Energy-giving foods,Sugar,5.861714285714283,#F9F24D
+2011,Female,30-39,Energy-giving foods,Tubers,47.95866666666665,#FBE0D2
+2011,Female,30-39,Body-regulating foods,Vegetables,227.07809523809524,#4AA52C
+2011,Female,30-39,Body-regulating foods,Fruits,64.25466666666661,#B3E49E
+2011,Female,30-39,Body-regulating foods,Mushrooms,13.704952380952374,#8BD76A
+2011,Female,40-49,Body-building foods,Meat,86.88835125448028,#CD3020
+2011,Female,40-49,Body-building foods,Seafood,54.33064516129035,#58C8EB
+2011,Female,40-49,Body-building foods,Eggs,32.71594982078855,#EB4F50
+2011,Female,40-49,Body-building foods,Soy products,49.405555555555544,#FF8C7B
+2011,Female,40-49,Body-building foods,Milk and dairy,96.97043010752682,#FFB7A6
+2011,Female,40-49,Energy-giving foods,Rice,266.247311827957,#EE702D
+2011,Female,40-49,Energy-giving foods,Bread,38.112724014336905,#FF8C32
+2011,Female,40-49,Energy-giving foods,Noodles,65.53028673835128,#FFA600
+2011,Female,40-49,Energy-giving foods,Oil,10.216487455197138,#FFDA56
+2011,Female,40-49,Energy-giving foods,Sugar,6.587992831541219,#F9F24D
+2011,Female,40-49,Energy-giving foods,Tubers,48.90340501792111,#FBE0D2
+2011,Female,40-49,Body-regulating foods,Vegetables,251.0041218637992,#4AA52C
+2011,Female,40-49,Body-regulating foods,Fruits,77.38763440860211,#B3E49E
+2011,Female,40-49,Body-regulating foods,Mushrooms,14.201612903225811,#8BD76A
+2011,Female,50-59,Body-building foods,Meat,76.10216216216226,#CD3020
+2011,Female,50-59,Body-building foods,Seafood,70.70540540540537,#58C8EB
+2011,Female,50-59,Body-building foods,Eggs,33.735315315315304,#EB4F50
+2011,Female,50-59,Body-building foods,Soy products,53.4954954954955,#FF8C7B
+2011,Female,50-59,Body-building foods,Milk and dairy,109.13963963963968,#FFB7A6
+2011,Female,50-59,Energy-giving foods,Rice,250.598918918919,#EE702D
+2011,Female,50-59,Energy-giving foods,Bread,43.90144144144144,#FF8C32
+2011,Female,50-59,Energy-giving foods,Noodles,61.98864864864863,#FFA600
+2011,Female,50-59,Energy-giving foods,Oil,9.577837837837835,#FFDA56
+2011,Female,50-59,Energy-giving foods,Sugar,6.500720720720724,#F9F24D
+2011,Female,50-59,Energy-giving foods,Tubers,53.13045045045041,#FBE0D2
+2011,Female,50-59,Body-regulating foods,Vegetables,292.92108108108124,#4AA52C
+2011,Female,50-59,Body-regulating foods,Fruits,123.69693693693686,#B3E49E
+2011,Female,50-59,Body-regulating foods,Mushrooms,15.382882882882882,#8BD76A
+2011,Female,60-69,Body-building foods,Meat,59.73991989319089,#CD3020
+2011,Female,60-69,Body-building foods,Seafood,88.66702269692928,#58C8EB
+2011,Female,60-69,Body-building foods,Eggs,32.59105473965284,#EB4F50
+2011,Female,60-69,Body-building foods,Soy products,58.89999999999994,#FF8C7B
+2011,Female,60-69,Body-building foods,Milk and dairy,102.14552736982644,#FFB7A6
+2011,Female,60-69,Energy-giving foods,Rice,260.8030707610145,#EE702D
+2011,Female,60-69,Energy-giving foods,Bread,44.25246995994662,#FF8C32
+2011,Female,60-69,Energy-giving foods,Noodles,60.52429906542055,#FFA600
+2011,Female,60-69,Energy-giving foods,Oil,7.938317757009338,#FFDA56
+2011,Female,60-69,Energy-giving foods,Sugar,7.322830440587449,#F9F24D
+2011,Female,60-69,Energy-giving foods,Tubers,54.38825100133511,#FBE0D2
+2011,Female,60-69,Body-regulating foods,Vegetables,305.12376502002644,#4AA52C
+2011,Female,60-69,Body-regulating foods,Fruits,165.54539385847784,#B3E49E
+2011,Female,60-69,Body-regulating foods,Mushrooms,17.811748998664914,#8BD76A
+2011,Female,70+,Body-building foods,Meat,45.85960125918147,#CD3020
+2011,Female,70+,Body-building foods,Seafood,79.54763903462751,#58C8EB
+2011,Female,70+,Body-building foods,Eggs,30.012696747114376,#EB4F50
+2011,Female,70+,Body-building foods,Soy products,55.19338929695697,#FF8C7B
+2011,Female,70+,Body-building foods,Milk and dairy,111.58153200419731,#FFB7A6
+2011,Female,70+,Energy-giving foods,Rice,292.1218258132215,#EE702D
+2011,Female,70+,Energy-giving foods,Bread,30.956558237145824,#FF8C32
+2011,Female,70+,Energy-giving foods,Noodles,44.17376705141651,#FFA600
+2011,Female,70+,Energy-giving foods,Oil,6.985099685204626,#FFDA56
+2011,Female,70+,Energy-giving foods,Sugar,8.092969569779639,#F9F24D
+2011,Female,70+,Energy-giving foods,Tubers,58.24931794333678,#FBE0D2
+2011,Female,70+,Body-regulating foods,Vegetables,285.6647429171038,#4AA52C
+2011,Female,70+,Body-regulating foods,Fruits,161.4641133263381,#B3E49E
+2011,Female,70+,Body-regulating foods,Mushrooms,15.482161594963271,#8BD76A
+2011,Male,20-29,Body-building foods,Meat,141.4559845559846,#CD3020
+2011,Male,20-29,Body-building foods,Seafood,66.62741312741309,#58C8EB
+2011,Male,20-29,Body-building foods,Eggs,41.392277992278,#EB4F50
+2011,Male,20-29,Body-building foods,Soy products,44.287644787644794,#FF8C7B
+2011,Male,20-29,Body-building foods,Milk and dairy,102.57606177606182,#FFB7A6
+2011,Male,20-29,Energy-giving foods,Rice,413.42509652509654,#EE702D
+2011,Male,20-29,Energy-giving foods,Bread,36.98494208494209,#FF8C32
+2011,Male,20-29,Energy-giving foods,Noodles,77.9034749034749,#FFA600
+2011,Male,20-29,Energy-giving foods,Oil,14.344787644787637,#FFDA56
+2011,Male,20-29,Energy-giving foods,Sugar,5.679150579150575,#F9F24D
+2011,Male,20-29,Energy-giving foods,Tubers,54.16138996138997,#FBE0D2
+2011,Male,20-29,Body-regulating foods,Vegetables,255.7857142857143,#4AA52C
+2011,Male,20-29,Body-regulating foods,Fruits,62.17490347490347,#B3E49E
+2011,Male,20-29,Body-regulating foods,Mushrooms,13.339768339768334,#8BD76A
+2011,Male,30-39,Body-building foods,Meat,121.64885177453024,#CD3020
+2011,Male,30-39,Body-building foods,Seafood,68.7194154488517,#58C8EB
+2011,Male,30-39,Body-building foods,Eggs,36.45177453027143,#EB4F50
+2011,Male,30-39,Body-building foods,Soy products,42.12630480167013,#FF8C7B
+2011,Male,30-39,Body-building foods,Milk and dairy,76.54133611691032,#FFB7A6
+2011,Male,30-39,Energy-giving foods,Rice,411.1045929018789,#EE702D
+2011,Male,30-39,Energy-giving foods,Bread,33.906054279749476,#FF8C32
+2011,Male,30-39,Energy-giving foods,Noodles,81.60960334029228,#FFA600
+2011,Male,30-39,Energy-giving foods,Oil,14.73048016701462,#FFDA56
+2011,Male,30-39,Energy-giving foods,Sugar,5.887473903966601,#F9F24D
+2011,Male,30-39,Energy-giving foods,Tubers,52.82797494780799,#FBE0D2
+2011,Male,30-39,Body-regulating foods,Vegetables,252.2225469728601,#4AA52C
+2011,Male,30-39,Body-regulating foods,Fruits,50.43444676409189,#B3E49E
+2011,Male,30-39,Body-regulating foods,Mushrooms,15.869937369519828,#8BD76A
+2011,Male,40-49,Body-building foods,Meat,113.9491666666667,#CD3020
+2011,Male,40-49,Body-building foods,Seafood,70.4589583333334,#58C8EB
+2011,Male,40-49,Body-building foods,Eggs,36.547708333333304,#EB4F50
+2011,Male,40-49,Body-building foods,Soy products,49.051874999999974,#FF8C7B
+2011,Male,40-49,Body-building foods,Milk and dairy,76.59749999999994,#FFB7A6
+2011,Male,40-49,Energy-giving foods,Rice,418.46875000000006,#EE702D
+2011,Male,40-49,Energy-giving foods,Bread,34.216875,#FF8C32
+2011,Male,40-49,Energy-giving foods,Noodles,81.57187499999996,#FFA600
+2011,Male,40-49,Energy-giving foods,Oil,12.633958333333329,#FFDA56
+2011,Male,40-49,Energy-giving foods,Sugar,5.608541666666659,#F9F24D
+2011,Male,40-49,Energy-giving foods,Tubers,51.37062500000002,#FBE0D2
+2011,Male,40-49,Body-regulating foods,Vegetables,260.86312499999997,#4AA52C
+2011,Male,40-49,Body-regulating foods,Fruits,55.80249999999998,#B3E49E
+2011,Male,40-49,Body-regulating foods,Mushrooms,13.43791666666667,#8BD76A
+2011,Male,50-59,Body-building foods,Meat,99.55815738963528,#CD3020
+2011,Male,50-59,Body-building foods,Seafood,93.14357005758151,#58C8EB
+2011,Male,50-59,Body-building foods,Eggs,39.46852207293665,#EB4F50
+2011,Male,50-59,Body-building foods,Soy products,57.00268714011515,#FF8C7B
+2011,Male,50-59,Body-building foods,Milk and dairy,82.38867562380041,#FFB7A6
+2011,Male,50-59,Energy-giving foods,Rice,394.73282149712105,#EE702D
+2011,Male,50-59,Energy-giving foods,Bread,34.2332053742802,#FF8C32
+2011,Male,50-59,Energy-giving foods,Noodles,78.35470249520148,#FFA600
+2011,Male,50-59,Energy-giving foods,Oil,11.501343570057584,#FFDA56
+2011,Male,50-59,Energy-giving foods,Sugar,6.495201535508633,#F9F24D
+2011,Male,50-59,Energy-giving foods,Tubers,59.74817658349327,#FBE0D2
+2011,Male,50-59,Body-regulating foods,Vegetables,282.98656429942434,#4AA52C
+2011,Male,50-59,Body-regulating foods,Fruits,80.87082533589242,#B3E49E
+2011,Male,50-59,Body-regulating foods,Mushrooms,15.68464491362764,#8BD76A
+2011,Male,60-69,Body-building foods,Meat,80.04850000000003,#CD3020
+2011,Male,60-69,Body-building foods,Seafood,109.06100000000008,#58C8EB
+2011,Male,60-69,Body-building foods,Eggs,39.9975,#EB4F50
+2011,Male,60-69,Body-building foods,Soy products,63.912333333333315,#FF8C7B
+2011,Male,60-69,Body-building foods,Milk and dairy,93.5251666666666,#FFB7A6
+2011,Male,60-69,Energy-giving foods,Rice,386.8574999999998,#EE702D
+2011,Male,60-69,Energy-giving foods,Bread,38.086333333333336,#FF8C32
+2011,Male,60-69,Energy-giving foods,Noodles,79.59616666666666,#FFA600
+2011,Male,60-69,Energy-giving foods,Oil,9.480333333333334,#FFDA56
+2011,Male,60-69,Energy-giving foods,Sugar,7.458166666666666,#F9F24D
+2011,Male,60-69,Energy-giving foods,Tubers,51.061000000000014,#FBE0D2
+2011,Male,60-69,Body-regulating foods,Vegetables,321.3484999999999,#4AA52C
+2011,Male,60-69,Body-regulating foods,Fruits,128.4393333333332,#B3E49E
+2011,Male,60-69,Body-regulating foods,Mushrooms,17.94866666666665,#8BD76A
+2011,Male,70+,Body-building foods,Meat,60.16608579088469,#CD3020
+2011,Male,70+,Body-building foods,Seafood,102.50227882037537,#58C8EB
+2011,Male,70+,Body-building foods,Eggs,35.35978552278821,#EB4F50
+2011,Male,70+,Body-building foods,Soy products,63.07640750670237,#FF8C7B
+2011,Male,70+,Body-building foods,Milk and dairy,96.4308310991957,#FFB7A6
+2011,Male,70+,Energy-giving foods,Rice,372.4486595174258,#EE702D
+2011,Male,70+,Energy-giving foods,Bread,37.762600536192934,#FF8C32
+2011,Male,70+,Energy-giving foods,Noodles,57.3979892761394,#FFA600
+2011,Male,70+,Energy-giving foods,Oil,8.138605898123323,#FFDA56
+2011,Male,70+,Energy-giving foods,Sugar,7.843833780160863,#F9F24D
+2011,Male,70+,Energy-giving foods,Tubers,57.45187667560326,#FBE0D2
+2011,Male,70+,Body-regulating foods,Vegetables,303.8243967828419,#4AA52C
+2011,Male,70+,Body-regulating foods,Fruits,146.6406166219838,#B3E49E
+2011,Male,70+,Body-regulating foods,Mushrooms,16.269973190348534,#8BD76A
+2012,Female,20-29,Body-building foods,Meat,98.326936,#CD3020
+2012,Female,20-29,Body-building foods,Seafood,51.228364,#58C8EB
+2012,Female,20-29,Body-building foods,Eggs,32.01299,#EB4F50
+2012,Female,20-29,Body-building foods,Soy products,46.504975,#FF8C7B
+2012,Female,20-29,Body-building foods,Milk and dairy,102.180359,#FFB7A6
+2012,Female,20-29,Energy-giving foods,Rice,264.553075,#EE702D
+2012,Female,20-29,Energy-giving foods,Bread,35.205592,#FF8C32
+2012,Female,20-29,Energy-giving foods,Noodles,62.604334,#FFA600
+2012,Female,20-29,Energy-giving foods,Oil,11.354037,#FFDA56
+2012,Female,20-29,Energy-giving foods,Sugar,6.241901,#F9F24D
+2012,Female,20-29,Energy-giving foods,Tubers,47.290965,#FBE0D2
+2012,Female,20-29,Body-regulating foods,Vegetables,234.695575,#4AA52C
+2012,Female,20-29,Body-regulating foods,Fruits,72.483287,#B3E49E
+2012,Female,20-29,Body-regulating foods,Mushrooms,12.990057,#8BD76A
+2012,Female,30-39,Body-building foods,Meat,85.54012,#CD3020
+2012,Female,30-39,Body-building foods,Seafood,53.057366,#58C8EB
+2012,Female,30-39,Body-building foods,Eggs,31.519043,#EB4F50
+2012,Female,30-39,Body-building foods,Soy products,48.560272,#FF8C7B
+2012,Female,30-39,Body-building foods,Milk and dairy,102.025212,#FFB7A6
+2012,Female,30-39,Energy-giving foods,Rice,274.040997,#EE702D
+2012,Female,30-39,Energy-giving foods,Bread,39.768853,#FF8C32
+2012,Female,30-39,Energy-giving foods,Noodles,67.218178,#FFA600
+2012,Female,30-39,Energy-giving foods,Oil,10.825577,#FFDA56
+2012,Female,30-39,Energy-giving foods,Sugar,5.816596,#F9F24D
+2012,Female,30-39,Energy-giving foods,Tubers,46.965651,#FBE0D2
+2012,Female,30-39,Body-regulating foods,Vegetables,250.589643,#4AA52C
+2012,Female,30-39,Body-regulating foods,Fruits,73.339952,#B3E49E
+2012,Female,30-39,Body-regulating foods,Mushrooms,14.630481,#8BD76A
+2012,Female,40-49,Body-building foods,Meat,89.113231,#CD3020
+2012,Female,40-49,Body-building foods,Seafood,53.373487,#58C8EB
+2012,Female,40-49,Body-building foods,Eggs,33.100703,#EB4F50
+2012,Female,40-49,Body-building foods,Soy products,50.798068,#FF8C7B
+2012,Female,40-49,Body-building foods,Milk and dairy,91.3643,#FFB7A6
+2012,Female,40-49,Energy-giving foods,Rice,283.788099,#EE702D
+2012,Female,40-49,Energy-giving foods,Bread,41.287163,#FF8C32
+2012,Female,40-49,Energy-giving foods,Noodles,60.30489000000001,#FFA600
+2012,Female,40-49,Energy-giving foods,Oil,10.346385,#FFDA56
+2012,Female,40-49,Energy-giving foods,Sugar,5.843796,#F9F24D
+2012,Female,40-49,Energy-giving foods,Tubers,47.841233,#FBE0D2
+2012,Female,40-49,Body-regulating foods,Vegetables,253.352446,#4AA52C
+2012,Female,40-49,Body-regulating foods,Fruits,78.89538,#B3E49E
+2012,Female,40-49,Body-regulating foods,Mushrooms,14.509786,#8BD76A
+2012,Female,50-59,Body-building foods,Meat,79.897596,#CD3020
+2012,Female,50-59,Body-building foods,Seafood,68.828971,#58C8EB
+2012,Female,50-59,Body-building foods,Eggs,32.803683,#EB4F50
+2012,Female,50-59,Body-building foods,Soy products,62.331462,#FF8C7B
+2012,Female,50-59,Body-building foods,Milk and dairy,106.836612,#FFB7A6
+2012,Female,50-59,Energy-giving foods,Rice,262.236411,#EE702D
+2012,Female,50-59,Energy-giving foods,Bread,44.535686,#FF8C32
+2012,Female,50-59,Energy-giving foods,Noodles,63.86811699999999,#FFA600
+2012,Female,50-59,Energy-giving foods,Oil,11.016646,#FFDA56
+2012,Female,50-59,Energy-giving foods,Sugar,7.069089,#F9F24D
+2012,Female,50-59,Energy-giving foods,Tubers,54.282185,#FBE0D2
+2012,Female,50-59,Body-regulating foods,Vegetables,288.756026,#4AA52C
+2012,Female,50-59,Body-regulating foods,Fruits,119.842772,#B3E49E
+2012,Female,50-59,Body-regulating foods,Mushrooms,17.448325,#8BD76A
+2012,Female,60-69,Body-building foods,Meat,65.590911,#CD3020
+2012,Female,60-69,Body-building foods,Seafood,82.159527,#58C8EB
+2012,Female,60-69,Body-building foods,Eggs,31.493482,#EB4F50
+2012,Female,60-69,Body-building foods,Soy products,68.46746,#FF8C7B
+2012,Female,60-69,Body-building foods,Milk and dairy,113.488802,#FFB7A6
+2012,Female,60-69,Energy-giving foods,Rice,259.6344,#EE702D
+2012,Female,60-69,Energy-giving foods,Bread,40.365862,#FF8C32
+2012,Female,60-69,Energy-giving foods,Noodles,61.869751,#FFA600
+2012,Female,60-69,Energy-giving foods,Oil,8.782563,#FFDA56
+2012,Female,60-69,Energy-giving foods,Sugar,7.270326,#F9F24D
+2012,Female,60-69,Energy-giving foods,Tubers,55.014562,#FBE0D2
+2012,Female,60-69,Body-regulating foods,Vegetables,312.570956,#4AA52C
+2012,Female,60-69,Body-regulating foods,Fruits,158.91439,#B3E49E
+2012,Female,60-69,Body-regulating foods,Mushrooms,20.892501,#8BD76A
+2012,Female,70+,Body-building foods,Meat,51.756891,#CD3020
+2012,Female,70+,Body-building foods,Seafood,78.636673,#58C8EB
+2012,Female,70+,Body-building foods,Eggs,29.128628,#EB4F50
+2012,Female,70+,Body-building foods,Soy products,63.539816,#FF8C7B
+2012,Female,70+,Body-building foods,Milk and dairy,117.089357,#FFB7A6
+2012,Female,70+,Energy-giving foods,Rice,283.981347,#EE702D
+2012,Female,70+,Energy-giving foods,Bread,33.776328,#FF8C32
+2012,Female,70+,Energy-giving foods,Noodles,45.247893999999995,#FFA600
+2012,Female,70+,Energy-giving foods,Oil,7.004219,#FFDA56
+2012,Female,70+,Energy-giving foods,Sugar,7.658393,#F9F24D
+2012,Female,70+,Energy-giving foods,Tubers,59.339793,#FBE0D2
+2012,Female,70+,Body-regulating foods,Vegetables,294.954379,#4AA52C
+2012,Female,70+,Body-regulating foods,Fruits,161.821764,#B3E49E
+2012,Female,70+,Body-regulating foods,Mushrooms,16.865662,#8BD76A
+2012,Male,20-29,Body-building foods,Meat,136.236698,#CD3020
+2012,Male,20-29,Body-building foods,Seafood,59.89866,#58C8EB
+2012,Male,20-29,Body-building foods,Eggs,36.828073,#EB4F50
+2012,Male,20-29,Body-building foods,Soy products,47.24853,#FF8C7B
+2012,Male,20-29,Body-building foods,Milk and dairy,101.357963,#FFB7A6
+2012,Male,20-29,Energy-giving foods,Rice,437.927399,#EE702D
+2012,Male,20-29,Energy-giving foods,Bread,34.338186,#FF8C32
+2012,Male,20-29,Energy-giving foods,Noodles,85.48797000000002,#FFA600
+2012,Male,20-29,Energy-giving foods,Oil,14.417553,#FFDA56
+2012,Male,20-29,Energy-giving foods,Sugar,5.42864,#F9F24D
+2012,Male,20-29,Energy-giving foods,Tubers,52.385765,#FBE0D2
+2012,Male,20-29,Body-regulating foods,Vegetables,254.372122,#4AA52C
+2012,Male,20-29,Body-regulating foods,Fruits,61.885481,#B3E49E
+2012,Male,20-29,Body-regulating foods,Mushrooms,15.76773,#8BD76A
+2012,Male,30-39,Body-building foods,Meat,124.946811,#CD3020
+2012,Male,30-39,Body-building foods,Seafood,66.540544,#58C8EB
+2012,Male,30-39,Body-building foods,Eggs,35.947605,#EB4F50
+2012,Male,30-39,Body-building foods,Soy products,49.154911,#FF8C7B
+2012,Male,30-39,Body-building foods,Milk and dairy,72.917766,#FFB7A6
+2012,Male,30-39,Energy-giving foods,Rice,422.306901,#EE702D
+2012,Male,30-39,Energy-giving foods,Bread,34.080637,#FF8C32
+2012,Male,30-39,Energy-giving foods,Noodles,78.371048,#FFA600
+2012,Male,30-39,Energy-giving foods,Oil,13.757528,#FFDA56
+2012,Male,30-39,Energy-giving foods,Sugar,5.718967,#F9F24D
+2012,Male,30-39,Energy-giving foods,Tubers,50.149049,#FBE0D2
+2012,Male,30-39,Body-regulating foods,Vegetables,265.649404,#4AA52C
+2012,Male,30-39,Body-regulating foods,Fruits,46.41145,#B3E49E
+2012,Male,30-39,Body-regulating foods,Mushrooms,15.191934,#8BD76A
+2012,Male,40-49,Body-building foods,Meat,124.552659,#CD3020
+2012,Male,40-49,Body-building foods,Seafood,68.560416,#58C8EB
+2012,Male,40-49,Body-building foods,Eggs,39.310208,#EB4F50
+2012,Male,40-49,Body-building foods,Soy products,56.316861,#FF8C7B
+2012,Male,40-49,Body-building foods,Milk and dairy,73.072714,#FFB7A6
+2012,Male,40-49,Energy-giving foods,Rice,421.430438,#EE702D
+2012,Male,40-49,Energy-giving foods,Bread,36.748408,#FF8C32
+2012,Male,40-49,Energy-giving foods,Noodles,77.990504,#FFA600
+2012,Male,40-49,Energy-giving foods,Oil,13.325023,#FFDA56
+2012,Male,40-49,Energy-giving foods,Sugar,5.844172,#F9F24D
+2012,Male,40-49,Energy-giving foods,Tubers,53.403371,#FBE0D2
+2012,Male,40-49,Body-regulating foods,Vegetables,272.392556,#4AA52C
+2012,Male,40-49,Body-regulating foods,Fruits,56.180841,#B3E49E
+2012,Male,40-49,Body-regulating foods,Mushrooms,15.221595,#8BD76A
+2012,Male,50-59,Body-building foods,Meat,109.384505,#CD3020
+2012,Male,50-59,Body-building foods,Seafood,87.526877,#58C8EB
+2012,Male,50-59,Body-building foods,Eggs,39.188547,#EB4F50
+2012,Male,50-59,Body-building foods,Soy products,65.608311,#FF8C7B
+2012,Male,50-59,Body-building foods,Milk and dairy,78.561042,#FFB7A6
+2012,Male,50-59,Energy-giving foods,Rice,415.495421,#EE702D
+2012,Male,50-59,Energy-giving foods,Bread,32.909675,#FF8C32
+2012,Male,50-59,Energy-giving foods,Noodles,72.60137999999999,#FFA600
+2012,Male,50-59,Energy-giving foods,Oil,12.620174,#FFDA56
+2012,Male,50-59,Energy-giving foods,Sugar,6.809305,#F9F24D
+2012,Male,50-59,Energy-giving foods,Tubers,54.244144,#FBE0D2
+2012,Male,50-59,Body-regulating foods,Vegetables,290.47317,#4AA52C
+2012,Male,50-59,Body-regulating foods,Fruits,74.108562,#B3E49E
+2012,Male,50-59,Body-regulating foods,Mushrooms,17.621366,#8BD76A
+2012,Male,60-69,Body-building foods,Meat,87.441802,#CD3020
+2012,Male,60-69,Body-building foods,Seafood,105.675951,#58C8EB
+2012,Male,60-69,Body-building foods,Eggs,37.779494,#EB4F50
+2012,Male,60-69,Body-building foods,Soy products,72.102044,#FF8C7B
+2012,Male,60-69,Body-building foods,Milk and dairy,91.818649,#FFB7A6
+2012,Male,60-69,Energy-giving foods,Rice,379.992324,#EE702D
+2012,Male,60-69,Energy-giving foods,Bread,38.809667,#FF8C32
+2012,Male,60-69,Energy-giving foods,Noodles,77.37975899999999,#FFA600
+2012,Male,60-69,Energy-giving foods,Oil,10.570888,#FFDA56
+2012,Male,60-69,Energy-giving foods,Sugar,7.234742,#F9F24D
+2012,Male,60-69,Energy-giving foods,Tubers,57.017335,#FBE0D2
+2012,Male,60-69,Body-regulating foods,Vegetables,321.767045,#4AA52C
+2012,Male,60-69,Body-regulating foods,Fruits,126.495523,#B3E49E
+2012,Male,60-69,Body-regulating foods,Mushrooms,22.331526,#8BD76A
+2012,Male,70+,Body-building foods,Meat,66.419023,#CD3020
+2012,Male,70+,Body-building foods,Seafood,96.229482,#58C8EB
+2012,Male,70+,Body-building foods,Eggs,35.244893,#EB4F50
+2012,Male,70+,Body-building foods,Soy products,68.63892,#FF8C7B
+2012,Male,70+,Body-building foods,Milk and dairy,118.857517,#FFB7A6
+2012,Male,70+,Energy-giving foods,Rice,376.022469,#EE702D
+2012,Male,70+,Energy-giving foods,Bread,35.871085,#FF8C32
+2012,Male,70+,Energy-giving foods,Noodles,58.01859400000001,#FFA600
+2012,Male,70+,Energy-giving foods,Oil,8.035063,#FFDA56
+2012,Male,70+,Energy-giving foods,Sugar,7.696099,#F9F24D
+2012,Male,70+,Energy-giving foods,Tubers,64.313511,#FBE0D2
+2012,Male,70+,Body-regulating foods,Vegetables,323.208209,#4AA52C
+2012,Male,70+,Body-regulating foods,Fruits,156.916515,#B3E49E
+2012,Male,70+,Body-regulating foods,Mushrooms,17.594039,#8BD76A
+2013,Female,20-29,Body-building foods,Meat,96.428063,#CD3020
+2013,Female,20-29,Body-building foods,Seafood,52.657393,#58C8EB
+2013,Female,20-29,Body-building foods,Eggs,28.888732,#EB4F50
+2013,Female,20-29,Body-building foods,Soy products,48.035035,#FF8C7B
+2013,Female,20-29,Body-building foods,Milk and dairy,99.67007,#FFB7A6
+2013,Female,20-29,Energy-giving foods,Rice,263.359877,#EE702D
+2013,Female,20-29,Energy-giving foods,Bread,36.064788,#FF8C32
+2013,Female,20-29,Energy-giving foods,Noodles,69.037042,#FFA600
+2013,Female,20-29,Energy-giving foods,Oil,10.489437,#FFDA56
+2013,Female,20-29,Energy-giving foods,Sugar,5.598239,#F9F24D
+2013,Female,20-29,Energy-giving foods,Tubers,48.988099,#FBE0D2
+2013,Female,20-29,Body-regulating foods,Vegetables,220.760095,#4AA52C
+2013,Female,20-29,Body-regulating foods,Fruits,72.997887,#B3E49E
+2013,Female,20-29,Body-regulating foods,Mushrooms,15.084243,#8BD76A
+2013,Female,30-39,Body-building foods,Meat,87.266681,#CD3020
+2013,Female,30-39,Body-building foods,Seafood,52.115089,#58C8EB
+2013,Female,30-39,Body-building foods,Eggs,32.29381,#EB4F50
+2013,Female,30-39,Body-building foods,Soy products,58.536429,#FF8C7B
+2013,Female,30-39,Body-building foods,Milk and dairy,99.686905,#FFB7A6
+2013,Female,30-39,Energy-giving foods,Rice,257.322667,#EE702D
+2013,Female,30-39,Energy-giving foods,Bread,45.161429,#FF8C32
+2013,Female,30-39,Energy-giving foods,Noodles,78.929952,#FFA600
+2013,Female,30-39,Energy-giving foods,Oil,9.83381,#FFDA56
+2013,Female,30-39,Energy-giving foods,Sugar,5.65881,#F9F24D
+2013,Female,30-39,Energy-giving foods,Tubers,43.650969,#FBE0D2
+2013,Female,30-39,Body-regulating foods,Vegetables,231.346241,#4AA52C
+2013,Female,30-39,Body-regulating foods,Fruits,71.121429,#B3E49E
+2013,Female,30-39,Body-regulating foods,Mushrooms,16.850667,#8BD76A
+2013,Female,40-49,Body-building foods,Meat,82.384465,#CD3020
+2013,Female,40-49,Body-building foods,Seafood,54.246444,#58C8EB
+2013,Female,40-49,Body-building foods,Eggs,30.442402,#EB4F50
+2013,Female,40-49,Body-building foods,Soy products,45.859775,#FF8C7B
+2013,Female,40-49,Body-building foods,Milk and dairy,97.049719,#FFB7A6
+2013,Female,40-49,Energy-giving foods,Rice,268.404925,#EE702D
+2013,Female,40-49,Energy-giving foods,Bread,42.31257,#FF8C32
+2013,Female,40-49,Energy-giving foods,Noodles,57.33378999999999,#FFA600
+2013,Female,40-49,Energy-giving foods,Oil,9.981989,#FFDA56
+2013,Female,40-49,Energy-giving foods,Sugar,5.563602,#F9F24D
+2013,Female,40-49,Energy-giving foods,Tubers,44.692355,#FBE0D2
+2013,Female,40-49,Body-regulating foods,Vegetables,230.311115,#4AA52C
+2013,Female,40-49,Body-regulating foods,Fruits,67.948593,#B3E49E
+2013,Female,40-49,Body-regulating foods,Mushrooms,15.449483,#8BD76A
+2013,Female,50-59,Body-building foods,Meat,78.194771,#CD3020
+2013,Female,50-59,Body-building foods,Seafood,72.450068,#58C8EB
+2013,Female,50-59,Body-building foods,Eggs,34.027273,#EB4F50
+2013,Female,50-59,Body-building foods,Soy products,60.967628,#FF8C7B
+2013,Female,50-59,Body-building foods,Milk and dairy,111.962451,#FFB7A6
+2013,Female,50-59,Energy-giving foods,Rice,264.409536,#EE702D
+2013,Female,50-59,Energy-giving foods,Bread,41.932214,#FF8C32
+2013,Female,50-59,Energy-giving foods,Noodles,57.148815,#FFA600
+2013,Female,50-59,Energy-giving foods,Oil,9.922727,#FFDA56
+2013,Female,50-59,Energy-giving foods,Sugar,7.251779,#F9F24D
+2013,Female,50-59,Energy-giving foods,Tubers,49.462882,#FBE0D2
+2013,Female,50-59,Body-regulating foods,Vegetables,278.947052,#4AA52C
+2013,Female,50-59,Body-regulating foods,Fruits,114.673715,#B3E49E
+2013,Female,50-59,Body-regulating foods,Mushrooms,18.918613,#8BD76A
+2013,Female,60-69,Body-building foods,Meat,66.615453,#CD3020
+2013,Female,60-69,Body-building foods,Seafood,86.006181,#58C8EB
+2013,Female,60-69,Body-building foods,Eggs,32.343766,#EB4F50
+2013,Female,60-69,Body-building foods,Soy products,66.801792,#FF8C7B
+2013,Female,60-69,Body-building foods,Milk and dairy,120.627273,#FFB7A6
+2013,Female,60-69,Energy-giving foods,Rice,252.944597,#EE702D
+2013,Female,60-69,Energy-giving foods,Bread,45.093377000000004,#FF8C32
+2013,Female,60-69,Energy-giving foods,Noodles,60.997339999999994,#FFA600
+2013,Female,60-69,Energy-giving foods,Oil,9.213247,#FFDA56
+2013,Female,60-69,Energy-giving foods,Sugar,7.617922,#F9F24D
+2013,Female,60-69,Energy-giving foods,Tubers,53.67443,#FBE0D2
+2013,Female,60-69,Body-regulating foods,Vegetables,315.270178,#4AA52C
+2013,Female,60-69,Body-regulating foods,Fruits,167.818701,#B3E49E
+2013,Female,60-69,Body-regulating foods,Mushrooms,18.168716,#8BD76A
+2013,Female,70+,Body-building foods,Meat,55.490802,#CD3020
+2013,Female,70+,Body-building foods,Seafood,82.132767,#58C8EB
+2013,Female,70+,Body-building foods,Eggs,30.344536,#EB4F50
+2013,Female,70+,Body-building foods,Soy products,64.086371,#FF8C7B
+2013,Female,70+,Body-building foods,Milk and dairy,120.462062,#FFB7A6
+2013,Female,70+,Energy-giving foods,Rice,278.834247,#EE702D
+2013,Female,70+,Energy-giving foods,Bread,37.275877,#FF8C32
+2013,Female,70+,Energy-giving foods,Noodles,46.708794000000005,#FFA600
+2013,Female,70+,Energy-giving foods,Oil,7.317113,#FFDA56
+2013,Female,70+,Energy-giving foods,Sugar,7.394021,#F9F24D
+2013,Female,70+,Energy-giving foods,Tubers,57.857764,#FBE0D2
+2013,Female,70+,Body-regulating foods,Vegetables,288.132092,#4AA52C
+2013,Female,70+,Body-regulating foods,Fruits,167.258454,#B3E49E
+2013,Female,70+,Body-regulating foods,Mushrooms,16.041667,#8BD76A
+2013,Male,20-29,Body-building foods,Meat,147.674945,#CD3020
+2013,Male,20-29,Body-building foods,Seafood,58.580744,#58C8EB
+2013,Male,20-29,Body-building foods,Eggs,35.572161,#EB4F50
+2013,Male,20-29,Body-building foods,Soy products,45.076264,#FF8C7B
+2013,Male,20-29,Body-building foods,Milk and dairy,91.750183,#FFB7A6
+2013,Male,20-29,Energy-giving foods,Rice,435.192088,#EE702D
+2013,Male,20-29,Energy-giving foods,Bread,37.12381,#FF8C32
+2013,Male,20-29,Energy-giving foods,Noodles,79.67692299999999,#FFA600
+2013,Male,20-29,Energy-giving foods,Oil,13.830769,#FFDA56
+2013,Male,20-29,Energy-giving foods,Sugar,5.243956,#F9F24D
+2013,Male,20-29,Energy-giving foods,Tubers,53.008461,#FBE0D2
+2013,Male,20-29,Body-regulating foods,Vegetables,244.834345,#4AA52C
+2013,Male,20-29,Body-regulating foods,Fruits,63.082418,#B3E49E
+2013,Male,20-29,Body-regulating foods,Mushrooms,13.082564,#8BD76A
+2013,Male,30-39,Body-building foods,Meat,134.992361,#CD3020
+2013,Male,30-39,Body-building foods,Seafood,67.512476,#58C8EB
+2013,Male,30-39,Body-building foods,Eggs,38.32962,#EB4F50
+2013,Male,30-39,Body-building foods,Soy products,62.484266,#FF8C7B
+2013,Male,30-39,Body-building foods,Milk and dairy,72.018478,#FFB7A6
+2013,Male,30-39,Energy-giving foods,Rice,430.984891,#EE702D
+2013,Male,30-39,Energy-giving foods,Bread,37.172826,#FF8C32
+2013,Male,30-39,Energy-giving foods,Noodles,81.993533,#FFA600
+2013,Male,30-39,Energy-giving foods,Oil,13.944837,#FFDA56
+2013,Male,30-39,Energy-giving foods,Sugar,6.016304,#F9F24D
+2013,Male,30-39,Energy-giving foods,Tubers,53.671766,#FBE0D2
+2013,Male,30-39,Body-regulating foods,Vegetables,268.640118,#4AA52C
+2013,Male,30-39,Body-regulating foods,Fruits,48.17663,#B3E49E
+2013,Male,30-39,Body-regulating foods,Mushrooms,16.891685,#8BD76A
+2013,Male,40-49,Body-building foods,Meat,126.958333,#CD3020
+2013,Male,40-49,Body-building foods,Seafood,67.714315,#58C8EB
+2013,Male,40-49,Body-building foods,Eggs,35.387719,#EB4F50
+2013,Male,40-49,Body-building foods,Soy products,54.461031,#FF8C7B
+2013,Male,40-49,Body-building foods,Milk and dairy,72.116228,#FFB7A6
+2013,Male,40-49,Energy-giving foods,Rice,409.861623,#EE702D
+2013,Male,40-49,Energy-giving foods,Bread,35.0875,#FF8C32
+2013,Male,40-49,Energy-giving foods,Noodles,86.610154,#FFA600
+2013,Male,40-49,Energy-giving foods,Oil,13.131579,#FFDA56
+2013,Male,40-49,Energy-giving foods,Sugar,5.166447,#F9F24D
+2013,Male,40-49,Energy-giving foods,Tubers,55.23136,#FBE0D2
+2013,Male,40-49,Body-regulating foods,Vegetables,261.905881,#4AA52C
+2013,Male,40-49,Body-regulating foods,Fruits,51.75307,#B3E49E
+2013,Male,40-49,Body-regulating foods,Mushrooms,16.930207,#8BD76A
+2013,Male,50-59,Body-building foods,Meat,105.155991,#CD3020
+2013,Male,50-59,Body-building foods,Seafood,90.912122,#58C8EB
+2013,Male,50-59,Body-building foods,Eggs,38.794505,#EB4F50
+2013,Male,50-59,Body-building foods,Soy products,64.353253,#FF8C7B
+2013,Male,50-59,Body-building foods,Milk and dairy,81.185055,#FFB7A6
+2013,Male,50-59,Energy-giving foods,Rice,397.684308,#EE702D
+2013,Male,50-59,Energy-giving foods,Bread,34.093406,#FF8C32
+2013,Male,50-59,Energy-giving foods,Noodles,70.577078,#FFA600
+2013,Male,50-59,Energy-giving foods,Oil,12.812308,#FFDA56
+2013,Male,50-59,Energy-giving foods,Sugar,5.963077,#F9F24D
+2013,Male,50-59,Energy-giving foods,Tubers,47.526823,#FBE0D2
+2013,Male,50-59,Body-regulating foods,Vegetables,294.743223,#4AA52C
+2013,Male,50-59,Body-regulating foods,Fruits,76.156923,#B3E49E
+2013,Male,50-59,Body-regulating foods,Mushrooms,17.866728,#8BD76A
+2013,Male,60-69,Body-building foods,Meat,89.242247,#CD3020
+2013,Male,60-69,Body-building foods,Seafood,105.021371,#58C8EB
+2013,Male,60-69,Body-building foods,Eggs,40.754232,#EB4F50
+2013,Male,60-69,Body-building foods,Soy products,71.774357,#FF8C7B
+2013,Male,60-69,Body-building foods,Milk and dairy,97.868182,#FFB7A6
+2013,Male,60-69,Energy-giving foods,Rice,366.768683,#EE702D
+2013,Male,60-69,Energy-giving foods,Bread,43.081975,#FF8C32
+2013,Male,60-69,Energy-giving foods,Noodles,73.654827,#FFA600
+2013,Male,60-69,Energy-giving foods,Oil,11.225235,#FFDA56
+2013,Male,60-69,Energy-giving foods,Sugar,6.867868,#F9F24D
+2013,Male,60-69,Energy-giving foods,Tubers,53.081364,#FBE0D2
+2013,Male,60-69,Body-regulating foods,Vegetables,326.38246,#4AA52C
+2013,Male,60-69,Body-regulating foods,Fruits,134.229781,#B3E49E
+2013,Male,60-69,Body-regulating foods,Mushrooms,19.881408,#8BD76A
+2013,Male,70+,Body-building foods,Meat,71.116213,#CD3020
+2013,Male,70+,Body-building foods,Seafood,101.905199,#58C8EB
+2013,Male,70+,Body-building foods,Eggs,34.090099,#EB4F50
+2013,Male,70+,Body-building foods,Soy products,79.032277,#FF8C7B
+2013,Male,70+,Body-building foods,Milk and dairy,125.108787,#FFB7A6
+2013,Male,70+,Energy-giving foods,Rice,359.857339,#EE702D
+2013,Male,70+,Energy-giving foods,Bread,43.409282,#FF8C32
+2013,Male,70+,Energy-giving foods,Noodles,61.738603,#FFA600
+2013,Male,70+,Energy-giving foods,Oil,8.700371,#FFDA56
+2013,Male,70+,Energy-giving foods,Sugar,9.018069,#F9F24D
+2013,Male,70+,Energy-giving foods,Tubers,61.69638,#FBE0D2
+2013,Male,70+,Body-regulating foods,Vegetables,323.228609,#4AA52C
+2013,Male,70+,Body-regulating foods,Fruits,172.955941,#B3E49E
+2013,Male,70+,Body-regulating foods,Mushrooms,18.356599,#8BD76A
+2014,Female,20-29,Body-building foods,Meat,96.595588,#CD3020
+2014,Female,20-29,Body-building foods,Seafood,53.051724,#58C8EB
+2014,Female,20-29,Body-building foods,Eggs,36.852941,#EB4F50
+2014,Female,20-29,Body-building foods,Soy products,51.583456,#FF8C7B
+2014,Female,20-29,Body-building foods,Milk and dairy,94.473529,#FFB7A6
+2014,Female,20-29,Energy-giving foods,Rice,264.30875,#EE702D
+2014,Female,20-29,Energy-giving foods,Bread,32.711397,#FF8C32
+2014,Female,20-29,Energy-giving foods,Noodles,60.36125,#FFA600
+2014,Female,20-29,Energy-giving foods,Oil,11.108088,#FFDA56
+2014,Female,20-29,Energy-giving foods,Sugar,6.786397,#F9F24D
+2014,Female,20-29,Energy-giving foods,Tubers,42.318022,#FBE0D2
+2014,Female,20-29,Body-regulating foods,Vegetables,238.926401,#4AA52C
+2014,Female,20-29,Body-regulating foods,Fruits,75.652941,#B3E49E
+2014,Female,20-29,Body-regulating foods,Mushrooms,12.946991,#8BD76A
+2014,Female,30-39,Body-building foods,Meat,89.291686,#CD3020
+2014,Female,30-39,Body-building foods,Seafood,49.312438,#58C8EB
+2014,Female,30-39,Body-building foods,Eggs,29.095249,#EB4F50
+2014,Female,30-39,Body-building foods,Soy products,50.95734,#FF8C7B
+2014,Female,30-39,Body-building foods,Milk and dairy,93.65867,#FFB7A6
+2014,Female,30-39,Energy-giving foods,Rice,264.591306,#EE702D
+2014,Female,30-39,Energy-giving foods,Bread,41.475296,#FF8C32
+2014,Female,30-39,Energy-giving foods,Noodles,59.353562,#FFA600
+2014,Female,30-39,Energy-giving foods,Oil,11.22209,#FFDA56
+2014,Female,30-39,Energy-giving foods,Sugar,5.33658,#F9F24D
+2014,Female,30-39,Energy-giving foods,Tubers,45.32039,#FBE0D2
+2014,Female,30-39,Body-regulating foods,Vegetables,240.846594,#4AA52C
+2014,Female,30-39,Body-regulating foods,Fruits,65.333492,#B3E49E
+2014,Female,30-39,Body-regulating foods,Mushrooms,16.234733,#8BD76A
+2014,Female,40-49,Body-building foods,Meat,88.532688,#CD3020
+2014,Female,40-49,Body-building foods,Seafood,48.613156,#58C8EB
+2014,Female,40-49,Body-building foods,Eggs,32.396715,#EB4F50
+2014,Female,40-49,Body-building foods,Soy products,51.038978,#FF8C7B
+2014,Female,40-49,Body-building foods,Milk and dairy,93.90292,#FFB7A6
+2014,Female,40-49,Energy-giving foods,Rice,259.227172,#EE702D
+2014,Female,40-49,Energy-giving foods,Bread,39.425913,#FF8C32
+2014,Female,40-49,Energy-giving foods,Noodles,59.12456199999999,#FFA600
+2014,Female,40-49,Energy-giving foods,Oil,10.855109,#FFDA56
+2014,Female,40-49,Energy-giving foods,Sugar,5.573175,#F9F24D
+2014,Female,40-49,Energy-giving foods,Tubers,45.969681,#FBE0D2
+2014,Female,40-49,Body-regulating foods,Vegetables,259.838516,#4AA52C
+2014,Female,40-49,Body-regulating foods,Fruits,68.080474,#B3E49E
+2014,Female,40-49,Body-regulating foods,Mushrooms,15.726501,#8BD76A
+2014,Female,50-59,Body-building foods,Meat,82.486675,#CD3020
+2014,Female,50-59,Body-building foods,Seafood,63.938693,#58C8EB
+2014,Female,50-59,Body-building foods,Eggs,34.765154,#EB4F50
+2014,Female,50-59,Body-building foods,Soy products,61.026334,#FF8C7B
+2014,Female,50-59,Body-building foods,Milk and dairy,103.564428,#FFB7A6
+2014,Female,50-59,Energy-giving foods,Rice,255.748004,#EE702D
+2014,Female,50-59,Energy-giving foods,Bread,39.124500999999995,#FF8C32
+2014,Female,50-59,Energy-giving foods,Noodles,53.609184000000006,#FFA600
+2014,Female,50-59,Energy-giving foods,Oil,10.479492,#FFDA56
+2014,Female,50-59,Energy-giving foods,Sugar,6.686025,#F9F24D
+2014,Female,50-59,Energy-giving foods,Tubers,48.721537,#FBE0D2
+2014,Female,50-59,Body-regulating foods,Vegetables,291.957931,#4AA52C
+2014,Female,50-59,Body-regulating foods,Fruits,114.401996,#B3E49E
+2014,Female,50-59,Body-regulating foods,Mushrooms,18.175295,#8BD76A
+2014,Female,60-69,Body-building foods,Meat,65.440025,#CD3020
+2014,Female,60-69,Body-building foods,Seafood,79.618888,#58C8EB
+2014,Female,60-69,Body-building foods,Eggs,32.226022,#EB4F50
+2014,Female,60-69,Body-building foods,Soy products,65.029582,#FF8C7B
+2014,Female,60-69,Body-building foods,Milk and dairy,120.338042,#FFB7A6
+2014,Female,60-69,Energy-giving foods,Rice,253.296307,#EE702D
+2014,Female,60-69,Energy-giving foods,Bread,41.753531,#FF8C32
+2014,Female,60-69,Energy-giving foods,Noodles,62.195916,#FFA600
+2014,Female,60-69,Energy-giving foods,Oil,9.291078,#FFDA56
+2014,Female,60-69,Energy-giving foods,Sugar,7.020198,#F9F24D
+2014,Female,60-69,Energy-giving foods,Tubers,53.903276,#FBE0D2
+2014,Female,60-69,Body-regulating foods,Vegetables,316.569895,#4AA52C
+2014,Female,60-69,Body-regulating foods,Fruits,154.810905,#B3E49E
+2014,Female,60-69,Body-regulating foods,Mushrooms,19.605185,#8BD76A
+2014,Female,70+,Body-building foods,Meat,52.601811,#CD3020
+2014,Female,70+,Body-building foods,Seafood,76.214205,#58C8EB
+2014,Female,70+,Body-building foods,Eggs,30.712795,#EB4F50
+2014,Female,70+,Body-building foods,Soy products,60.120354,#FF8C7B
+2014,Female,70+,Body-building foods,Milk and dairy,118.622539,#FFB7A6
+2014,Female,70+,Energy-giving foods,Rice,280.930827,#EE702D
+2014,Female,70+,Energy-giving foods,Bread,35.17372,#FF8C32
+2014,Female,70+,Energy-giving foods,Noodles,48.483582999999996,#FFA600
+2014,Female,70+,Energy-giving foods,Oil,7.220866,#FFDA56
+2014,Female,70+,Energy-giving foods,Sugar,7.009843,#F9F24D
+2014,Female,70+,Energy-giving foods,Tubers,57.259933,#FBE0D2
+2014,Female,70+,Body-regulating foods,Vegetables,300.260381,#4AA52C
+2014,Female,70+,Body-regulating foods,Fruits,154.931102,#B3E49E
+2014,Female,70+,Body-regulating foods,Mushrooms,15.622463,#8BD76A
+2014,Male,20-29,Body-building foods,Meat,139.358447,#CD3020
+2014,Male,20-29,Body-building foods,Seafood,57.288539,#58C8EB
+2014,Male,20-29,Body-building foods,Eggs,38.60274,#EB4F50
+2014,Male,20-29,Body-building foods,Soy products,44.894703,#FF8C7B
+2014,Male,20-29,Body-building foods,Milk and dairy,106.410046,#FFB7A6
+2014,Male,20-29,Energy-giving foods,Rice,418.355982,#EE702D
+2014,Male,20-29,Energy-giving foods,Bread,38.17443,#FF8C32
+2014,Male,20-29,Energy-giving foods,Noodles,85.664749,#FFA600
+2014,Male,20-29,Energy-giving foods,Oil,14.258904,#FFDA56
+2014,Male,20-29,Energy-giving foods,Sugar,6.571233,#F9F24D
+2014,Male,20-29,Energy-giving foods,Tubers,48.236644,#FBE0D2
+2014,Male,20-29,Body-regulating foods,Vegetables,237.146847,#4AA52C
+2014,Male,20-29,Body-regulating foods,Fruits,40.290411,#B3E49E
+2014,Male,20-29,Body-regulating foods,Mushrooms,15.223479,#8BD76A
+2014,Male,30-39,Body-building foods,Meat,129.60883,#CD3020
+2014,Male,30-39,Body-building foods,Seafood,62.8455,#58C8EB
+2014,Male,30-39,Body-building foods,Eggs,37.212766,#EB4F50
+2014,Male,30-39,Body-building foods,Soy products,48.470053,#FF8C7B
+2014,Male,30-39,Body-building foods,Milk and dairy,71.347074,#FFB7A6
+2014,Male,30-39,Energy-giving foods,Rice,426.384309,#EE702D
+2014,Male,30-39,Energy-giving foods,Bread,28.101862,#FF8C32
+2014,Male,30-39,Energy-giving foods,Noodles,81.592952,#FFA600
+2014,Male,30-39,Energy-giving foods,Oil,13.210904,#FFDA56
+2014,Male,30-39,Energy-giving foods,Sugar,6.321011,#F9F24D
+2014,Male,30-39,Energy-giving foods,Tubers,53.267101,#FBE0D2
+2014,Male,30-39,Body-regulating foods,Vegetables,257.997406,#4AA52C
+2014,Male,30-39,Body-regulating foods,Fruits,39.016489,#B3E49E
+2014,Male,30-39,Body-regulating foods,Mushrooms,12.622712,#8BD76A
+2014,Male,40-49,Body-building foods,Meat,129.358658,#CD3020
+2014,Male,40-49,Body-building foods,Seafood,61.007542,#58C8EB
+2014,Male,40-49,Body-building foods,Eggs,38.295662,#EB4F50
+2014,Male,40-49,Body-building foods,Soy products,56.442495,#FF8C7B
+2014,Male,40-49,Body-building foods,Milk and dairy,68.433406,#FFB7A6
+2014,Male,40-49,Energy-giving foods,Rice,423.119718,#EE702D
+2014,Male,40-49,Energy-giving foods,Bread,37.374837,#FF8C32
+2014,Male,40-49,Energy-giving foods,Noodles,75.85767899999999,#FFA600
+2014,Male,40-49,Energy-giving foods,Oil,13.912581,#FFDA56
+2014,Male,40-49,Energy-giving foods,Sugar,5.427766,#F9F24D
+2014,Male,40-49,Energy-giving foods,Tubers,51.718829,#FBE0D2
+2014,Male,40-49,Body-regulating foods,Vegetables,287.81967,#4AA52C
+2014,Male,40-49,Body-regulating foods,Fruits,49.231453,#B3E49E
+2014,Male,40-49,Body-regulating foods,Mushrooms,15.44848,#8BD76A
+2014,Male,50-59,Body-building foods,Meat,114.89958,#CD3020
+2014,Male,50-59,Body-building foods,Seafood,87.900705,#58C8EB
+2014,Male,50-59,Body-building foods,Eggs,41.552101,#EB4F50
+2014,Male,50-59,Body-building foods,Soy products,68.677605,#FF8C7B
+2014,Male,50-59,Body-building foods,Milk and dairy,78.555252,#FFB7A6
+2014,Male,50-59,Energy-giving foods,Rice,416.691071,#EE702D
+2014,Male,50-59,Energy-giving foods,Bread,33.907773,#FF8C32
+2014,Male,50-59,Energy-giving foods,Noodles,67.70331900000001,#FFA600
+2014,Male,50-59,Energy-giving foods,Oil,12.391387,#FFDA56
+2014,Male,50-59,Energy-giving foods,Sugar,5.933613,#F9F24D
+2014,Male,50-59,Energy-giving foods,Tubers,54.236324,#FBE0D2
+2014,Male,50-59,Body-regulating foods,Vegetables,292.973155,#4AA52C
+2014,Male,50-59,Body-regulating foods,Fruits,81.962605,#B3E49E
+2014,Male,50-59,Body-regulating foods,Mushrooms,16.744841,#8BD76A
+2014,Male,60-69,Body-building foods,Meat,93.169528,#CD3020
+2014,Male,60-69,Body-building foods,Seafood,99.22327,#58C8EB
+2014,Male,60-69,Body-building foods,Eggs,40.625641,#EB4F50
+2014,Male,60-69,Body-building foods,Soy products,72.986532,#FF8C7B
+2014,Male,60-69,Body-building foods,Milk and dairy,104.482591,#FFB7A6
+2014,Male,60-69,Energy-giving foods,Rice,386.428907,#EE702D
+2014,Male,60-69,Energy-giving foods,Bread,42.04224,#FF8C32
+2014,Male,60-69,Energy-giving foods,Noodles,78.16614,#FFA600
+2014,Male,60-69,Energy-giving foods,Oil,11.974764,#FFDA56
+2014,Male,60-69,Energy-giving foods,Sugar,7.062888,#F9F24D
+2014,Male,60-69,Energy-giving foods,Tubers,54.615452,#FBE0D2
+2014,Male,60-69,Body-regulating foods,Vegetables,328.074572,#4AA52C
+2014,Male,60-69,Body-regulating foods,Fruits,123.092982,#B3E49E
+2014,Male,60-69,Body-regulating foods,Mushrooms,17.72504,#8BD76A
+2014,Male,70+,Body-building foods,Meat,65.799583,#CD3020
+2014,Male,70+,Body-building foods,Seafood,98.711922,#58C8EB
+2014,Male,70+,Body-building foods,Eggs,33.471275,#EB4F50
+2014,Male,70+,Body-building foods,Soy products,72.456228,#FF8C7B
+2014,Male,70+,Body-building foods,Milk and dairy,115.012396,#FFB7A6
+2014,Male,70+,Energy-giving foods,Rice,373.232038,#EE702D
+2014,Male,70+,Energy-giving foods,Bread,36.937307000000004,#FF8C32
+2014,Male,70+,Energy-giving foods,Noodles,61.640119000000006,#FFA600
+2014,Male,70+,Energy-giving foods,Oil,8.251728,#FFDA56
+2014,Male,70+,Energy-giving foods,Sugar,7.16913,#F9F24D
+2014,Male,70+,Energy-giving foods,Tubers,63.00622,#FBE0D2
+2014,Male,70+,Body-regulating foods,Vegetables,324.058805,#4AA52C
+2014,Male,70+,Body-regulating foods,Fruits,149.889035,#B3E49E
+2014,Male,70+,Body-regulating foods,Mushrooms,16.912142,#8BD76A
+2015,Female,20-29,Body-building foods,Meat,99.037224,#CD3020
+2015,Female,20-29,Body-building foods,Seafood,53.273215,#58C8EB
+2015,Female,20-29,Body-building foods,Eggs,36.871837,#EB4F50
+2015,Female,20-29,Body-building foods,Soy products,52.037061,#FF8C7B
+2015,Female,20-29,Body-building foods,Milk and dairy,100.843265,#FFB7A6
+2015,Female,20-29,Energy-giving foods,Rice,277.235673,#EE702D
+2015,Female,20-29,Energy-giving foods,Bread,35.583265,#FF8C32
+2015,Female,20-29,Energy-giving foods,Noodles,58.114449,#FFA600
+2015,Female,20-29,Energy-giving foods,Oil,11.690612,#FFDA56
+2015,Female,20-29,Energy-giving foods,Sugar,6.917551,#F9F24D
+2015,Female,20-29,Energy-giving foods,Tubers,46.773633,#FBE0D2
+2015,Female,20-29,Body-regulating foods,Vegetables,226.777414,#4AA52C
+2015,Female,20-29,Body-regulating foods,Fruits,70.993469,#B3E49E
+2015,Female,20-29,Body-regulating foods,Mushrooms,12.188849,#8BD76A
+2015,Female,30-39,Body-building foods,Meat,91.436022,#CD3020
+2015,Female,30-39,Body-building foods,Seafood,50.935432,#58C8EB
+2015,Female,30-39,Body-building foods,Eggs,30.174033,#EB4F50
+2015,Female,30-39,Body-building foods,Soy products,50.799586,#FF8C7B
+2015,Female,30-39,Body-building foods,Milk and dairy,93.853039,#FFB7A6
+2015,Female,30-39,Energy-giving foods,Rice,264.097348,#EE702D
+2015,Female,30-39,Energy-giving foods,Bread,39.783701,#FF8C32
+2015,Female,30-39,Energy-giving foods,Noodles,63.111132,#FFA600
+2015,Female,30-39,Energy-giving foods,Oil,10.10221,#FFDA56
+2015,Female,30-39,Energy-giving foods,Sugar,5.573481,#F9F24D
+2015,Female,30-39,Energy-giving foods,Tubers,48.381018,#FBE0D2
+2015,Female,30-39,Body-regulating foods,Vegetables,246.325633,#4AA52C
+2015,Female,30-39,Body-regulating foods,Fruits,63.175414,#B3E49E
+2015,Female,30-39,Body-regulating foods,Mushrooms,14.613347,#8BD76A
+2015,Female,40-49,Body-building foods,Meat,89.435056,#CD3020
+2015,Female,40-49,Body-building foods,Seafood,48.918988,#58C8EB
+2015,Female,40-49,Body-building foods,Eggs,33.048454,#EB4F50
+2015,Female,40-49,Body-building foods,Soy products,54.619192,#FF8C7B
+2015,Female,40-49,Body-building foods,Milk and dairy,111.181271,#FFB7A6
+2015,Female,40-49,Energy-giving foods,Rice,269.203333,#EE702D
+2015,Female,40-49,Energy-giving foods,Bread,42.362199000000004,#FF8C32
+2015,Female,40-49,Energy-giving foods,Noodles,55.852835,#FFA600
+2015,Female,40-49,Energy-giving foods,Oil,11.424399,#FFDA56
+2015,Female,40-49,Energy-giving foods,Sugar,5.745876,#F9F24D
+2015,Female,40-49,Energy-giving foods,Tubers,43.354485,#FBE0D2
+2015,Female,40-49,Body-regulating foods,Vegetables,252.920513,#4AA52C
+2015,Female,40-49,Body-regulating foods,Fruits,79.161512,#B3E49E
+2015,Female,40-49,Body-regulating foods,Mushrooms,14.967876,#8BD76A
+2015,Female,50-59,Body-building foods,Meat,81.647938,#CD3020
+2015,Female,50-59,Body-building foods,Seafood,68.762457,#58C8EB
+2015,Female,50-59,Body-building foods,Eggs,33.066667,#EB4F50
+2015,Female,50-59,Body-building foods,Soy products,59.671773,#FF8C7B
+2015,Female,50-59,Body-building foods,Milk and dairy,122.757611,#FFB7A6
+2015,Female,50-59,Energy-giving foods,Rice,250.582678,#EE702D
+2015,Female,50-59,Energy-giving foods,Bread,44.766088,#FF8C32
+2015,Female,50-59,Energy-giving foods,Noodles,53.560713,#FFA600
+2015,Female,50-59,Energy-giving foods,Oil,10.502697,#FFDA56
+2015,Female,50-59,Energy-giving foods,Sugar,6.361079,#F9F24D
+2015,Female,50-59,Energy-giving foods,Tubers,50.715231,#FBE0D2
+2015,Female,50-59,Body-regulating foods,Vegetables,286.467707,#4AA52C
+2015,Female,50-59,Body-regulating foods,Fruits,107.402505,#B3E49E
+2015,Female,50-59,Body-regulating foods,Mushrooms,17.507618,#8BD76A
+2015,Female,60-69,Body-building foods,Meat,70.522701,#CD3020
+2015,Female,60-69,Body-building foods,Seafood,78.580342,#58C8EB
+2015,Female,60-69,Body-building foods,Eggs,33.799318,#EB4F50
+2015,Female,60-69,Body-building foods,Soy products,68.613134,#FF8C7B
+2015,Female,60-69,Body-building foods,Milk and dairy,132.304229,#FFB7A6
+2015,Female,60-69,Energy-giving foods,Rice,247.340041,#EE702D
+2015,Female,60-69,Energy-giving foods,Bread,43.213915,#FF8C32
+2015,Female,60-69,Energy-giving foods,Noodles,57.462729,#FFA600
+2015,Female,60-69,Energy-giving foods,Oil,10.052933,#FFDA56
+2015,Female,60-69,Energy-giving foods,Sugar,7.876262,#F9F24D
+2015,Female,60-69,Energy-giving foods,Tubers,51.779334,#FBE0D2
+2015,Female,60-69,Body-regulating foods,Vegetables,334.364212,#4AA52C
+2015,Female,60-69,Body-regulating foods,Fruits,159.88895,#B3E49E
+2015,Female,60-69,Body-regulating foods,Mushrooms,18.762031,#8BD76A
+2015,Female,70+,Body-building foods,Meat,54.965926,#CD3020
+2015,Female,70+,Body-building foods,Seafood,81.66141,#58C8EB
+2015,Female,70+,Body-building foods,Eggs,32.387542,#EB4F50
+2015,Female,70+,Body-building foods,Soy products,62.567435,#FF8C7B
+2015,Female,70+,Body-building foods,Milk and dairy,132.046801,#FFB7A6
+2015,Female,70+,Energy-giving foods,Rice,266.043103,#EE702D
+2015,Female,70+,Energy-giving foods,Bread,34.978339,#FF8C32
+2015,Female,70+,Energy-giving foods,Noodles,45.383917,#FFA600
+2015,Female,70+,Energy-giving foods,Oil,7.697868,#FFDA56
+2015,Female,70+,Energy-giving foods,Sugar,7.758025,#F9F24D
+2015,Female,70+,Energy-giving foods,Tubers,55.574946,#FBE0D2
+2015,Female,70+,Body-regulating foods,Vegetables,309.937517,#4AA52C
+2015,Female,70+,Body-regulating foods,Fruits,166.984512,#B3E49E
+2015,Female,70+,Body-regulating foods,Mushrooms,16.6975,#8BD76A
+2015,Male,20-29,Body-building foods,Meat,148.321778,#CD3020
+2015,Male,20-29,Body-building foods,Seafood,52.515027,#58C8EB
+2015,Male,20-29,Body-building foods,Eggs,41.981333,#EB4F50
+2015,Male,20-29,Body-building foods,Soy products,55.087422,#FF8C7B
+2015,Male,20-29,Body-building foods,Milk and dairy,108.069778,#FFB7A6
+2015,Male,20-29,Energy-giving foods,Rice,436.996533,#EE702D
+2015,Male,20-29,Energy-giving foods,Bread,36.298221999999996,#FF8C32
+2015,Male,20-29,Energy-giving foods,Noodles,80.532177,#FFA600
+2015,Male,20-29,Energy-giving foods,Oil,13.582667,#FFDA56
+2015,Male,20-29,Energy-giving foods,Sugar,5.051111,#F9F24D
+2015,Male,20-29,Energy-giving foods,Tubers,49.808667,#FBE0D2
+2015,Male,20-29,Body-regulating foods,Vegetables,257.122373,#4AA52C
+2015,Male,20-29,Body-regulating foods,Fruits,51.227556,#B3E49E
+2015,Male,20-29,Body-regulating foods,Mushrooms,14.952644,#8BD76A
+2015,Male,30-39,Body-building foods,Meat,130.177153,#CD3020
+2015,Male,30-39,Body-building foods,Seafood,66.461943,#58C8EB
+2015,Male,30-39,Body-building foods,Eggs,35.861383,#EB4F50
+2015,Male,30-39,Body-building foods,Soy products,50.007522,#FF8C7B
+2015,Male,30-39,Body-building foods,Milk and dairy,84.024496,#FFB7A6
+2015,Male,30-39,Energy-giving foods,Rice,428.512622,#EE702D
+2015,Male,30-39,Energy-giving foods,Bread,33.242363,#FF8C32
+2015,Male,30-39,Energy-giving foods,Noodles,79.54305500000001,#FFA600
+2015,Male,30-39,Energy-giving foods,Oil,13.865418,#FFDA56
+2015,Male,30-39,Energy-giving foods,Sugar,7.033429,#F9F24D
+2015,Male,30-39,Energy-giving foods,Tubers,53.583073,#FBE0D2
+2015,Male,30-39,Body-regulating foods,Vegetables,266.512105,#4AA52C
+2015,Male,30-39,Body-regulating foods,Fruits,48.974928,#B3E49E
+2015,Male,30-39,Body-regulating foods,Mushrooms,13.452715,#8BD76A
+2015,Male,40-49,Body-building foods,Meat,130.375055,#CD3020
+2015,Male,40-49,Body-building foods,Seafood,60.637342,#58C8EB
+2015,Male,40-49,Body-building foods,Eggs,34.822296,#EB4F50
+2015,Male,40-49,Body-building foods,Soy products,57.679249,#FF8C7B
+2015,Male,40-49,Body-building foods,Milk and dairy,76.843046,#FFB7A6
+2015,Male,40-49,Energy-giving foods,Rice,417.417616,#EE702D
+2015,Male,40-49,Energy-giving foods,Bread,39.098455,#FF8C32
+2015,Male,40-49,Energy-giving foods,Noodles,80.478388,#FFA600
+2015,Male,40-49,Energy-giving foods,Oil,13.243929,#FFDA56
+2015,Male,40-49,Energy-giving foods,Sugar,5.475938,#F9F24D
+2015,Male,40-49,Energy-giving foods,Tubers,48.437945,#FBE0D2
+2015,Male,40-49,Body-regulating foods,Vegetables,281.102471,#4AA52C
+2015,Male,40-49,Body-regulating foods,Fruits,54.003532,#B3E49E
+2015,Male,40-49,Body-regulating foods,Mushrooms,16.275883,#8BD76A
+2015,Male,50-59,Body-building foods,Meat,106.170909,#CD3020
+2015,Male,50-59,Body-building foods,Seafood,82.635332,#58C8EB
+2015,Male,50-59,Body-building foods,Eggs,42.044545,#EB4F50
+2015,Male,50-59,Body-building foods,Soy products,66.674455,#FF8C7B
+2015,Male,50-59,Body-building foods,Milk and dairy,83.018409,#FFB7A6
+2015,Male,50-59,Energy-giving foods,Rice,390.323045,#EE702D
+2015,Male,50-59,Energy-giving foods,Bread,39.394318999999996,#FF8C32
+2015,Male,50-59,Energy-giving foods,Noodles,79.973341,#FFA600
+2015,Male,50-59,Energy-giving foods,Oil,12.995455,#FFDA56
+2015,Male,50-59,Energy-giving foods,Sugar,6.278864,#F9F24D
+2015,Male,50-59,Energy-giving foods,Tubers,45.775716,#FBE0D2
+2015,Male,50-59,Body-regulating foods,Vegetables,286.599386,#4AA52C
+2015,Male,50-59,Body-regulating foods,Fruits,71.989545,#B3E49E
+2015,Male,50-59,Body-regulating foods,Mushrooms,16.226767,#8BD76A
+2015,Male,60-69,Body-building foods,Meat,94.48139,#CD3020
+2015,Male,60-69,Body-building foods,Seafood,95.387543,#58C8EB
+2015,Male,60-69,Body-building foods,Eggs,41.76875,#EB4F50
+2015,Male,60-69,Body-building foods,Soy products,69.411514,#FF8C7B
+2015,Male,60-69,Body-building foods,Milk and dairy,100.142188,#FFB7A6
+2015,Male,60-69,Energy-giving foods,Rice,357.438344,#EE702D
+2015,Male,60-69,Energy-giving foods,Bread,41.832656,#FF8C32
+2015,Male,60-69,Energy-giving foods,Noodles,81.576064,#FFA600
+2015,Male,60-69,Energy-giving foods,Oil,11.253594,#FFDA56
+2015,Male,60-69,Energy-giving foods,Sugar,7.067188,#F9F24D
+2015,Male,60-69,Energy-giving foods,Tubers,50.889606,#FBE0D2
+2015,Male,60-69,Body-regulating foods,Vegetables,327.591261,#4AA52C
+2015,Male,60-69,Body-regulating foods,Fruits,129.892656,#B3E49E
+2015,Male,60-69,Body-regulating foods,Mushrooms,18.463542,#8BD76A
+2015,Male,70+,Body-building foods,Meat,69.556376,#CD3020
+2015,Male,70+,Body-building foods,Seafood,98.158015,#58C8EB
+2015,Male,70+,Body-building foods,Eggs,35.153469,#EB4F50
+2015,Male,70+,Body-building foods,Soy products,71.570612,#FF8C7B
+2015,Male,70+,Body-building foods,Milk and dairy,123.741769,#FFB7A6
+2015,Male,70+,Energy-giving foods,Rice,340.737966,#EE702D
+2015,Male,70+,Energy-giving foods,Bread,42.301633,#FF8C32
+2015,Male,70+,Energy-giving foods,Noodles,60.808136000000005,#FFA600
+2015,Male,70+,Energy-giving foods,Oil,8.731973,#FFDA56
+2015,Male,70+,Energy-giving foods,Sugar,8.327755,#F9F24D
+2015,Male,70+,Energy-giving foods,Tubers,57.781401,#FBE0D2
+2015,Male,70+,Body-regulating foods,Vegetables,322.296374,#4AA52C
+2015,Male,70+,Body-regulating foods,Fruits,159.943265,#B3E49E
+2015,Male,70+,Body-regulating foods,Mushrooms,17.978762,#8BD76A
+2016,Female,20-29,Body-building foods,Meat,102.79,#CD3020
+2016,Female,20-29,Body-building foods,Seafood,49.03,#58C8EB
+2016,Female,20-29,Body-building foods,Eggs,33.17,#EB4F50
+2016,Female,20-29,Body-building foods,Soy products,50.98,#FF8C7B
+2016,Female,20-29,Body-building foods,Milk and dairy,93.27,#FFB7A6
+2016,Female,20-29,Energy-giving foods,Rice,266.33,#EE702D
+2016,Female,20-29,Energy-giving foods,Bread,28.410000000000004,#FF8C32
+2016,Female,20-29,Energy-giving foods,Noodles,51.629999999999995,#FFA600
+2016,Female,20-29,Energy-giving foods,Oil,10.6,#FFDA56
+2016,Female,20-29,Energy-giving foods,Sugar,5.81,#F9F24D
+2016,Female,20-29,Energy-giving foods,Tubers,46.6,#FBE0D2
+2016,Female,20-29,Body-regulating foods,Vegetables,228.61,#4AA52C
+2016,Female,20-29,Body-regulating foods,Fruits,59.94,#B3E49E
+2016,Female,20-29,Body-regulating foods,Mushrooms,13.96,#8BD76A
+2016,Female,30-39,Body-building foods,Meat,99.09,#CD3020
+2016,Female,30-39,Body-building foods,Seafood,46.26,#58C8EB
+2016,Female,30-39,Body-building foods,Eggs,32.86,#EB4F50
+2016,Female,30-39,Body-building foods,Soy products,56.45,#FF8C7B
+2016,Female,30-39,Body-building foods,Milk and dairy,103.98,#FFB7A6
+2016,Female,30-39,Energy-giving foods,Rice,259.77,#EE702D
+2016,Female,30-39,Energy-giving foods,Bread,41.07,#FF8C32
+2016,Female,30-39,Energy-giving foods,Noodles,62.16,#FFA600
+2016,Female,30-39,Energy-giving foods,Oil,11.13,#FFDA56
+2016,Female,30-39,Energy-giving foods,Sugar,6.14,#F9F24D
+2016,Female,30-39,Energy-giving foods,Tubers,48.61,#FBE0D2
+2016,Female,30-39,Body-regulating foods,Vegetables,237.21,#4AA52C
+2016,Female,30-39,Body-regulating foods,Fruits,56.68,#B3E49E
+2016,Female,30-39,Body-regulating foods,Mushrooms,14.22,#8BD76A
+2016,Female,40-49,Body-building foods,Meat,94.31,#CD3020
+2016,Female,40-49,Body-building foods,Seafood,48.32,#58C8EB
+2016,Female,40-49,Body-building foods,Eggs,33.5,#EB4F50
+2016,Female,40-49,Body-building foods,Soy products,48.58,#FF8C7B
+2016,Female,40-49,Body-building foods,Milk and dairy,108.38,#FFB7A6
+2016,Female,40-49,Energy-giving foods,Rice,261.46,#EE702D
+2016,Female,40-49,Energy-giving foods,Bread,40.88,#FF8C32
+2016,Female,40-49,Energy-giving foods,Noodles,49.64,#FFA600
+2016,Female,40-49,Energy-giving foods,Oil,11.23,#FFDA56
+2016,Female,40-49,Energy-giving foods,Sugar,5.59,#F9F24D
+2016,Female,40-49,Energy-giving foods,Tubers,47.19,#FBE0D2
+2016,Female,40-49,Body-regulating foods,Vegetables,236.28,#4AA52C
+2016,Female,40-49,Body-regulating foods,Fruits,66.7,#B3E49E
+2016,Female,40-49,Body-regulating foods,Mushrooms,13.79,#8BD76A
+2016,Female,50-59,Body-building foods,Meat,86.19,#CD3020
+2016,Female,50-59,Body-building foods,Seafood,62.75,#58C8EB
+2016,Female,50-59,Body-building foods,Eggs,33.08,#EB4F50
+2016,Female,50-59,Body-building foods,Soy products,61.41,#FF8C7B
+2016,Female,50-59,Body-building foods,Milk and dairy,122.12,#FFB7A6
+2016,Female,50-59,Energy-giving foods,Rice,248.53,#EE702D
+2016,Female,50-59,Energy-giving foods,Bread,42.07,#FF8C32
+2016,Female,50-59,Energy-giving foods,Noodles,60.099999999999994,#FFA600
+2016,Female,50-59,Energy-giving foods,Oil,10.91,#FFDA56
+2016,Female,50-59,Energy-giving foods,Sugar,6.6,#F9F24D
+2016,Female,50-59,Energy-giving foods,Tubers,48.1,#FBE0D2
+2016,Female,50-59,Body-regulating foods,Vegetables,267.36,#4AA52C
+2016,Female,50-59,Body-regulating foods,Fruits,98.47,#B3E49E
+2016,Female,50-59,Body-regulating foods,Mushrooms,17.71,#8BD76A
+2016,Female,60-69,Body-building foods,Meat,72.32,#CD3020
+2016,Female,60-69,Body-building foods,Seafood,76.86,#58C8EB
+2016,Female,60-69,Body-building foods,Eggs,35.44,#EB4F50
+2016,Female,60-69,Body-building foods,Soy products,66.2,#FF8C7B
+2016,Female,60-69,Body-building foods,Milk and dairy,132.2,#FFB7A6
+2016,Female,60-69,Energy-giving foods,Rice,242.65,#EE702D
+2016,Female,60-69,Energy-giving foods,Bread,41.57,#FF8C32
+2016,Female,60-69,Energy-giving foods,Noodles,57.95,#FFA600
+2016,Female,60-69,Energy-giving foods,Oil,10.06,#FFDA56
+2016,Female,60-69,Energy-giving foods,Sugar,7.05,#F9F24D
+2016,Female,60-69,Energy-giving foods,Tubers,55.84,#FBE0D2
+2016,Female,60-69,Body-regulating foods,Vegetables,300.29,#4AA52C
+2016,Female,60-69,Body-regulating foods,Fruits,141.69,#B3E49E
+2016,Female,60-69,Body-regulating foods,Mushrooms,19.98,#8BD76A
+2016,Female,70+,Body-building foods,Meat,59.3,#CD3020
+2016,Female,70+,Body-building foods,Seafood,76.15,#58C8EB
+2016,Female,70+,Body-building foods,Eggs,34.78,#EB4F50
+2016,Female,70+,Body-building foods,Soy products,63.26,#FF8C7B
+2016,Female,70+,Body-building foods,Milk and dairy,131.16,#FFB7A6
+2016,Female,70+,Energy-giving foods,Rice,256.2,#EE702D
+2016,Female,70+,Energy-giving foods,Bread,39.080000000000005,#FF8C32
+2016,Female,70+,Energy-giving foods,Noodles,48.69,#FFA600
+2016,Female,70+,Energy-giving foods,Oil,8.41,#FFDA56
+2016,Female,70+,Energy-giving foods,Sugar,7.72,#F9F24D
+2016,Female,70+,Energy-giving foods,Tubers,57.04,#FBE0D2
+2016,Female,70+,Body-regulating foods,Vegetables,294.32,#4AA52C
+2016,Female,70+,Body-regulating foods,Fruits,157.95,#B3E49E
+2016,Female,70+,Body-regulating foods,Mushrooms,18.01,#8BD76A
+2016,Male,20-29,Body-building foods,Meat,147.54,#CD3020
+2016,Male,20-29,Body-building foods,Seafood,51.85,#58C8EB
+2016,Male,20-29,Body-building foods,Eggs,38.92,#EB4F50
+2016,Male,20-29,Body-building foods,Soy products,42.75,#FF8C7B
+2016,Male,20-29,Body-building foods,Milk and dairy,94.98,#FFB7A6
+2016,Male,20-29,Energy-giving foods,Rice,412.52,#EE702D
+2016,Male,20-29,Energy-giving foods,Bread,30.020000000000003,#FF8C32
+2016,Male,20-29,Energy-giving foods,Noodles,82.69999999999999,#FFA600
+2016,Male,20-29,Energy-giving foods,Oil,14.91,#FFDA56
+2016,Male,20-29,Energy-giving foods,Sugar,5.91,#F9F24D
+2016,Male,20-29,Energy-giving foods,Tubers,54.82,#FBE0D2
+2016,Male,20-29,Body-regulating foods,Vegetables,236.17,#4AA52C
+2016,Male,20-29,Body-regulating foods,Fruits,54.85,#B3E49E
+2016,Male,20-29,Body-regulating foods,Mushrooms,13.94,#8BD76A
+2016,Male,30-39,Body-building foods,Meat,131.7,#CD3020
+2016,Male,30-39,Body-building foods,Seafood,60.93,#58C8EB
+2016,Male,30-39,Body-building foods,Eggs,38.9,#EB4F50
+2016,Male,30-39,Body-building foods,Soy products,50.33,#FF8C7B
+2016,Male,30-39,Body-building foods,Milk and dairy,88.9,#FFB7A6
+2016,Male,30-39,Energy-giving foods,Rice,402.19,#EE702D
+2016,Male,30-39,Energy-giving foods,Bread,33.71,#FF8C32
+2016,Male,30-39,Energy-giving foods,Noodles,73.02,#FFA600
+2016,Male,30-39,Energy-giving foods,Oil,14.01,#FFDA56
+2016,Male,30-39,Energy-giving foods,Sugar,5.97,#F9F24D
+2016,Male,30-39,Energy-giving foods,Tubers,50.29,#FBE0D2
+2016,Male,30-39,Body-regulating foods,Vegetables,254.68,#4AA52C
+2016,Male,30-39,Body-regulating foods,Fruits,40.96,#B3E49E
+2016,Male,30-39,Body-regulating foods,Mushrooms,13.42,#8BD76A
+2016,Male,40-49,Body-building foods,Meat,136.93,#CD3020
+2016,Male,40-49,Body-building foods,Seafood,64.67,#58C8EB
+2016,Male,40-49,Body-building foods,Eggs,36.05,#EB4F50
+2016,Male,40-49,Body-building foods,Soy products,52.05,#FF8C7B
+2016,Male,40-49,Body-building foods,Milk and dairy,76.89,#FFB7A6
+2016,Male,40-49,Energy-giving foods,Rice,404.94,#EE702D
+2016,Male,40-49,Energy-giving foods,Bread,34.31,#FF8C32
+2016,Male,40-49,Energy-giving foods,Noodles,71.44999999999999,#FFA600
+2016,Male,40-49,Energy-giving foods,Oil,13.74,#FFDA56
+2016,Male,40-49,Energy-giving foods,Sugar,5.77,#F9F24D
+2016,Male,40-49,Energy-giving foods,Tubers,48.9,#FBE0D2
+2016,Male,40-49,Body-regulating foods,Vegetables,257.77,#4AA52C
+2016,Male,40-49,Body-regulating foods,Fruits,51.08,#B3E49E
+2016,Male,40-49,Body-regulating foods,Mushrooms,13.81,#8BD76A
+2016,Male,50-59,Body-building foods,Meat,117.25,#CD3020
+2016,Male,50-59,Body-building foods,Seafood,72.5,#58C8EB
+2016,Male,50-59,Body-building foods,Eggs,40.32,#EB4F50
+2016,Male,50-59,Body-building foods,Soy products,61.11,#FF8C7B
+2016,Male,50-59,Body-building foods,Milk and dairy,92.51,#FFB7A6
+2016,Male,50-59,Energy-giving foods,Rice,384.46,#EE702D
+2016,Male,50-59,Energy-giving foods,Bread,34.96,#FF8C32
+2016,Male,50-59,Energy-giving foods,Noodles,74.22999999999999,#FFA600
+2016,Male,50-59,Energy-giving foods,Oil,12.63,#FFDA56
+2016,Male,50-59,Energy-giving foods,Sugar,6.63,#F9F24D
+2016,Male,50-59,Energy-giving foods,Tubers,56.18,#FBE0D2
+2016,Male,50-59,Body-regulating foods,Vegetables,276.97,#4AA52C
+2016,Male,50-59,Body-regulating foods,Fruits,67.81,#B3E49E
+2016,Male,50-59,Body-regulating foods,Mushrooms,18.22,#8BD76A
+2016,Male,60-69,Body-building foods,Meat,97.05,#CD3020
+2016,Male,60-69,Body-building foods,Seafood,93.29,#58C8EB
+2016,Male,60-69,Body-building foods,Eggs,41.33,#EB4F50
+2016,Male,60-69,Body-building foods,Soy products,71.95,#FF8C7B
+2016,Male,60-69,Body-building foods,Milk and dairy,101.43,#FFB7A6
+2016,Male,60-69,Energy-giving foods,Rice,365.66,#EE702D
+2016,Male,60-69,Energy-giving foods,Bread,40.88,#FF8C32
+2016,Male,60-69,Energy-giving foods,Noodles,74.08,#FFA600
+2016,Male,60-69,Energy-giving foods,Oil,12.08,#FFDA56
+2016,Male,60-69,Energy-giving foods,Sugar,7.45,#F9F24D
+2016,Male,60-69,Energy-giving foods,Tubers,57.09,#FBE0D2
+2016,Male,60-69,Body-regulating foods,Vegetables,309.89,#4AA52C
+2016,Male,60-69,Body-regulating foods,Fruits,108.77,#B3E49E
+2016,Male,60-69,Body-regulating foods,Mushrooms,20.04,#8BD76A
+2016,Male,70+,Body-building foods,Meat,75.3,#CD3020
+2016,Male,70+,Body-building foods,Seafood,91.91,#58C8EB
+2016,Male,70+,Body-building foods,Eggs,37.79,#EB4F50
+2016,Male,70+,Body-building foods,Soy products,72.06,#FF8C7B
+2016,Male,70+,Body-building foods,Milk and dairy,124.93,#FFB7A6
+2016,Male,70+,Energy-giving foods,Rice,330.65,#EE702D
+2016,Male,70+,Energy-giving foods,Bread,42.190000000000005,#FF8C32
+2016,Male,70+,Energy-giving foods,Noodles,68.46,#FFA600
+2016,Male,70+,Energy-giving foods,Oil,9.47,#FFDA56
+2016,Male,70+,Energy-giving foods,Sugar,7.81,#F9F24D
+2016,Male,70+,Energy-giving foods,Tubers,63.57,#FBE0D2
+2016,Male,70+,Body-regulating foods,Vegetables,308.75,#4AA52C
+2016,Male,70+,Body-regulating foods,Fruits,147.69,#B3E49E
+2016,Male,70+,Body-regulating foods,Mushrooms,18.1,#8BD76A
+2017,Female,20-29,Body-building foods,Meat,107.684652,#CD3020
+2017,Female,20-29,Body-building foods,Seafood,48.194785,#58C8EB
+2017,Female,20-29,Body-building foods,Eggs,40.11407,#EB4F50
+2017,Female,20-29,Body-building foods,Soy products,46.890482,#FF8C7B
+2017,Female,20-29,Body-building foods,Milk and dairy,102.427136,#FFB7A6
+2017,Female,20-29,Energy-giving foods,Rice,267.600553,#EE702D
+2017,Female,20-29,Energy-giving foods,Bread,35.570854,#FF8C32
+2017,Female,20-29,Energy-giving foods,Noodles,56.296482,#FFA600
+2017,Female,20-29,Energy-giving foods,Oil,11.426633,#FFDA56
+2017,Female,20-29,Energy-giving foods,Sugar,5.897487,#F9F24D
+2017,Female,20-29,Energy-giving foods,Tubers,45.033271,#FBE0D2
+2017,Female,20-29,Body-regulating foods,Vegetables,218.426767,#4AA52C
+2017,Female,20-29,Body-regulating foods,Fruits,81.558291,#B3E49E
+2017,Female,20-29,Body-regulating foods,Mushrooms,13.492211,#8BD76A
+2017,Female,30-39,Body-building foods,Meat,87.765751,#CD3020
+2017,Female,30-39,Body-building foods,Seafood,46.343691,#58C8EB
+2017,Female,30-39,Body-building foods,Eggs,34.255521,#EB4F50
+2017,Female,30-39,Body-building foods,Soy products,51.096309,#FF8C7B
+2017,Female,30-39,Body-building foods,Milk and dairy,104.81388,#FFB7A6
+2017,Female,30-39,Energy-giving foods,Rice,270.273833,#EE702D
+2017,Female,30-39,Energy-giving foods,Bread,38.588328,#FF8C32
+2017,Female,30-39,Energy-giving foods,Noodles,63.35795,#FFA600
+2017,Female,30-39,Energy-giving foods,Oil,10.836909,#FFDA56
+2017,Female,30-39,Energy-giving foods,Sugar,6.364353,#F9F24D
+2017,Female,30-39,Energy-giving foods,Tubers,55.721845,#FBE0D2
+2017,Female,30-39,Body-regulating foods,Vegetables,232.317652,#4AA52C
+2017,Female,30-39,Body-regulating foods,Fruits,60.812303,#B3E49E
+2017,Female,30-39,Body-regulating foods,Mushrooms,13.404669,#8BD76A
+2017,Female,40-49,Body-building foods,Meat,96.953762,#CD3020
+2017,Female,40-49,Body-building foods,Seafood,48.248048,#58C8EB
+2017,Female,40-49,Body-building foods,Eggs,35.101547,#EB4F50
+2017,Female,40-49,Body-building foods,Soy products,55.097041,#FF8C7B
+2017,Female,40-49,Body-building foods,Milk and dairy,102.129207,#FFB7A6
+2017,Female,40-49,Energy-giving foods,Rice,250.705261,#EE702D
+2017,Female,40-49,Energy-giving foods,Bread,40.653385,#FF8C32
+2017,Female,40-49,Energy-giving foods,Noodles,56.643926,#FFA600
+2017,Female,40-49,Energy-giving foods,Oil,11.448549,#FFDA56
+2017,Female,40-49,Energy-giving foods,Sugar,6.460348,#F9F24D
+2017,Female,40-49,Energy-giving foods,Tubers,45.035882,#FBE0D2
+2017,Female,40-49,Body-regulating foods,Vegetables,246.283851,#4AA52C
+2017,Female,40-49,Body-regulating foods,Fruits,71.620696,#B3E49E
+2017,Female,40-49,Body-regulating foods,Mushrooms,14.121568,#8BD76A
+2017,Female,50-59,Body-building foods,Meat,86.610036,#CD3020
+2017,Female,50-59,Body-building foods,Seafood,58.266022,#58C8EB
+2017,Female,50-59,Body-building foods,Eggs,38.372881,#EB4F50
+2017,Female,50-59,Body-building foods,Soy products,67.998561,#FF8C7B
+2017,Female,50-59,Body-building foods,Milk and dairy,133.157627,#FFB7A6
+2017,Female,50-59,Energy-giving foods,Rice,237.359375,#EE702D
+2017,Female,50-59,Energy-giving foods,Bread,43.658263,#FF8C32
+2017,Female,50-59,Energy-giving foods,Noodles,51.881145000000004,#FFA600
+2017,Female,50-59,Energy-giving foods,Oil,11.29089,#FFDA56
+2017,Female,50-59,Energy-giving foods,Sugar,6.341314,#F9F24D
+2017,Female,50-59,Energy-giving foods,Tubers,51.348983,#FBE0D2
+2017,Female,50-59,Body-regulating foods,Vegetables,279.792401,#4AA52C
+2017,Female,50-59,Body-regulating foods,Fruits,93.319915,#B3E49E
+2017,Female,50-59,Body-regulating foods,Mushrooms,18.119613,#8BD76A
+2017,Female,60-69,Body-building foods,Meat,79.534774,#CD3020
+2017,Female,60-69,Body-building foods,Seafood,73.824791,#58C8EB
+2017,Female,60-69,Body-building foods,Eggs,41.36129,#EB4F50
+2017,Female,60-69,Body-building foods,Soy products,69.627548,#FF8C7B
+2017,Female,60-69,Body-building foods,Milk and dairy,127.160484,#FFB7A6
+2017,Female,60-69,Energy-giving foods,Rice,224.565032,#EE702D
+2017,Female,60-69,Energy-giving foods,Bread,45.150968000000006,#FF8C32
+2017,Female,60-69,Energy-giving foods,Noodles,66.98963,#FFA600
+2017,Female,60-69,Energy-giving foods,Oil,11.179355,#FFDA56
+2017,Female,60-69,Energy-giving foods,Sugar,6.974516,#F9F24D
+2017,Female,60-69,Energy-giving foods,Tubers,50.889773,#FBE0D2
+2017,Female,60-69,Body-regulating foods,Vegetables,321.709749,#4AA52C
+2017,Female,60-69,Body-regulating foods,Fruits,151.065,#B3E49E
+2017,Female,60-69,Body-regulating foods,Mushrooms,20.567502,#8BD76A
+2017,Female,70+,Body-building foods,Meat,65.25416117591622,#CD3020
+2017,Female,70+,Body-building foods,Seafood,74.6958282408377,#58C8EB
+2017,Female,70+,Body-building foods,Eggs,34.45664917905759,#EB4F50
+2017,Female,70+,Body-building foods,Soy products,71.55687992774868,#FF8C7B
+2017,Female,70+,Body-building foods,Milk and dairy,137.20879617696335,#FFB7A6
+2017,Female,70+,Energy-giving foods,Rice,256.23599470575914,#EE702D
+2017,Female,70+,Energy-giving foods,Bread,38.385758618848165,#FF8C32
+2017,Female,70+,Energy-giving foods,Noodles,49.81176952460733,#FFA600
+2017,Female,70+,Energy-giving foods,Oil,8.25130919685864,#FFDA56
+2017,Female,70+,Energy-giving foods,Sugar,7.769528506806282,#F9F24D
+2017,Female,70+,Energy-giving foods,Tubers,57.73380852774869,#FBE0D2
+2017,Female,70+,Body-regulating foods,Vegetables,306.21744654554976,#4AA52C
+2017,Female,70+,Body-regulating foods,Fruits,166.00806282513088,#B3E49E
+2017,Female,70+,Body-regulating foods,Mushrooms,18.073497035602095,#8BD76A
+2017,Male,20-29,Body-building foods,Meat,149.114064,#CD3020
+2017,Male,20-29,Body-building foods,Seafood,50.659228,#58C8EB
+2017,Male,20-29,Body-building foods,Eggs,39.259361,#EB4F50
+2017,Male,20-29,Body-building foods,Soy products,47.865479,#FF8C7B
+2017,Male,20-29,Body-building foods,Milk and dairy,92.397717,#FFB7A6
+2017,Male,20-29,Energy-giving foods,Rice,394.87105,#EE702D
+2017,Male,20-29,Energy-giving foods,Bread,32.383561,#FF8C32
+2017,Male,20-29,Energy-giving foods,Noodles,88.489681,#FFA600
+2017,Male,20-29,Energy-giving foods,Oil,15.16758,#FFDA56
+2017,Male,20-29,Energy-giving foods,Sugar,6.177626,#F9F24D
+2017,Male,20-29,Energy-giving foods,Tubers,51.273721,#FBE0D2
+2017,Male,20-29,Body-regulating foods,Vegetables,264.922558,#4AA52C
+2017,Male,20-29,Body-regulating foods,Fruits,49.550228,#B3E49E
+2017,Male,20-29,Body-regulating foods,Mushrooms,12.142009,#8BD76A
+2017,Male,30-39,Body-building foods,Meat,141.18763,#CD3020
+2017,Male,30-39,Body-building foods,Seafood,55.829225,#58C8EB
+2017,Male,30-39,Body-building foods,Eggs,38.65,#EB4F50
+2017,Male,30-39,Body-building foods,Soy products,52.855839,#FF8C7B
+2017,Male,30-39,Body-building foods,Milk and dairy,83.73882,#FFB7A6
+2017,Male,30-39,Energy-giving foods,Rice,403.539161,#EE702D
+2017,Male,30-39,Energy-giving foods,Bread,36.029192,#FF8C32
+2017,Male,30-39,Energy-giving foods,Noodles,81.590093,#FFA600
+2017,Male,30-39,Energy-giving foods,Oil,14.367391,#FFDA56
+2017,Male,30-39,Energy-giving foods,Sugar,6.176708,#F9F24D
+2017,Male,30-39,Energy-giving foods,Tubers,46.825062,#FBE0D2
+2017,Male,30-39,Body-regulating foods,Vegetables,257.129092,#4AA52C
+2017,Male,30-39,Body-regulating foods,Fruits,43.562112,#B3E49E
+2017,Male,30-39,Body-regulating foods,Mushrooms,15.288088,#8BD76A
+2017,Male,40-49,Body-building foods,Meat,135.269306,#CD3020
+2017,Male,40-49,Body-building foods,Seafood,58.994133,#58C8EB
+2017,Male,40-49,Body-building foods,Eggs,34.549892,#EB4F50
+2017,Male,40-49,Body-building foods,Soy products,57.123145,#FF8C7B
+2017,Male,40-49,Body-building foods,Milk and dairy,78.430803,#FFB7A6
+2017,Male,40-49,Energy-giving foods,Rice,398.56128,#EE702D
+2017,Male,40-49,Energy-giving foods,Bread,40.732972000000004,#FF8C32
+2017,Male,40-49,Energy-giving foods,Noodles,75.715619,#FFA600
+2017,Male,40-49,Energy-giving foods,Oil,13.699566,#FFDA56
+2017,Male,40-49,Energy-giving foods,Sugar,6.513883,#F9F24D
+2017,Male,40-49,Energy-giving foods,Tubers,46.213347,#FBE0D2
+2017,Male,40-49,Body-regulating foods,Vegetables,269.528025,#4AA52C
+2017,Male,40-49,Body-regulating foods,Fruits,51.670065,#B3E49E
+2017,Male,40-49,Body-regulating foods,Mushrooms,14.531052,#8BD76A
+2017,Male,50-59,Body-building foods,Meat,127.509184,#CD3020
+2017,Male,50-59,Body-building foods,Seafood,81.592799,#58C8EB
+2017,Male,50-59,Body-building foods,Eggs,43.290306,#EB4F50
+2017,Male,50-59,Body-building foods,Soy products,63.449168,#FF8C7B
+2017,Male,50-59,Body-building foods,Milk and dairy,85.45,#FFB7A6
+2017,Male,50-59,Energy-giving foods,Rice,399.203776,#EE702D
+2017,Male,50-59,Energy-giving foods,Bread,35.099489999999996,#FF8C32
+2017,Male,50-59,Energy-giving foods,Noodles,65.36734700000001,#FFA600
+2017,Male,50-59,Energy-giving foods,Oil,13.129592,#FFDA56
+2017,Male,50-59,Energy-giving foods,Sugar,5.87398,#F9F24D
+2017,Male,50-59,Energy-giving foods,Tubers,51.06451,#FBE0D2
+2017,Male,50-59,Body-regulating foods,Vegetables,298.871136,#4AA52C
+2017,Male,50-59,Body-regulating foods,Fruits,62.353316,#B3E49E
+2017,Male,50-59,Body-regulating foods,Mushrooms,18.076784,#8BD76A
+2017,Male,60-69,Body-building foods,Meat,106.46627,#CD3020
+2017,Male,60-69,Body-building foods,Seafood,86.154916,#58C8EB
+2017,Male,60-69,Body-building foods,Eggs,45.251943,#EB4F50
+2017,Male,60-69,Body-building foods,Soy products,76.409523,#FF8C7B
+2017,Male,60-69,Body-building foods,Milk and dairy,117.50424,#FFB7A6
+2017,Male,60-69,Energy-giving foods,Rice,353.570504,#EE702D
+2017,Male,60-69,Energy-giving foods,Bread,46.056183000000004,#FF8C32
+2017,Male,60-69,Energy-giving foods,Noodles,77.906201,#FFA600
+2017,Male,60-69,Energy-giving foods,Oil,13.717845,#FFDA56
+2017,Male,60-69,Energy-giving foods,Sugar,7.574735,#F9F24D
+2017,Male,60-69,Energy-giving foods,Tubers,57.073684,#FBE0D2
+2017,Male,60-69,Body-regulating foods,Vegetables,318.181018,#4AA52C
+2017,Male,60-69,Body-regulating foods,Fruits,108.79735,#B3E49E
+2017,Male,60-69,Body-regulating foods,Mushrooms,19.860917,#8BD76A
+2017,Male,70+,Body-building foods,Meat,78.95254119098144,#CD3020
+2017,Male,70+,Body-building foods,Seafood,90.06756817771884,#58C8EB
+2017,Male,70+,Body-building foods,Eggs,40.37652513527851,#EB4F50
+2017,Male,70+,Body-building foods,Soy products,75.20734760477454,#FF8C7B
+2017,Male,70+,Body-building foods,Milk and dairy,134.29986742175066,#FFB7A6
+2017,Male,70+,Energy-giving foods,Rice,329.9795227453581,#EE702D
+2017,Male,70+,Energy-giving foods,Bread,42.93740028647215,#FF8C32
+2017,Male,70+,Energy-giving foods,Noodles,71.36514620689655,#FFA600
+2017,Male,70+,Energy-giving foods,Oil,9.646684594164457,#FFDA56
+2017,Male,70+,Energy-giving foods,Sugar,8.269231167108753,#F9F24D
+2017,Male,70+,Energy-giving foods,Tubers,60.05843538461538,#FBE0D2
+2017,Male,70+,Body-regulating foods,Vegetables,317.341559862069,#4AA52C
+2017,Male,70+,Body-regulating foods,Fruits,167.48156533952255,#B3E49E
+2017,Male,70+,Body-regulating foods,Mushrooms,18.542525175066313,#8BD76A
+2018,Female,20-29,Body-building foods,Meat,121.9,#CD3020
+2018,Female,20-29,Body-building foods,Seafood,43.0,#58C8EB
+2018,Female,20-29,Body-building foods,Eggs,36.4,#EB4F50
+2018,Female,20-29,Body-building foods,Soy products,53.3,#FF8C7B
+2018,Female,20-29,Body-building foods,Milk and dairy,79.1,#FFB7A6
+2018,Female,20-29,Energy-giving foods,Rice,269.3,#EE702D
+2018,Female,20-29,Energy-giving foods,Bread,28.200000000000003,#FF8C32
+2018,Female,20-29,Energy-giving foods,Noodles,51.0,#FFA600
+2018,Female,20-29,Energy-giving foods,Oil,9.8,#FFDA56
+2018,Female,20-29,Energy-giving foods,Sugar,5.2,#F9F24D
+2018,Female,20-29,Energy-giving foods,Tubers,47.5,#FBE0D2
+2018,Female,20-29,Body-regulating foods,Vegetables,240.0,#4AA52C
+2018,Female,20-29,Body-regulating foods,Fruits,50.6,#B3E49E
+2018,Female,20-29,Body-regulating foods,Mushrooms,15.3,#8BD76A
+2018,Female,30-39,Body-building foods,Meat,105.1,#CD3020
+2018,Female,30-39,Body-building foods,Seafood,51.4,#58C8EB
+2018,Female,30-39,Body-building foods,Eggs,37.6,#EB4F50
+2018,Female,30-39,Body-building foods,Soy products,59.9,#FF8C7B
+2018,Female,30-39,Body-building foods,Milk and dairy,99.4,#FFB7A6
+2018,Female,30-39,Energy-giving foods,Rice,267.3,#EE702D
+2018,Female,30-39,Energy-giving foods,Bread,42.4,#FF8C32
+2018,Female,30-39,Energy-giving foods,Noodles,58.50000000000001,#FFA600
+2018,Female,30-39,Energy-giving foods,Oil,11.3,#FFDA56
+2018,Female,30-39,Energy-giving foods,Sugar,5.7,#F9F24D
+2018,Female,30-39,Energy-giving foods,Tubers,45.2,#FBE0D2
+2018,Female,30-39,Body-regulating foods,Vegetables,240.2,#4AA52C
+2018,Female,30-39,Body-regulating foods,Fruits,64.5,#B3E49E
+2018,Female,30-39,Body-regulating foods,Mushrooms,13.8,#8BD76A
+2018,Female,40-49,Body-building foods,Meat,105.7,#CD3020
+2018,Female,40-49,Body-building foods,Seafood,44.0,#58C8EB
+2018,Female,40-49,Body-building foods,Eggs,40.1,#EB4F50
+2018,Female,40-49,Body-building foods,Soy products,57.9,#FF8C7B
+2018,Female,40-49,Body-building foods,Milk and dairy,99.0,#FFB7A6
+2018,Female,40-49,Energy-giving foods,Rice,257.8,#EE702D
+2018,Female,40-49,Energy-giving foods,Bread,40.9,#FF8C32
+2018,Female,40-49,Energy-giving foods,Noodles,60.99999999999999,#FFA600
+2018,Female,40-49,Energy-giving foods,Oil,10.9,#FFDA56
+2018,Female,40-49,Energy-giving foods,Sugar,6.1,#F9F24D
+2018,Female,40-49,Energy-giving foods,Tubers,39.7,#FBE0D2
+2018,Female,40-49,Body-regulating foods,Vegetables,234.9,#4AA52C
+2018,Female,40-49,Body-regulating foods,Fruits,65.5,#B3E49E
+2018,Female,40-49,Body-regulating foods,Mushrooms,13.5,#8BD76A
+2018,Female,50-59,Body-building foods,Meat,93.0,#CD3020
+2018,Female,50-59,Body-building foods,Seafood,65.0,#58C8EB
+2018,Female,50-59,Body-building foods,Eggs,41.6,#EB4F50
+2018,Female,50-59,Body-building foods,Soy products,65.0,#FF8C7B
+2018,Female,50-59,Body-building foods,Milk and dairy,118.8,#FFB7A6
+2018,Female,50-59,Energy-giving foods,Rice,239.3,#EE702D
+2018,Female,50-59,Energy-giving foods,Bread,41.5,#FF8C32
+2018,Female,50-59,Energy-giving foods,Noodles,49.699999999999996,#FFA600
+2018,Female,50-59,Energy-giving foods,Oil,10.8,#FFDA56
+2018,Female,50-59,Energy-giving foods,Sugar,6.7,#F9F24D
+2018,Female,50-59,Energy-giving foods,Tubers,50.9,#FBE0D2
+2018,Female,50-59,Body-regulating foods,Vegetables,272.1,#4AA52C
+2018,Female,50-59,Body-regulating foods,Fruits,86.4,#B3E49E
+2018,Female,50-59,Body-regulating foods,Mushrooms,17.5,#8BD76A
+2018,Female,60-69,Body-building foods,Meat,77.9,#CD3020
+2018,Female,60-69,Body-building foods,Seafood,76.5,#58C8EB
+2018,Female,60-69,Body-building foods,Eggs,44.0,#EB4F50
+2018,Female,60-69,Body-building foods,Soy products,70.4,#FF8C7B
+2018,Female,60-69,Body-building foods,Milk and dairy,135.5,#FFB7A6
+2018,Female,60-69,Energy-giving foods,Rice,242.2,#EE702D
+2018,Female,60-69,Energy-giving foods,Bread,40.9,#FF8C32
+2018,Female,60-69,Energy-giving foods,Noodles,50.8,#FFA600
+2018,Female,60-69,Energy-giving foods,Oil,10.1,#FFDA56
+2018,Female,60-69,Energy-giving foods,Sugar,7.4,#F9F24D
+2018,Female,60-69,Energy-giving foods,Tubers,51.4,#FBE0D2
+2018,Female,60-69,Body-regulating foods,Vegetables,298.0,#4AA52C
+2018,Female,60-69,Body-regulating foods,Fruits,142.9,#B3E49E
+2018,Female,60-69,Body-regulating foods,Mushrooms,20.9,#8BD76A
+2018,Female,70+,Body-building foods,Meat,66.33318872017354,#CD3020
+2018,Female,70+,Body-building foods,Seafood,77.01496746203905,#58C8EB
+2018,Female,70+,Body-building foods,Eggs,39.99674620390456,#EB4F50
+2018,Female,70+,Body-building foods,Soy products,67.07288503253795,#FF8C7B
+2018,Female,70+,Body-building foods,Milk and dairy,127.71052060737527,#FFB7A6
+2018,Female,70+,Energy-giving foods,Rice,255.88633405639914,#EE702D
+2018,Female,70+,Energy-giving foods,Bread,37.321366594360086,#FF8C32
+2018,Female,70+,Energy-giving foods,Noodles,44.94826464208243,#FFA600
+2018,Female,70+,Energy-giving foods,Oil,8.886008676789588,#FFDA56
+2018,Female,70+,Energy-giving foods,Sugar,7.211822125813449,#F9F24D
+2018,Female,70+,Energy-giving foods,Tubers,53.3236442516269,#FBE0D2
+2018,Female,70+,Body-regulating foods,Vegetables,297.2187635574837,#4AA52C
+2018,Female,70+,Body-regulating foods,Fruits,156.54707158351408,#B3E49E
+2018,Female,70+,Body-regulating foods,Mushrooms,17.358026030368762,#8BD76A
+2018,Male,20-29,Body-building foods,Meat,171.3,#CD3020
+2018,Male,20-29,Body-building foods,Seafood,49.6,#58C8EB
+2018,Male,20-29,Body-building foods,Eggs,43.5,#EB4F50
+2018,Male,20-29,Body-building foods,Soy products,49.1,#FF8C7B
+2018,Male,20-29,Body-building foods,Milk and dairy,100.9,#FFB7A6
+2018,Male,20-29,Energy-giving foods,Rice,428.9,#EE702D
+2018,Male,20-29,Energy-giving foods,Bread,33.2,#FF8C32
+2018,Male,20-29,Energy-giving foods,Noodles,75.6,#FFA600
+2018,Male,20-29,Energy-giving foods,Oil,13.8,#FFDA56
+2018,Male,20-29,Energy-giving foods,Sugar,5.5,#F9F24D
+2018,Male,20-29,Energy-giving foods,Tubers,56.2,#FBE0D2
+2018,Male,20-29,Body-regulating foods,Vegetables,261.3,#4AA52C
+2018,Male,20-29,Body-regulating foods,Fruits,49.1,#B3E49E
+2018,Male,20-29,Body-regulating foods,Mushrooms,13.2,#8BD76A
+2018,Male,30-39,Body-building foods,Meat,149.8,#CD3020
+2018,Male,30-39,Body-building foods,Seafood,60.4,#58C8EB
+2018,Male,30-39,Body-building foods,Eggs,39.2,#EB4F50
+2018,Male,30-39,Body-building foods,Soy products,51.2,#FF8C7B
+2018,Male,30-39,Body-building foods,Milk and dairy,78.0,#FFB7A6
+2018,Male,30-39,Energy-giving foods,Rice,417.7,#EE702D
+2018,Male,30-39,Energy-giving foods,Bread,31.400000000000002,#FF8C32
+2018,Male,30-39,Energy-giving foods,Noodles,81.4,#FFA600
+2018,Male,30-39,Energy-giving foods,Oil,13.9,#FFDA56
+2018,Male,30-39,Energy-giving foods,Sugar,6.0,#F9F24D
+2018,Male,30-39,Energy-giving foods,Tubers,51.1,#FBE0D2
+2018,Male,30-39,Body-regulating foods,Vegetables,262.0,#4AA52C
+2018,Male,30-39,Body-regulating foods,Fruits,44.1,#B3E49E
+2018,Male,30-39,Body-regulating foods,Mushrooms,16.0,#8BD76A
+2018,Male,40-49,Body-building foods,Meat,139.9,#CD3020
+2018,Male,40-49,Body-building foods,Seafood,62.4,#58C8EB
+2018,Male,40-49,Body-building foods,Eggs,41.8,#EB4F50
+2018,Male,40-49,Body-building foods,Soy products,56.6,#FF8C7B
+2018,Male,40-49,Body-building foods,Milk and dairy,70.8,#FFB7A6
+2018,Male,40-49,Energy-giving foods,Rice,388.8,#EE702D
+2018,Male,40-49,Energy-giving foods,Bread,35.0,#FF8C32
+2018,Male,40-49,Energy-giving foods,Noodles,75.10000000000001,#FFA600
+2018,Male,40-49,Energy-giving foods,Oil,13.8,#FFDA56
+2018,Male,40-49,Energy-giving foods,Sugar,6.3,#F9F24D
+2018,Male,40-49,Energy-giving foods,Tubers,43.0,#FBE0D2
+2018,Male,40-49,Body-regulating foods,Vegetables,269.4,#4AA52C
+2018,Male,40-49,Body-regulating foods,Fruits,43.4,#B3E49E
+2018,Male,40-49,Body-regulating foods,Mushrooms,15.1,#8BD76A
+2018,Male,50-59,Body-building foods,Meat,144.7,#CD3020
+2018,Male,50-59,Body-building foods,Seafood,70.6,#58C8EB
+2018,Male,50-59,Body-building foods,Eggs,47.2,#EB4F50
+2018,Male,50-59,Body-building foods,Soy products,64.1,#FF8C7B
+2018,Male,50-59,Body-building foods,Milk and dairy,87.5,#FFB7A6
+2018,Male,50-59,Energy-giving foods,Rice,386.6,#EE702D
+2018,Male,50-59,Energy-giving foods,Bread,37.6,#FF8C32
+2018,Male,50-59,Energy-giving foods,Noodles,66.9,#FFA600
+2018,Male,50-59,Energy-giving foods,Oil,14.3,#FFDA56
+2018,Male,50-59,Energy-giving foods,Sugar,5.6,#F9F24D
+2018,Male,50-59,Energy-giving foods,Tubers,49.9,#FBE0D2
+2018,Male,50-59,Body-regulating foods,Vegetables,281.6,#4AA52C
+2018,Male,50-59,Body-regulating foods,Fruits,57.9,#B3E49E
+2018,Male,50-59,Body-regulating foods,Mushrooms,15.6,#8BD76A
+2018,Male,60-69,Body-building foods,Meat,114.9,#CD3020
+2018,Male,60-69,Body-building foods,Seafood,95.6,#58C8EB
+2018,Male,60-69,Body-building foods,Eggs,50.0,#EB4F50
+2018,Male,60-69,Body-building foods,Soy products,75.9,#FF8C7B
+2018,Male,60-69,Body-building foods,Milk and dairy,110.2,#FFB7A6
+2018,Male,60-69,Energy-giving foods,Rice,355.5,#EE702D
+2018,Male,60-69,Energy-giving foods,Bread,38.6,#FF8C32
+2018,Male,60-69,Energy-giving foods,Noodles,61.4,#FFA600
+2018,Male,60-69,Energy-giving foods,Oil,13.0,#FFDA56
+2018,Male,60-69,Energy-giving foods,Sugar,7.4,#F9F24D
+2018,Male,60-69,Energy-giving foods,Tubers,58.8,#FBE0D2
+2018,Male,60-69,Body-regulating foods,Vegetables,312.8,#4AA52C
+2018,Male,60-69,Body-regulating foods,Fruits,106.6,#B3E49E
+2018,Male,60-69,Body-regulating foods,Mushrooms,19.9,#8BD76A
+2018,Male,70+,Body-building foods,Meat,83.310989010989,#CD3020
+2018,Male,70+,Body-building foods,Seafood,88.86593406593406,#58C8EB
+2018,Male,70+,Body-building foods,Eggs,43.14615384615385,#EB4F50
+2018,Male,70+,Body-building foods,Soy products,75.23076923076923,#FF8C7B
+2018,Male,70+,Body-building foods,Milk and dairy,127.88791208791208,#FFB7A6
+2018,Male,70+,Energy-giving foods,Rice,332.12307692307695,#EE702D
+2018,Male,70+,Energy-giving foods,Bread,43.61648351648352,#FF8C32
+2018,Male,70+,Energy-giving foods,Noodles,56.82307692307692,#FFA600
+2018,Male,70+,Energy-giving foods,Oil,10.535164835164835,#FFDA56
+2018,Male,70+,Energy-giving foods,Sugar,7.546153846153847,#F9F24D
+2018,Male,70+,Energy-giving foods,Tubers,55.9956043956044,#FBE0D2
+2018,Male,70+,Body-regulating foods,Vegetables,313.8450549450549,#4AA52C
+2018,Male,70+,Body-regulating foods,Fruits,154.6945054945055,#B3E49E
+2018,Male,70+,Body-regulating foods,Mushrooms,19.141758241758243,#8BD76A
+2019,Female,20-29,Body-building foods,Meat,108.6,#CD3020
+2019,Female,20-29,Body-building foods,Seafood,41.6,#58C8EB
+2019,Female,20-29,Body-building foods,Eggs,34.4,#EB4F50
+2019,Female,20-29,Body-building foods,Soy products,47.7,#FF8C7B
+2019,Female,20-29,Body-building foods,Milk and dairy,104.5,#FFB7A6
+2019,Female,20-29,Energy-giving foods,Rice,254.1,#EE702D
+2019,Female,20-29,Energy-giving foods,Bread,27.8,#FF8C32
+2019,Female,20-29,Energy-giving foods,Noodles,57.300000000000004,#FFA600
+2019,Female,20-29,Energy-giving foods,Oil,10.5,#FFDA56
+2019,Female,20-29,Energy-giving foods,Sugar,5.4,#F9F24D
+2019,Female,20-29,Energy-giving foods,Tubers,35.4,#FBE0D2
+2019,Female,20-29,Body-regulating foods,Vegetables,212.1,#4AA52C
+2019,Female,20-29,Body-regulating foods,Fruits,52.7,#B3E49E
+2019,Female,20-29,Body-regulating foods,Mushrooms,14.2,#8BD76A
+2019,Female,30-39,Body-building foods,Meat,97.9,#CD3020
+2019,Female,30-39,Body-building foods,Seafood,46.3,#58C8EB
+2019,Female,30-39,Body-building foods,Eggs,35.2,#EB4F50
+2019,Female,30-39,Body-building foods,Soy products,43.1,#FF8C7B
+2019,Female,30-39,Body-building foods,Milk and dairy,92.4,#FFB7A6
+2019,Female,30-39,Energy-giving foods,Rice,251.5,#EE702D
+2019,Female,30-39,Energy-giving foods,Bread,40.3,#FF8C32
+2019,Female,30-39,Energy-giving foods,Noodles,56.400000000000006,#FFA600
+2019,Female,30-39,Energy-giving foods,Oil,11.2,#FFDA56
+2019,Female,30-39,Energy-giving foods,Sugar,5.4,#F9F24D
+2019,Female,30-39,Energy-giving foods,Tubers,41.7,#FBE0D2
+2019,Female,30-39,Body-regulating foods,Vegetables,223.2,#4AA52C
+2019,Female,30-39,Body-regulating foods,Fruits,53.2,#B3E49E
+2019,Female,30-39,Body-regulating foods,Mushrooms,14.7,#8BD76A
+2019,Female,40-49,Body-building foods,Meat,110.1,#CD3020
+2019,Female,40-49,Body-building foods,Seafood,46.5,#58C8EB
+2019,Female,40-49,Body-building foods,Eggs,40.5,#EB4F50
+2019,Female,40-49,Body-building foods,Soy products,51.1,#FF8C7B
+2019,Female,40-49,Body-building foods,Milk and dairy,105.7,#FFB7A6
+2019,Female,40-49,Energy-giving foods,Rice,263.8,#EE702D
+2019,Female,40-49,Energy-giving foods,Bread,43.0,#FF8C32
+2019,Female,40-49,Energy-giving foods,Noodles,50.6,#FFA600
+2019,Female,40-49,Energy-giving foods,Oil,11.2,#FFDA56
+2019,Female,40-49,Energy-giving foods,Sugar,6.0,#F9F24D
+2019,Female,40-49,Energy-giving foods,Tubers,43.5,#FBE0D2
+2019,Female,40-49,Body-regulating foods,Vegetables,241.2,#4AA52C
+2019,Female,40-49,Body-regulating foods,Fruits,60.5,#B3E49E
+2019,Female,40-49,Body-regulating foods,Mushrooms,16.4,#8BD76A
+2019,Female,50-59,Body-building foods,Meat,90.8,#CD3020
+2019,Female,50-59,Body-building foods,Seafood,52.5,#58C8EB
+2019,Female,50-59,Body-building foods,Eggs,38.0,#EB4F50
+2019,Female,50-59,Body-building foods,Soy products,62.1,#FF8C7B
+2019,Female,50-59,Body-building foods,Milk and dairy,115.8,#FFB7A6
+2019,Female,50-59,Energy-giving foods,Rice,238.6,#EE702D
+2019,Female,50-59,Energy-giving foods,Bread,39.0,#FF8C32
+2019,Female,50-59,Energy-giving foods,Noodles,52.800000000000004,#FFA600
+2019,Female,50-59,Energy-giving foods,Oil,11.1,#FFDA56
+2019,Female,50-59,Energy-giving foods,Sugar,6.3,#F9F24D
+2019,Female,50-59,Energy-giving foods,Tubers,38.9,#FBE0D2
+2019,Female,50-59,Body-regulating foods,Vegetables,260.7,#4AA52C
+2019,Female,50-59,Body-regulating foods,Fruits,84.7,#B3E49E
+2019,Female,50-59,Body-regulating foods,Mushrooms,16.2,#8BD76A
+2019,Female,60-69,Body-building foods,Meat,82.1,#CD3020
+2019,Female,60-69,Body-building foods,Seafood,70.4,#58C8EB
+2019,Female,60-69,Body-building foods,Eggs,40.6,#EB4F50
+2019,Female,60-69,Body-building foods,Soy products,78.4,#FF8C7B
+2019,Female,60-69,Body-building foods,Milk and dairy,127.9,#FFB7A6
+2019,Female,60-69,Energy-giving foods,Rice,228.3,#EE702D
+2019,Female,60-69,Energy-giving foods,Bread,44.1,#FF8C32
+2019,Female,60-69,Energy-giving foods,Noodles,58.9,#FFA600
+2019,Female,60-69,Energy-giving foods,Oil,10.2,#FFDA56
+2019,Female,60-69,Energy-giving foods,Sugar,6.6,#F9F24D
+2019,Female,60-69,Energy-giving foods,Tubers,51.9,#FBE0D2
+2019,Female,60-69,Body-regulating foods,Vegetables,309.8,#4AA52C
+2019,Female,60-69,Body-regulating foods,Fruits,138.8,#B3E49E
+2019,Female,60-69,Body-regulating foods,Mushrooms,22.2,#8BD76A
+2019,Female,70+,Body-building foods,Meat,68.46610978520287,#CD3020
+2019,Female,70+,Body-building foods,Seafood,76.76372315035799,#58C8EB
+2019,Female,70+,Body-building foods,Eggs,41.239856801909305,#EB4F50
+2019,Female,70+,Body-building foods,Soy products,69.99045346062053,#FF8C7B
+2019,Female,70+,Body-building foods,Milk and dairy,127.00405727923626,#FFB7A6
+2019,Female,70+,Energy-giving foods,Rice,244.00167064439142,#EE702D
+2019,Female,70+,Energy-giving foods,Bread,40.521718377088305,#FF8C32
+2019,Female,70+,Energy-giving foods,Noodles,47.06825775656324,#FFA600
+2019,Female,70+,Energy-giving foods,Oil,9.108830548926015,#FFDA56
+2019,Female,70+,Energy-giving foods,Sugar,7.206682577565633,#F9F24D
+2019,Female,70+,Energy-giving foods,Tubers,57.75704057279236,#FBE0D2
+2019,Female,70+,Body-regulating foods,Vegetables,300.2112171837709,#4AA52C
+2019,Female,70+,Body-regulating foods,Fruits,160.3651551312649,#B3E49E
+2019,Female,70+,Body-regulating foods,Mushrooms,18.197613365155128,#8BD76A
+2019,Male,20-29,Body-building foods,Meat,152.8,#CD3020
+2019,Male,20-29,Body-building foods,Seafood,60.0,#58C8EB
+2019,Male,20-29,Body-building foods,Eggs,43.4,#EB4F50
+2019,Male,20-29,Body-building foods,Soy products,44.7,#FF8C7B
+2019,Male,20-29,Body-building foods,Milk and dairy,119.3,#FFB7A6
+2019,Male,20-29,Energy-giving foods,Rice,415.2,#EE702D
+2019,Male,20-29,Energy-giving foods,Bread,41.3,#FF8C32
+2019,Male,20-29,Energy-giving foods,Noodles,68.9,#FFA600
+2019,Male,20-29,Energy-giving foods,Oil,14.2,#FFDA56
+2019,Male,20-29,Energy-giving foods,Sugar,6.2,#F9F24D
+2019,Male,20-29,Energy-giving foods,Tubers,47.1,#FBE0D2
+2019,Male,20-29,Body-regulating foods,Vegetables,233.0,#4AA52C
+2019,Male,20-29,Body-regulating foods,Fruits,41.2,#B3E49E
+2019,Male,20-29,Body-regulating foods,Mushrooms,14.2,#8BD76A
+2019,Male,30-39,Body-building foods,Meat,137.8,#CD3020
+2019,Male,30-39,Body-building foods,Seafood,56.2,#58C8EB
+2019,Male,30-39,Body-building foods,Eggs,40.7,#EB4F50
+2019,Male,30-39,Body-building foods,Soy products,45.3,#FF8C7B
+2019,Male,30-39,Body-building foods,Milk and dairy,59.8,#FFB7A6
+2019,Male,30-39,Energy-giving foods,Rice,389.6,#EE702D
+2019,Male,30-39,Energy-giving foods,Bread,33.4,#FF8C32
+2019,Male,30-39,Energy-giving foods,Noodles,78.4,#FFA600
+2019,Male,30-39,Energy-giving foods,Oil,13.7,#FFDA56
+2019,Male,30-39,Energy-giving foods,Sugar,5.5,#F9F24D
+2019,Male,30-39,Energy-giving foods,Tubers,43.6,#FBE0D2
+2019,Male,30-39,Body-regulating foods,Vegetables,258.9,#4AA52C
+2019,Male,30-39,Body-regulating foods,Fruits,32.9,#B3E49E
+2019,Male,30-39,Body-regulating foods,Mushrooms,17.0,#8BD76A
+2019,Male,40-49,Body-building foods,Meat,152.8,#CD3020
+2019,Male,40-49,Body-building foods,Seafood,59.9,#58C8EB
+2019,Male,40-49,Body-building foods,Eggs,40.2,#EB4F50
+2019,Male,40-49,Body-building foods,Soy products,50.3,#FF8C7B
+2019,Male,40-49,Body-building foods,Milk and dairy,85.2,#FFB7A6
+2019,Male,40-49,Energy-giving foods,Rice,384.8,#EE702D
+2019,Male,40-49,Energy-giving foods,Bread,34.9,#FF8C32
+2019,Male,40-49,Energy-giving foods,Noodles,65.8,#FFA600
+2019,Male,40-49,Energy-giving foods,Oil,14.6,#FFDA56
+2019,Male,40-49,Energy-giving foods,Sugar,5.8,#F9F24D
+2019,Male,40-49,Energy-giving foods,Tubers,53.4,#FBE0D2
+2019,Male,40-49,Body-regulating foods,Vegetables,253.0,#4AA52C
+2019,Male,40-49,Body-regulating foods,Fruits,49.3,#B3E49E
+2019,Male,40-49,Body-regulating foods,Mushrooms,13.7,#8BD76A
+2019,Male,50-59,Body-building foods,Meat,126.4,#CD3020
+2019,Male,50-59,Body-building foods,Seafood,67.4,#58C8EB
+2019,Male,50-59,Body-building foods,Eggs,42.6,#EB4F50
+2019,Male,50-59,Body-building foods,Soy products,65.0,#FF8C7B
+2019,Male,50-59,Body-building foods,Milk and dairy,83.6,#FFB7A6
+2019,Male,50-59,Energy-giving foods,Rice,371.1,#EE702D
+2019,Male,50-59,Energy-giving foods,Bread,39.599999999999994,#FF8C32
+2019,Male,50-59,Energy-giving foods,Noodles,66.6,#FFA600
+2019,Male,50-59,Energy-giving foods,Oil,13.3,#FFDA56
+2019,Male,50-59,Energy-giving foods,Sugar,5.8,#F9F24D
+2019,Male,50-59,Energy-giving foods,Tubers,47.1,#FBE0D2
+2019,Male,50-59,Body-regulating foods,Vegetables,278.2,#4AA52C
+2019,Male,50-59,Body-regulating foods,Fruits,53.4,#B3E49E
+2019,Male,50-59,Body-regulating foods,Mushrooms,13.8,#8BD76A
+2019,Male,60-69,Body-building foods,Meat,108.0,#CD3020
+2019,Male,60-69,Body-building foods,Seafood,85.6,#58C8EB
+2019,Male,60-69,Body-building foods,Eggs,47.1,#EB4F50
+2019,Male,60-69,Body-building foods,Soy products,69.7,#FF8C7B
+2019,Male,60-69,Body-building foods,Milk and dairy,105.8,#FFB7A6
+2019,Male,60-69,Energy-giving foods,Rice,339.1,#EE702D
+2019,Male,60-69,Energy-giving foods,Bread,45.9,#FF8C32
+2019,Male,60-69,Energy-giving foods,Noodles,68.10000000000001,#FFA600
+2019,Male,60-69,Energy-giving foods,Oil,12.6,#FFDA56
+2019,Male,60-69,Energy-giving foods,Sugar,6.8,#F9F24D
+2019,Male,60-69,Energy-giving foods,Tubers,50.2,#FBE0D2
+2019,Male,60-69,Body-regulating foods,Vegetables,304.3,#4AA52C
+2019,Male,60-69,Body-regulating foods,Fruits,96.8,#B3E49E
+2019,Male,60-69,Body-regulating foods,Mushrooms,22.6,#8BD76A
+2019,Male,70+,Body-building foods,Meat,86.46176890156919,#CD3020
+2019,Male,70+,Body-building foods,Seafood,92.74051355206848,#58C8EB
+2019,Male,70+,Body-building foods,Eggs,44.03281027104137,#EB4F50
+2019,Male,70+,Body-building foods,Soy products,72.13152639087018,#FF8C7B
+2019,Male,70+,Body-building foods,Milk and dairy,128.49686162624823,#FFB7A6
+2019,Male,70+,Energy-giving foods,Rice,328.68930099857346,#EE702D
+2019,Male,70+,Energy-giving foods,Bread,41.530242510699004,#FF8C32
+2019,Male,70+,Energy-giving foods,Noodles,63.85920114122682,#FFA600
+2019,Male,70+,Energy-giving foods,Oil,10.674179743223965,#FFDA56
+2019,Male,70+,Energy-giving foods,Sugar,7.471611982881599,#F9F24D
+2019,Male,70+,Energy-giving foods,Tubers,58.86319543509272,#FBE0D2
+2019,Male,70+,Body-regulating foods,Vegetables,322.8764621968616,#4AA52C
+2019,Male,70+,Body-regulating foods,Fruits,145.61155492154066,#B3E49E
+2019,Male,70+,Body-regulating foods,Mushrooms,19.03480741797432,#8BD76A

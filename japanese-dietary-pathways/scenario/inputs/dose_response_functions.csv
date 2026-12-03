@@ -1,0 +1,12 @@
+outcome,exposure,NHNS_ids,role,dose_g_day,estimate,lower,upper,effect_measure,function,table_start_g,table_end_g,doi,source_location
+CHD,fruit_veg,"25,26,27,28,29,30,31,32,33,34,35,39,40,41,42,43",primary,,,,,RR,interpolate log(RR); constant outside source table,35.6,900.0,10.1093/ije/dyw319,S8 incidence
+CHD,fish,"48,49,50,51,52,56,57",primary,20.0,0.96,0.95,0.97,RR,log-linear without an imposed cap,,,10.3390/nu12082278,Fig. 4 incidence
+CHD,processed_meat,63,primary,50.0,1.27,1.09,1.49,RR,log-linear without an imposed cap,,,10.1080/10408398.2017.1392288,Processed meat / CHD; three prospective studies
+Stroke,fruit_veg,"25,26,27,28,29,30,31,32,33,34,35,39,40,41,42,43",primary,,,,,RR,interpolate log(RR); constant outside source table,34.3,900.0,10.1093/ije/dyw319,S10 incidence
+Colorectal cancer,red_meat,"61,62,64",primary,100.0,1.12,1.06,1.19,RR,log-linear without an imposed cap,,,10.1002/ijc.31198,"Red meat, per 100 g/day"
+Colorectal cancer,processed_meat,63,primary,50.0,1.17,1.1,1.23,RR,log-linear without an imposed cap,,,10.1002/ijc.31198,"Processed meat, per 50 g/day"
+Colorectal cancer,dairy,"71,72,73,74,75",primary,,,,,RR,interpolate log(RR); constant outside source table,0.0,1200.0,10.1002/ijc.31198,Table 1
+Colorectal cancer,vegetables,"25,26,27,28,29,30,31,32,33,34,35",primary,,,,,RR,interpolate log(RR); constant outside source table,0.0,480.0,10.1002/ijc.31198,Table 1
+Colorectal cancer,fruit,"39,40,41,42,43",primary,,,,,RR,interpolate log(RR); constant outside source table,0.0,480.0,10.1002/ijc.31198,Table 1
+Type 2 diabetes,red_meat,"61,62,64",primary,100.0,1.1,1.06,1.15,HR,log-linear without an imposed cap,,,10.1016/S2213-8587(24)00179-7,Fig. 2; incident T2D
+Type 2 diabetes,processed_meat,63,primary,50.0,1.15,1.11,1.2,HR,log-linear without an imposed cap,,,10.1016/S2213-8587(24)00179-7,Fig. 2; incident T2D

@@ -1,0 +1,13 @@
+age_years,sex,NHNS_year,diet,original_g_P_to_unspecified_water_person_day,corrected_g_P_to_unspecified_water_person_day
+20-29,Women,2019,Baseline,7.405,0.75
+20-29,Men,2019,Baseline,9.986,1.011
+30-39,Women,2019,Baseline,7.313,0.741
+30-39,Men,2019,Baseline,9.202,0.932
+40-49,Women,2019,Baseline,7.708,0.781
+40-49,Men,2019,Baseline,9.81,0.993
+50-59,Women,2019,Baseline,7.494,0.759
+50-59,Men,2019,Baseline,9.702,0.982
+60-69,Women,2019,Baseline,7.537,0.764
+60-69,Men,2019,Baseline,9.398,0.951
+70+,Women,2019,Baseline,6.976,0.706
+70+,Men,2019,Baseline,8.619,0.872

@@ -1,0 +1,15 @@
+﻿food_group,component,nhns_labels,color
+Body-building foods,Meat,肉類,#CD3020
+Body-building foods,Seafood,魚介類,#58C8EB
+Body-building foods,Eggs,卵類,#EB4F50
+Body-building foods,Soy products,大豆・加工品,#FF8C7B
+Body-building foods,Milk and dairy,牛乳・乳製品,#FFB7A6
+Energy-giving foods,Rice,米・加工品,#EE702D
+Energy-giving foods,Bread,パン類(菓子パンを除く) + 菓子パン類,#FF8C32
+Energy-giving foods,Noodles,"うどん,中華めん類 + 即席中華めん + パスタ類 + そば・加工品",#FFA600
+Energy-giving foods,Oil,油脂類,#FFDA56
+Energy-giving foods,Sugar,砂糖・甘味料類,#F9F24D
+Energy-giving foods,Tubers,いも類,#FBE0D2
+Body-regulating foods,Vegetables,野菜類,#4AA52C
+Body-regulating foods,Fruits,果実類,#B3E49E
+Body-regulating foods,Mushrooms,きのこ類,#8BD76A

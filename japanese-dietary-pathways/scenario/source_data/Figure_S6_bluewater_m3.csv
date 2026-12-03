@@ -1,0 +1,100 @@
+scenario,food_group,pct_of_baseline,metric
+Ani-25,Grains / tubers,0.0,bluewater_m3
+Ani-25,Sugar,0.0,bluewater_m3
+Ani-25,Legumes / nuts,3.9,bluewater_m3
+Ani-25,Vegetables / fungi,0.6,bluewater_m3
+Ani-25,Fruit,0.4,bluewater_m3
+Ani-25,Fish,-0.1,bluewater_m3
+Ani-25,Meat / eggs,-5.3,bluewater_m3
+Ani-25,Dairy,-1.1,bluewater_m3
+Ani-25,Fats,0.0,bluewater_m3
+Ani-25,Sweets / beverages,0.0,bluewater_m3
+Ani-25,Condiments,0.0,bluewater_m3
+Ani-50,Grains / tubers,0.0,bluewater_m3
+Ani-50,Sugar,0.0,bluewater_m3
+Ani-50,Legumes / nuts,7.9,bluewater_m3
+Ani-50,Vegetables / fungi,1.2,bluewater_m3
+Ani-50,Fruit,0.9,bluewater_m3
+Ani-50,Fish,-0.3,bluewater_m3
+Ani-50,Meat / eggs,-10.5,bluewater_m3
+Ani-50,Dairy,-2.1,bluewater_m3
+Ani-50,Fats,0.0,bluewater_m3
+Ani-50,Sweets / beverages,0.0,bluewater_m3
+Ani-50,Condiments,0.0,bluewater_m3
+Ani-75,Grains / tubers,0.0,bluewater_m3
+Ani-75,Sugar,0.0,bluewater_m3
+Ani-75,Legumes / nuts,11.8,bluewater_m3
+Ani-75,Vegetables / fungi,1.8,bluewater_m3
+Ani-75,Fruit,1.3,bluewater_m3
+Ani-75,Fish,-0.4,bluewater_m3
+Ani-75,Meat / eggs,-15.8,bluewater_m3
+Ani-75,Dairy,-3.2,bluewater_m3
+Ani-75,Fats,0.0,bluewater_m3
+Ani-75,Sweets / beverages,0.0,bluewater_m3
+Ani-75,Condiments,0.0,bluewater_m3
+Ani-100,Grains / tubers,0.0,bluewater_m3
+Ani-100,Sugar,0.0,bluewater_m3
+Ani-100,Legumes / nuts,15.7,bluewater_m3
+Ani-100,Vegetables / fungi,2.4,bluewater_m3
+Ani-100,Fruit,1.7,bluewater_m3
+Ani-100,Fish,-0.5,bluewater_m3
+Ani-100,Meat / eggs,-21.1,bluewater_m3
+Ani-100,Dairy,-4.3,bluewater_m3
+Ani-100,Fats,0.0,bluewater_m3
+Ani-100,Sweets / beverages,0.0,bluewater_m3
+Ani-100,Condiments,0.0,bluewater_m3
+PSC,Grains / tubers,0.0,bluewater_m3
+PSC,Sugar,0.0,bluewater_m3
+PSC,Legumes / nuts,8.0,bluewater_m3
+PSC,Vegetables / fungi,1.2,bluewater_m3
+PSC,Fruit,0.8,bluewater_m3
+PSC,Fish,0.0,bluewater_m3
+PSC,Meat / eggs,-18.1,bluewater_m3
+PSC,Dairy,0.0,bluewater_m3
+PSC,Fats,0.0,bluewater_m3
+PSC,Sweets / beverages,0.0,bluewater_m3
+PSC,Condiments,0.0,bluewater_m3
+VGT,Grains / tubers,0.0,bluewater_m3
+VGT,Sugar,0.0,bluewater_m3
+VGT,Legumes / nuts,11.1,bluewater_m3
+VGT,Vegetables / fungi,1.7,bluewater_m3
+VGT,Fruit,1.2,bluewater_m3
+VGT,Fish,-0.5,bluewater_m3
+VGT,Meat / eggs,-18.1,bluewater_m3
+VGT,Dairy,0.0,bluewater_m3
+VGT,Fats,0.1,bluewater_m3
+VGT,Sweets / beverages,0.0,bluewater_m3
+VGT,Condiments,0.0,bluewater_m3
+VGN,Grains / tubers,0.0,bluewater_m3
+VGN,Sugar,0.0,bluewater_m3
+VGN,Legumes / nuts,15.7,bluewater_m3
+VGN,Vegetables / fungi,2.4,bluewater_m3
+VGN,Fruit,1.7,bluewater_m3
+VGN,Fish,-0.5,bluewater_m3
+VGN,Meat / eggs,-21.1,bluewater_m3
+VGN,Dairy,-4.3,bluewater_m3
+VGN,Fats,0.9,bluewater_m3
+VGN,Sweets / beverages,0.0,bluewater_m3
+VGN,Condiments,-1.9,bluewater_m3
+WSK,Grains / tubers,0.1,bluewater_m3
+WSK,Sugar,0.0,bluewater_m3
+WSK,Legumes / nuts,1.6,bluewater_m3
+WSK,Vegetables / fungi,0.3,bluewater_m3
+WSK,Fruit,1.8,bluewater_m3
+WSK,Fish,0.1,bluewater_m3
+WSK,Meat / eggs,-5.8,bluewater_m3
+WSK,Dairy,0.0,bluewater_m3
+WSK,Fats,0.0,bluewater_m3
+WSK,Sweets / beverages,-1.7,bluewater_m3
+WSK,Condiments,0.0,bluewater_m3
+Flex,Grains / tubers,-12.6,bluewater_m3
+Flex,Sugar,0.0,bluewater_m3
+Flex,Legumes / nuts,13.9,bluewater_m3
+Flex,Vegetables / fungi,0.0,bluewater_m3
+Flex,Fruit,1.4,bluewater_m3
+Flex,Fish,0.0,bluewater_m3
+Flex,Meat / eggs,-15.7,bluewater_m3
+Flex,Dairy,0.0,bluewater_m3
+Flex,Fats,0.2,bluewater_m3
+Flex,Sweets / beverages,0.0,bluewater_m3
+Flex,Condiments,0.0,bluewater_m3

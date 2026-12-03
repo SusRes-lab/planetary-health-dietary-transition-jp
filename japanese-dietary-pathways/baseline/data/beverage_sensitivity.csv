@@ -1,0 +1,5 @@
+Case,RTD_tea,RTD_coffee,GHG,GHG_change_pct
+main_FIES_RPS,0.361,0.487,2.687,0.0
+production_based,0.617,0.517,2.731,1.6
+all_brewed,0.0,0.0,2.553,-5.0
+all_RTD,1.0,1.0,2.868,6.7

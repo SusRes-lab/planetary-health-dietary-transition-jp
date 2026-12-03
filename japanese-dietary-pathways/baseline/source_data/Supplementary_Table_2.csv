@@ -1,0 +1,16 @@
+Control variable and source,Original annual budget or area,Sector allocation,Food or agriculture budget,Daily per-person value
+"Climate, 2 °C, EAT–Lancet option Gebara 2025 G5",10.000 Gt CO2e/yr,50.00%,5.000 Gt CO2e/yr,1.757 kg CO2e
+"Climate, 1.5 °C, P1 Gebara 2025 G6",8.532 Gt CO2e/yr,16.52%,1.409 Gt CO2e/yr,0.495 kg CO2e
+"Climate, 1.5 °C, P2 Gebara 2025 G7",8.532 Gt CO2e/yr,22.74%,1.940 Gt CO2e/yr,0.682 kg CO2e
+"Climate, 2 °C, P1 Gebara 2025 G8",15.853 Gt CO2e/yr,16.52%,2.618 Gt CO2e/yr,0.920 kg CO2e
+"Climate, 2 °C, P2 Gebara 2025 G9",15.853 Gt CO2e/yr,22.74%,3.604 Gt CO2e/yr,1.267 kg CO2e
+"Climate, 350 ppm, P1 Gebara 2025 G10",4.785 Gt CO2e/yr,16.52%,0.790 Gt CO2e/yr,0.278 kg CO2e
+"Climate, 350 ppm, P2 Gebara 2025 G11",4.785 Gt CO2e/yr,22.74%,1.088 Gt CO2e/yr,0.382 kg CO2e
+"Climate, displayed mean Gebara 2025 G12",Seven options above,Mean of allocated budgets,2.350 Gt CO2e/yr,0.826 kg CO2e
+"Climate, all-GHG sensitivity Gebara 2025 G6–G11",Six all-GHG options,Mean of allocated budgets,1.908 Gt CO2e/yr,0.671 kg CO2e
+"Cropland, EAT–Lancet 2019",13.0 million km2,Food production,13.0 million km2,4.569 m2·year
+"Cropland, Springmann 2018",12.6 million km2,Cropland in food model,12.6 million km2,4.429 m2·year
+"Blue water, EAT–Lancet 2019","2,800 km3/yr",≈90% for food,"2,500 km3/yr",0.879 m3
+"Blue water, Springmann 2018","2,800 km3/yr",≈71% for agriculture,"1,980 km3/yr",0.696 m3
+"Mineral P, EAT–Lancet 2019",8 Tg P/yr,Food production,8 Tg P/yr,2.812 g P
+"Mineral P, Springmann 2018",16 Tg P/yr,Food production,16 Tg P/yr,5.624 g P

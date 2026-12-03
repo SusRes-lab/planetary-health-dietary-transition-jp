@@ -1,0 +1,35 @@
+scenario,main_scenario,rule
+2019,2019,2019 baseline
+Ani-25,Ani-25,"2/3 pulses and soy, 1/3 vegetables and fruit (main)"
+Ani-25_legacy_75,Ani-25,"75% pulses and soy, 25% vegetables and fruit"
+Ani-25_equal_four,Ani-25,"Equal energy to grains, pulses, vegetables and fruit"
+Ani-25_baseline_plant_mix,Ani-25,Baseline energy mix of these four pools
+Ani-50,Ani-50,"2/3 pulses and soy, 1/3 vegetables and fruit (main)"
+Ani-50_legacy_75,Ani-50,"75% pulses and soy, 25% vegetables and fruit"
+Ani-50_equal_four,Ani-50,"Equal energy to grains, pulses, vegetables and fruit"
+Ani-50_baseline_plant_mix,Ani-50,Baseline energy mix of these four pools
+Ani-75,Ani-75,"2/3 pulses and soy, 1/3 vegetables and fruit (main)"
+Ani-75_legacy_75,Ani-75,"75% pulses and soy, 25% vegetables and fruit"
+Ani-75_equal_four,Ani-75,"Equal energy to grains, pulses, vegetables and fruit"
+Ani-75_baseline_plant_mix,Ani-75,Baseline energy mix of these four pools
+Ani-100,Ani-100,"2/3 pulses and soy, 1/3 vegetables and fruit (main)"
+Ani-100_legacy_75,Ani-100,"75% pulses and soy, 25% vegetables and fruit"
+Ani-100_equal_four,Ani-100,"Equal energy to grains, pulses, vegetables and fruit"
+Ani-100_baseline_plant_mix,Ani-100,Baseline energy mix of these four pools
+PSC,PSC,Released meat energy to pulses and produce (main)
+PSC_add_fish,PSC,Two-thirds of released meat energy to fish
+VGT,VGT,Main
+VGN,VGN,Main
+VGN_soy,VGN,Dairy energy replaced by plain soy drink
+VGN_soy_fort,VGN,Dairy energy replaced by fortified soy drink
+WSK,WSK,"Reported energy / 2,200 kcal; equal fish and soy protein exchange"
+WSK_absolute,WSK,Unscaled absolute targets
+WSK_anchor2000,WSK,"Reported energy / 2,000 kcal"
+WSK_fish,WSK,Absolute food targets; exchanged protein from fish only
+WSK_soy,WSK,Absolute food targets; exchanged protein from soy only
+WSK_salt7,WSK,Absolute food targets; main plus salt reduction
+Flex,Flex,"Pooled pulse target, Japanese soy/pulse mix (main)"
+Flex split,Flex,Separate soy (25 g) and other pulse (50 g) targets
+Flex_S6_fixed,Flex,Targets not scaled to group energy
+Flex_fish_point,Flex,"Fish as a point value, not a minimum"
+Flex_range,Flex,Japanese 2019 intake kept within the reference ranges

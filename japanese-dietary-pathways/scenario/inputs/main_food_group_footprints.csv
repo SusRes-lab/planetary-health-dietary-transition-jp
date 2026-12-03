@@ -1,0 +1,1189 @@
+scenario,sex,age,food_group,new_GHG_kg,new_cropland_m2yr,new_bluewater_m3,new_P_g
+Ani-100,Female,20-29,Condiments,0.08,0.14,0.01,0.18
+Ani-100,Female,20-29,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Female,20-29,Fats,0.06,0.17,0.012,0.08
+Ani-100,Female,20-29,Fish,0.0,0.0,0.0,0.0
+Ani-100,Female,20-29,Fruit,0.12,0.14,0.006,0.6
+Ani-100,Female,20-29,Grains / tubers,0.3,0.42,0.126,1.92
+Ani-100,Female,20-29,Legumes / nuts,0.34,0.75,0.052,1.0
+Ani-100,Female,20-29,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+Ani-100,Female,20-29,Sweets / beverages,0.38,0.14,0.016,0.9
+Ani-100,Female,20-29,Vegetables / fungi,0.36,0.24,0.01,1.72
+Ani-100,Female,30-39,Condiments,0.09,0.14,0.012,0.18
+Ani-100,Female,30-39,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Female,30-39,Fats,0.06,0.17,0.012,0.08
+Ani-100,Female,30-39,Fish,0.0,0.0,0.0,0.0
+Ani-100,Female,30-39,Fruit,0.12,0.15,0.006,0.64
+Ani-100,Female,30-39,Grains / tubers,0.31,0.44,0.128,2.04
+Ani-100,Female,30-39,Legumes / nuts,0.29,0.68,0.046,1.0
+Ani-100,Female,30-39,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+Ani-100,Female,30-39,Sweets / beverages,0.47,0.16,0.016,1.1
+Ani-100,Female,30-39,Vegetables / fungi,0.34,0.23,0.01,1.64
+Ani-100,Female,40-49,Condiments,0.08,0.14,0.01,0.18
+Ani-100,Female,40-49,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Female,40-49,Fats,0.06,0.17,0.012,0.08
+Ani-100,Female,40-49,Fish,0.0,0.0,0.0,0.0
+Ani-100,Female,40-49,Fruit,0.14,0.18,0.008,0.78
+Ani-100,Female,40-49,Grains / tubers,0.33,0.45,0.134,2.12
+Ani-100,Female,40-49,Legumes / nuts,0.34,0.77,0.054,1.12
+Ani-100,Female,40-49,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+Ani-100,Female,40-49,Sweets / beverages,0.52,0.17,0.018,1.14
+Ani-100,Female,40-49,Vegetables / fungi,0.39,0.24,0.012,1.78
+Ani-100,Female,50-59,Condiments,0.09,0.16,0.012,0.18
+Ani-100,Female,50-59,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Female,50-59,Fats,0.05,0.17,0.012,0.08
+Ani-100,Female,50-59,Fish,0.0,0.0,0.0,0.0
+Ani-100,Female,50-59,Fruit,0.17,0.22,0.01,0.96
+Ani-100,Female,50-59,Grains / tubers,0.3,0.42,0.12,1.98
+Ani-100,Female,50-59,Legumes / nuts,0.31,0.71,0.048,1.04
+Ani-100,Female,50-59,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+Ani-100,Female,50-59,Sweets / beverages,0.58,0.2,0.022,1.3
+Ani-100,Female,50-59,Vegetables / fungi,0.35,0.22,0.01,1.56
+Ani-100,Female,60-69,Condiments,0.1,0.16,0.012,0.2
+Ani-100,Female,60-69,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Female,60-69,Fats,0.05,0.16,0.01,0.08
+Ani-100,Female,60-69,Fish,0.0,0.0,0.0,0.0
+Ani-100,Female,60-69,Fruit,0.24,0.31,0.014,1.32
+Ani-100,Female,60-69,Grains / tubers,0.3,0.43,0.118,2.06
+Ani-100,Female,60-69,Legumes / nuts,0.36,0.81,0.056,1.22
+Ani-100,Female,60-69,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+Ani-100,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+Ani-100,Female,60-69,Vegetables / fungi,0.39,0.23,0.01,1.64
+Ani-100,Female,70+,Condiments,0.08,0.14,0.012,0.18
+Ani-100,Female,70+,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Female,70+,Fats,0.05,0.14,0.01,0.06
+Ani-100,Female,70+,Fish,0.0,0.0,0.0,0.0
+Ani-100,Female,70+,Fruit,0.26,0.34,0.014,1.46
+Ani-100,Female,70+,Grains / tubers,0.31,0.43,0.122,2.04
+Ani-100,Female,70+,Legumes / nuts,0.34,0.75,0.052,1.1
+Ani-100,Female,70+,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Female,70+,Sugar,0.01,0.01,0.0,0.1
+Ani-100,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+Ani-100,Female,70+,Vegetables / fungi,0.36,0.21,0.01,1.5
+Ani-100,Male,20-29,Condiments,0.11,0.21,0.016,0.22
+Ani-100,Male,20-29,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Male,20-29,Fats,0.06,0.23,0.016,0.1
+Ani-100,Male,20-29,Fish,0.0,0.0,0.0,0.0
+Ani-100,Male,20-29,Fruit,0.1,0.12,0.006,0.52
+Ani-100,Male,20-29,Grains / tubers,0.47,0.63,0.202,2.84
+Ani-100,Male,20-29,Legumes / nuts,0.49,1.02,0.07,1.42
+Ani-100,Male,20-29,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+Ani-100,Male,20-29,Sweets / beverages,0.42,0.15,0.018,0.94
+Ani-100,Male,20-29,Vegetables / fungi,0.47,0.31,0.014,2.32
+Ani-100,Male,30-39,Condiments,0.1,0.17,0.012,0.22
+Ani-100,Male,30-39,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Male,30-39,Fats,0.07,0.22,0.016,0.1
+Ani-100,Male,30-39,Fish,0.0,0.0,0.0,0.0
+Ani-100,Male,30-39,Fruit,0.09,0.1,0.004,0.42
+Ani-100,Male,30-39,Grains / tubers,0.43,0.59,0.19,2.62
+Ani-100,Male,30-39,Legumes / nuts,0.41,0.9,0.062,1.22
+Ani-100,Male,30-39,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+Ani-100,Male,30-39,Sweets / beverages,0.6,0.2,0.02,1.24
+Ani-100,Male,30-39,Vegetables / fungi,0.46,0.31,0.014,2.24
+Ani-100,Male,40-49,Condiments,0.1,0.17,0.014,0.2
+Ani-100,Male,40-49,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Male,40-49,Fats,0.07,0.24,0.016,0.1
+Ani-100,Male,40-49,Fish,0.0,0.0,0.0,0.0
+Ani-100,Male,40-49,Fruit,0.12,0.15,0.006,0.68
+Ani-100,Male,40-49,Grains / tubers,0.43,0.58,0.188,2.62
+Ani-100,Male,40-49,Legumes / nuts,0.46,0.96,0.066,1.32
+Ani-100,Male,40-49,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+Ani-100,Male,40-49,Sweets / beverages,0.75,0.26,0.03,1.52
+Ani-100,Male,40-49,Vegetables / fungi,0.44,0.3,0.014,2.16
+Ani-100,Male,50-59,Condiments,0.1,0.18,0.014,0.2
+Ani-100,Male,50-59,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Male,50-59,Fats,0.06,0.21,0.014,0.1
+Ani-100,Male,50-59,Fish,0.0,0.0,0.0,0.0
+Ani-100,Male,50-59,Fruit,0.14,0.18,0.008,0.8
+Ani-100,Male,50-59,Grains / tubers,0.43,0.58,0.182,2.62
+Ani-100,Male,50-59,Legumes / nuts,0.45,0.95,0.066,1.32
+Ani-100,Male,50-59,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+Ani-100,Male,50-59,Sweets / beverages,0.79,0.28,0.034,1.66
+Ani-100,Male,50-59,Vegetables / fungi,0.43,0.28,0.014,2.04
+Ani-100,Male,60-69,Condiments,0.11,0.18,0.014,0.22
+Ani-100,Male,60-69,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Male,60-69,Fats,0.06,0.2,0.014,0.1
+Ani-100,Male,60-69,Fish,0.0,0.0,0.0,0.0
+Ani-100,Male,60-69,Fruit,0.2,0.26,0.012,1.14
+Ani-100,Male,60-69,Grains / tubers,0.4,0.55,0.168,2.54
+Ani-100,Male,60-69,Legumes / nuts,0.42,0.92,0.064,1.4
+Ani-100,Male,60-69,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+Ani-100,Male,60-69,Sweets / beverages,0.82,0.3,0.048,1.8
+Ani-100,Male,60-69,Vegetables / fungi,0.43,0.27,0.012,1.9
+Ani-100,Male,70+,Condiments,0.1,0.15,0.012,0.2
+Ani-100,Male,70+,Dairy,0.0,0.0,0.0,0.0
+Ani-100,Male,70+,Fats,0.05,0.17,0.012,0.08
+Ani-100,Male,70+,Fish,0.0,0.0,0.0,0.0
+Ani-100,Male,70+,Fruit,0.26,0.34,0.014,1.46
+Ani-100,Male,70+,Grains / tubers,0.39,0.53,0.162,2.46
+Ani-100,Male,70+,Legumes / nuts,0.39,0.88,0.06,1.26
+Ani-100,Male,70+,Meat / eggs,0.0,0.0,0.0,0.0
+Ani-100,Male,70+,Sugar,0.01,0.01,0.0,0.1
+Ani-100,Male,70+,Sweets / beverages,0.66,0.25,0.042,1.54
+Ani-100,Male,70+,Vegetables / fungi,0.4,0.24,0.012,1.74
+Ani-25,Female,20-29,Condiments,0.08,0.14,0.01,0.18
+Ani-25,Female,20-29,Dairy,0.15,0.12,0.01,0.16
+Ani-25,Female,20-29,Fats,0.06,0.17,0.012,0.08
+Ani-25,Female,20-29,Fish,0.15,0.01,0.0,0.04
+Ani-25,Female,20-29,Fruit,0.07,0.07,0.004,0.32
+Ani-25,Female,20-29,Grains / tubers,0.3,0.42,0.126,1.92
+Ani-25,Female,20-29,Legumes / nuts,0.12,0.28,0.02,0.38
+Ani-25,Female,20-29,Meat / eggs,0.53,0.43,0.046,1.62
+Ani-25,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+Ani-25,Female,20-29,Sweets / beverages,0.38,0.14,0.016,0.9
+Ani-25,Female,20-29,Vegetables / fungi,0.2,0.12,0.006,0.86
+Ani-25,Female,30-39,Condiments,0.09,0.14,0.012,0.18
+Ani-25,Female,30-39,Dairy,0.13,0.1,0.008,0.14
+Ani-25,Female,30-39,Fats,0.06,0.17,0.012,0.08
+Ani-25,Female,30-39,Fish,0.18,0.0,0.0,0.02
+Ani-25,Female,30-39,Fruit,0.07,0.08,0.004,0.36
+Ani-25,Female,30-39,Grains / tubers,0.31,0.44,0.128,2.04
+Ani-25,Female,30-39,Legumes / nuts,0.11,0.26,0.018,0.4
+Ani-25,Female,30-39,Meat / eggs,0.46,0.37,0.042,1.5
+Ani-25,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+Ani-25,Female,30-39,Sweets / beverages,0.47,0.16,0.016,1.1
+Ani-25,Female,30-39,Vegetables / fungi,0.21,0.12,0.006,0.88
+Ani-25,Female,40-49,Condiments,0.08,0.14,0.01,0.18
+Ani-25,Female,40-49,Dairy,0.15,0.12,0.01,0.16
+Ani-25,Female,40-49,Fats,0.06,0.17,0.012,0.08
+Ani-25,Female,40-49,Fish,0.18,0.01,0.0,0.04
+Ani-25,Female,40-49,Fruit,0.08,0.09,0.004,0.4
+Ani-25,Female,40-49,Grains / tubers,0.33,0.45,0.134,2.12
+Ani-25,Female,40-49,Legumes / nuts,0.13,0.29,0.02,0.44
+Ani-25,Female,40-49,Meat / eggs,0.53,0.41,0.048,1.72
+Ani-25,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+Ani-25,Female,40-49,Sweets / beverages,0.52,0.17,0.018,1.14
+Ani-25,Female,40-49,Vegetables / fungi,0.23,0.13,0.006,0.92
+Ani-25,Female,50-59,Condiments,0.09,0.16,0.012,0.18
+Ani-25,Female,50-59,Dairy,0.16,0.13,0.01,0.16
+Ani-25,Female,50-59,Fats,0.05,0.17,0.012,0.08
+Ani-25,Female,50-59,Fish,0.21,0.01,0.0,0.04
+Ani-25,Female,50-59,Fruit,0.1,0.13,0.006,0.56
+Ani-25,Female,50-59,Grains / tubers,0.3,0.42,0.12,1.98
+Ani-25,Female,50-59,Legumes / nuts,0.13,0.29,0.02,0.44
+Ani-25,Female,50-59,Meat / eggs,0.44,0.35,0.04,1.42
+Ani-25,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+Ani-25,Female,50-59,Sweets / beverages,0.58,0.2,0.022,1.3
+Ani-25,Female,50-59,Vegetables / fungi,0.23,0.13,0.006,0.92
+Ani-25,Female,60-69,Condiments,0.1,0.16,0.012,0.2
+Ani-25,Female,60-69,Dairy,0.17,0.14,0.012,0.18
+Ani-25,Female,60-69,Fats,0.05,0.16,0.01,0.08
+Ani-25,Female,60-69,Fish,0.27,0.01,0.002,0.04
+Ani-25,Female,60-69,Fruit,0.15,0.19,0.008,0.84
+Ani-25,Female,60-69,Grains / tubers,0.3,0.43,0.118,2.06
+Ani-25,Female,60-69,Legumes / nuts,0.15,0.35,0.024,0.54
+Ani-25,Female,60-69,Meat / eggs,0.43,0.32,0.038,1.4
+Ani-25,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+Ani-25,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+Ani-25,Female,60-69,Vegetables / fungi,0.28,0.14,0.006,1.04
+Ani-25,Female,70+,Condiments,0.08,0.14,0.012,0.18
+Ani-25,Female,70+,Dairy,0.17,0.13,0.012,0.18
+Ani-25,Female,70+,Fats,0.05,0.14,0.01,0.06
+Ani-25,Female,70+,Fish,0.29,0.01,0.002,0.06
+Ani-25,Female,70+,Fruit,0.17,0.22,0.01,0.96
+Ani-25,Female,70+,Grains / tubers,0.31,0.43,0.122,2.04
+Ani-25,Female,70+,Legumes / nuts,0.14,0.32,0.022,0.5
+Ani-25,Female,70+,Meat / eggs,0.38,0.28,0.034,1.22
+Ani-25,Female,70+,Sugar,0.01,0.01,0.0,0.1
+Ani-25,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+Ani-25,Female,70+,Vegetables / fungi,0.26,0.14,0.006,1.0
+Ani-25,Male,20-29,Condiments,0.11,0.21,0.016,0.22
+Ani-25,Male,20-29,Dairy,0.16,0.13,0.01,0.16
+Ani-25,Male,20-29,Fats,0.06,0.23,0.016,0.1
+Ani-25,Male,20-29,Fish,0.23,0.01,0.002,0.04
+Ani-25,Male,20-29,Fruit,0.05,0.06,0.002,0.24
+Ani-25,Male,20-29,Grains / tubers,0.47,0.63,0.202,2.84
+Ani-25,Male,20-29,Legumes / nuts,0.17,0.34,0.024,0.48
+Ani-25,Male,20-29,Meat / eggs,0.73,0.57,0.064,2.3
+Ani-25,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+Ani-25,Male,20-29,Sweets / beverages,0.42,0.15,0.018,0.94
+Ani-25,Male,20-29,Vegetables / fungi,0.24,0.14,0.006,1.04
+Ani-25,Male,30-39,Condiments,0.1,0.17,0.012,0.22
+Ani-25,Male,30-39,Dairy,0.09,0.07,0.006,0.08
+Ani-25,Male,30-39,Fats,0.07,0.22,0.016,0.1
+Ani-25,Male,30-39,Fish,0.22,0.01,0.0,0.04
+Ani-25,Male,30-39,Fruit,0.05,0.05,0.002,0.2
+Ani-25,Male,30-39,Grains / tubers,0.43,0.59,0.19,2.62
+Ani-25,Male,30-39,Legumes / nuts,0.15,0.33,0.022,0.48
+Ani-25,Male,30-39,Meat / eggs,0.63,0.49,0.056,2.06
+Ani-25,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+Ani-25,Male,30-39,Sweets / beverages,0.6,0.2,0.02,1.24
+Ani-25,Male,30-39,Vegetables / fungi,0.25,0.15,0.006,1.08
+Ani-25,Male,40-49,Condiments,0.1,0.17,0.014,0.2
+Ani-25,Male,40-49,Dairy,0.12,0.09,0.008,0.12
+Ani-25,Male,40-49,Fats,0.07,0.24,0.016,0.1
+Ani-25,Male,40-49,Fish,0.24,0.01,0.002,0.04
+Ani-25,Male,40-49,Fruit,0.07,0.08,0.004,0.34
+Ani-25,Male,40-49,Grains / tubers,0.43,0.58,0.188,2.62
+Ani-25,Male,40-49,Legumes / nuts,0.16,0.34,0.024,0.48
+Ani-25,Male,40-49,Meat / eggs,0.7,0.55,0.062,2.28
+Ani-25,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+Ani-25,Male,40-49,Sweets / beverages,0.75,0.26,0.03,1.52
+Ani-25,Male,40-49,Vegetables / fungi,0.24,0.14,0.006,1.04
+Ani-25,Male,50-59,Condiments,0.1,0.18,0.014,0.2
+Ani-25,Male,50-59,Dairy,0.12,0.09,0.008,0.12
+Ani-25,Male,50-59,Fats,0.06,0.21,0.014,0.1
+Ani-25,Male,50-59,Fish,0.26,0.01,0.002,0.04
+Ani-25,Male,50-59,Fruit,0.07,0.09,0.004,0.4
+Ani-25,Male,50-59,Grains / tubers,0.43,0.58,0.182,2.62
+Ani-25,Male,50-59,Legumes / nuts,0.17,0.37,0.026,0.54
+Ani-25,Male,50-59,Meat / eggs,0.66,0.49,0.056,2.04
+Ani-25,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+Ani-25,Male,50-59,Sweets / beverages,0.79,0.28,0.034,1.66
+Ani-25,Male,50-59,Vegetables / fungi,0.25,0.15,0.006,1.06
+Ani-25,Male,60-69,Condiments,0.11,0.18,0.014,0.22
+Ani-25,Male,60-69,Dairy,0.15,0.12,0.01,0.14
+Ani-25,Male,60-69,Fats,0.06,0.2,0.014,0.1
+Ani-25,Male,60-69,Fish,0.33,0.01,0.002,0.06
+Ani-25,Male,60-69,Fruit,0.12,0.15,0.006,0.64
+Ani-25,Male,60-69,Grains / tubers,0.4,0.55,0.168,2.54
+Ani-25,Male,60-69,Legumes / nuts,0.17,0.38,0.026,0.6
+Ani-25,Male,60-69,Meat / eggs,0.55,0.42,0.048,1.76
+Ani-25,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+Ani-25,Male,60-69,Sweets / beverages,0.82,0.3,0.048,1.8
+Ani-25,Male,60-69,Vegetables / fungi,0.28,0.15,0.008,1.08
+Ani-25,Male,70+,Condiments,0.1,0.15,0.012,0.2
+Ani-25,Male,70+,Dairy,0.17,0.13,0.012,0.18
+Ani-25,Male,70+,Fats,0.05,0.17,0.012,0.08
+Ani-25,Male,70+,Fish,0.35,0.01,0.002,0.06
+Ani-25,Male,70+,Fruit,0.16,0.21,0.01,0.9
+Ani-25,Male,70+,Grains / tubers,0.39,0.53,0.162,2.46
+Ani-25,Male,70+,Legumes / nuts,0.16,0.37,0.026,0.54
+Ani-25,Male,70+,Meat / eggs,0.47,0.35,0.04,1.48
+Ani-25,Male,70+,Sugar,0.01,0.01,0.0,0.1
+Ani-25,Male,70+,Sweets / beverages,0.66,0.25,0.042,1.54
+Ani-25,Male,70+,Vegetables / fungi,0.28,0.15,0.008,1.08
+Ani-50,Female,20-29,Condiments,0.08,0.14,0.01,0.18
+Ani-50,Female,20-29,Dairy,0.1,0.08,0.006,0.1
+Ani-50,Female,20-29,Fats,0.06,0.17,0.012,0.08
+Ani-50,Female,20-29,Fish,0.1,0.0,0.0,0.02
+Ani-50,Female,20-29,Fruit,0.08,0.09,0.004,0.42
+Ani-50,Female,20-29,Grains / tubers,0.3,0.42,0.126,1.92
+Ani-50,Female,20-29,Legumes / nuts,0.2,0.43,0.03,0.6
+Ani-50,Female,20-29,Meat / eggs,0.35,0.29,0.03,1.08
+Ani-50,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+Ani-50,Female,20-29,Sweets / beverages,0.38,0.14,0.016,0.9
+Ani-50,Female,20-29,Vegetables / fungi,0.26,0.16,0.008,1.14
+Ani-50,Female,30-39,Condiments,0.09,0.14,0.012,0.18
+Ani-50,Female,30-39,Dairy,0.09,0.07,0.006,0.08
+Ani-50,Female,30-39,Fats,0.06,0.17,0.012,0.08
+Ani-50,Female,30-39,Fish,0.12,0.0,0.0,0.02
+Ani-50,Female,30-39,Fruit,0.08,0.1,0.004,0.44
+Ani-50,Female,30-39,Grains / tubers,0.31,0.44,0.128,2.04
+Ani-50,Female,30-39,Legumes / nuts,0.17,0.4,0.028,0.6
+Ani-50,Female,30-39,Meat / eggs,0.31,0.24,0.028,1.0
+Ani-50,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+Ani-50,Female,30-39,Sweets / beverages,0.47,0.16,0.016,1.1
+Ani-50,Female,30-39,Vegetables / fungi,0.25,0.16,0.008,1.12
+Ani-50,Female,40-49,Condiments,0.08,0.14,0.01,0.18
+Ani-50,Female,40-49,Dairy,0.1,0.08,0.006,0.1
+Ani-50,Female,40-49,Fats,0.06,0.17,0.012,0.08
+Ani-50,Female,40-49,Fish,0.12,0.0,0.0,0.02
+Ani-50,Female,40-49,Fruit,0.1,0.12,0.006,0.52
+Ani-50,Female,40-49,Grains / tubers,0.33,0.45,0.134,2.12
+Ani-50,Female,40-49,Legumes / nuts,0.2,0.45,0.032,0.66
+Ani-50,Female,40-49,Meat / eggs,0.36,0.27,0.032,1.14
+Ani-50,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+Ani-50,Female,40-49,Sweets / beverages,0.52,0.17,0.018,1.14
+Ani-50,Female,40-49,Vegetables / fungi,0.28,0.17,0.008,1.22
+Ani-50,Female,50-59,Condiments,0.09,0.16,0.012,0.18
+Ani-50,Female,50-59,Dairy,0.11,0.08,0.008,0.1
+Ani-50,Female,50-59,Fats,0.05,0.17,0.012,0.08
+Ani-50,Female,50-59,Fish,0.14,0.0,0.0,0.02
+Ani-50,Female,50-59,Fruit,0.12,0.16,0.006,0.68
+Ani-50,Female,50-59,Grains / tubers,0.3,0.42,0.12,1.98
+Ani-50,Female,50-59,Legumes / nuts,0.19,0.43,0.03,0.64
+Ani-50,Female,50-59,Meat / eggs,0.29,0.23,0.026,0.96
+Ani-50,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+Ani-50,Female,50-59,Sweets / beverages,0.58,0.2,0.022,1.3
+Ani-50,Female,50-59,Vegetables / fungi,0.27,0.16,0.008,1.14
+Ani-50,Female,60-69,Condiments,0.1,0.16,0.012,0.2
+Ani-50,Female,60-69,Dairy,0.12,0.09,0.008,0.12
+Ani-50,Female,60-69,Fats,0.05,0.16,0.01,0.08
+Ani-50,Female,60-69,Fish,0.18,0.01,0.0,0.04
+Ani-50,Female,60-69,Fruit,0.18,0.23,0.01,1.0
+Ani-50,Female,60-69,Grains / tubers,0.3,0.43,0.118,2.06
+Ani-50,Female,60-69,Legumes / nuts,0.22,0.51,0.036,0.76
+Ani-50,Female,60-69,Meat / eggs,0.29,0.21,0.026,0.94
+Ani-50,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+Ani-50,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+Ani-50,Female,60-69,Vegetables / fungi,0.31,0.17,0.008,1.24
+Ani-50,Female,70+,Condiments,0.08,0.14,0.012,0.18
+Ani-50,Female,70+,Dairy,0.11,0.09,0.008,0.12
+Ani-50,Female,70+,Fats,0.05,0.14,0.01,0.06
+Ani-50,Female,70+,Fish,0.19,0.01,0.002,0.04
+Ani-50,Female,70+,Fruit,0.2,0.26,0.012,1.12
+Ani-50,Female,70+,Grains / tubers,0.31,0.43,0.122,2.04
+Ani-50,Female,70+,Legumes / nuts,0.21,0.47,0.032,0.7
+Ani-50,Female,70+,Meat / eggs,0.25,0.19,0.022,0.82
+Ani-50,Female,70+,Sugar,0.01,0.01,0.0,0.1
+Ani-50,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+Ani-50,Female,70+,Vegetables / fungi,0.29,0.16,0.008,1.16
+Ani-50,Male,20-29,Condiments,0.11,0.21,0.016,0.22
+Ani-50,Male,20-29,Dairy,0.11,0.09,0.008,0.1
+Ani-50,Male,20-29,Fats,0.06,0.23,0.016,0.1
+Ani-50,Male,20-29,Fish,0.15,0.0,0.0,0.02
+Ani-50,Male,20-29,Fruit,0.07,0.08,0.004,0.34
+Ani-50,Male,20-29,Grains / tubers,0.47,0.63,0.202,2.84
+Ani-50,Male,20-29,Legumes / nuts,0.27,0.57,0.04,0.8
+Ani-50,Male,20-29,Meat / eggs,0.49,0.38,0.042,1.52
+Ani-50,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+Ani-50,Male,20-29,Sweets / beverages,0.42,0.15,0.018,0.94
+Ani-50,Male,20-29,Vegetables / fungi,0.32,0.2,0.01,1.46
+Ani-50,Male,30-39,Condiments,0.1,0.17,0.012,0.22
+Ani-50,Male,30-39,Dairy,0.06,0.05,0.004,0.06
+Ani-50,Male,30-39,Fats,0.07,0.22,0.016,0.1
+Ani-50,Male,30-39,Fish,0.15,0.0,0.0,0.02
+Ani-50,Male,30-39,Fruit,0.06,0.06,0.004,0.28
+Ani-50,Male,30-39,Grains / tubers,0.43,0.59,0.19,2.62
+Ani-50,Male,30-39,Legumes / nuts,0.23,0.52,0.036,0.72
+Ani-50,Male,30-39,Meat / eggs,0.42,0.33,0.038,1.38
+Ani-50,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+Ani-50,Male,30-39,Sweets / beverages,0.6,0.2,0.02,1.24
+Ani-50,Male,30-39,Vegetables / fungi,0.32,0.2,0.01,1.48
+Ani-50,Male,40-49,Condiments,0.1,0.17,0.014,0.2
+Ani-50,Male,40-49,Dairy,0.08,0.06,0.006,0.08
+Ani-50,Male,40-49,Fats,0.07,0.24,0.016,0.1
+Ani-50,Male,40-49,Fish,0.16,0.0,0.0,0.02
+Ani-50,Male,40-49,Fruit,0.09,0.1,0.004,0.46
+Ani-50,Male,40-49,Grains / tubers,0.43,0.58,0.188,2.62
+Ani-50,Male,40-49,Legumes / nuts,0.26,0.55,0.038,0.76
+Ani-50,Male,40-49,Meat / eggs,0.47,0.36,0.042,1.52
+Ani-50,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+Ani-50,Male,40-49,Sweets / beverages,0.75,0.26,0.03,1.52
+Ani-50,Male,40-49,Vegetables / fungi,0.31,0.19,0.01,1.42
+Ani-50,Male,50-59,Condiments,0.1,0.18,0.014,0.2
+Ani-50,Male,50-59,Dairy,0.08,0.06,0.006,0.08
+Ani-50,Male,50-59,Fats,0.06,0.21,0.014,0.1
+Ani-50,Male,50-59,Fish,0.18,0.01,0.0,0.02
+Ani-50,Male,50-59,Fruit,0.1,0.12,0.006,0.54
+Ani-50,Male,50-59,Grains / tubers,0.43,0.58,0.182,2.62
+Ani-50,Male,50-59,Legumes / nuts,0.27,0.56,0.038,0.8
+Ani-50,Male,50-59,Meat / eggs,0.44,0.32,0.038,1.36
+Ani-50,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+Ani-50,Male,50-59,Sweets / beverages,0.79,0.28,0.034,1.66
+Ani-50,Male,50-59,Vegetables / fungi,0.31,0.19,0.01,1.38
+Ani-50,Male,60-69,Condiments,0.11,0.18,0.014,0.22
+Ani-50,Male,60-69,Dairy,0.1,0.08,0.006,0.1
+Ani-50,Male,60-69,Fats,0.06,0.2,0.014,0.1
+Ani-50,Male,60-69,Fish,0.22,0.01,0.0,0.04
+Ani-50,Male,60-69,Fruit,0.14,0.18,0.008,0.82
+Ani-50,Male,60-69,Grains / tubers,0.4,0.55,0.168,2.54
+Ani-50,Male,60-69,Legumes / nuts,0.25,0.56,0.038,0.86
+Ani-50,Male,60-69,Meat / eggs,0.37,0.28,0.032,1.18
+Ani-50,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+Ani-50,Male,60-69,Sweets / beverages,0.82,0.3,0.048,1.8
+Ani-50,Male,60-69,Vegetables / fungi,0.33,0.19,0.008,1.36
+Ani-50,Male,70+,Condiments,0.1,0.15,0.012,0.2
+Ani-50,Male,70+,Dairy,0.11,0.09,0.008,0.12
+Ani-50,Male,70+,Fats,0.05,0.17,0.012,0.08
+Ani-50,Male,70+,Fish,0.23,0.01,0.002,0.04
+Ani-50,Male,70+,Fruit,0.2,0.25,0.01,1.1
+Ani-50,Male,70+,Grains / tubers,0.39,0.53,0.162,2.46
+Ani-50,Male,70+,Legumes / nuts,0.24,0.54,0.038,0.78
+Ani-50,Male,70+,Meat / eggs,0.31,0.23,0.028,0.98
+Ani-50,Male,70+,Sugar,0.01,0.01,0.0,0.1
+Ani-50,Male,70+,Sweets / beverages,0.66,0.25,0.042,1.54
+Ani-50,Male,70+,Vegetables / fungi,0.32,0.18,0.008,1.3
+Ani-75,Female,20-29,Condiments,0.08,0.14,0.01,0.18
+Ani-75,Female,20-29,Dairy,0.05,0.04,0.004,0.06
+Ani-75,Female,20-29,Fats,0.06,0.17,0.012,0.08
+Ani-75,Female,20-29,Fish,0.05,0.0,0.0,0.02
+Ani-75,Female,20-29,Fruit,0.1,0.12,0.006,0.5
+Ani-75,Female,20-29,Grains / tubers,0.3,0.42,0.126,1.92
+Ani-75,Female,20-29,Legumes / nuts,0.27,0.59,0.04,0.8
+Ani-75,Female,20-29,Meat / eggs,0.18,0.14,0.016,0.54
+Ani-75,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+Ani-75,Female,20-29,Sweets / beverages,0.38,0.14,0.016,0.9
+Ani-75,Female,20-29,Vegetables / fungi,0.31,0.2,0.01,1.44
+Ani-75,Female,30-39,Condiments,0.09,0.14,0.012,0.18
+Ani-75,Female,30-39,Dairy,0.04,0.03,0.002,0.04
+Ani-75,Female,30-39,Fats,0.06,0.17,0.012,0.08
+Ani-75,Female,30-39,Fish,0.06,0.0,0.0,0.0
+Ani-75,Female,30-39,Fruit,0.1,0.12,0.006,0.54
+Ani-75,Female,30-39,Grains / tubers,0.31,0.44,0.128,2.04
+Ani-75,Female,30-39,Legumes / nuts,0.23,0.54,0.038,0.8
+Ani-75,Female,30-39,Meat / eggs,0.15,0.12,0.014,0.5
+Ani-75,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+Ani-75,Female,30-39,Sweets / beverages,0.47,0.16,0.016,1.1
+Ani-75,Female,30-39,Vegetables / fungi,0.3,0.19,0.008,1.38
+Ani-75,Female,40-49,Condiments,0.08,0.14,0.01,0.18
+Ani-75,Female,40-49,Dairy,0.05,0.04,0.004,0.06
+Ani-75,Female,40-49,Fats,0.06,0.17,0.012,0.08
+Ani-75,Female,40-49,Fish,0.06,0.0,0.0,0.02
+Ani-75,Female,40-49,Fruit,0.12,0.15,0.006,0.66
+Ani-75,Female,40-49,Grains / tubers,0.33,0.45,0.134,2.12
+Ani-75,Female,40-49,Legumes / nuts,0.27,0.61,0.042,0.88
+Ani-75,Female,40-49,Meat / eggs,0.18,0.14,0.016,0.58
+Ani-75,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+Ani-75,Female,40-49,Sweets / beverages,0.52,0.17,0.018,1.14
+Ani-75,Female,40-49,Vegetables / fungi,0.34,0.2,0.01,1.5
+Ani-75,Female,50-59,Condiments,0.09,0.16,0.012,0.18
+Ani-75,Female,50-59,Dairy,0.05,0.04,0.004,0.06
+Ani-75,Female,50-59,Fats,0.05,0.17,0.012,0.08
+Ani-75,Female,50-59,Fish,0.07,0.0,0.0,0.02
+Ani-75,Female,50-59,Fruit,0.15,0.19,0.008,0.82
+Ani-75,Female,50-59,Grains / tubers,0.3,0.42,0.12,1.98
+Ani-75,Female,50-59,Legumes / nuts,0.25,0.57,0.04,0.84
+Ani-75,Female,50-59,Meat / eggs,0.15,0.12,0.014,0.48
+Ani-75,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+Ani-75,Female,50-59,Sweets / beverages,0.58,0.2,0.022,1.3
+Ani-75,Female,50-59,Vegetables / fungi,0.31,0.19,0.008,1.36
+Ani-75,Female,60-69,Condiments,0.1,0.16,0.012,0.2
+Ani-75,Female,60-69,Dairy,0.06,0.05,0.004,0.06
+Ani-75,Female,60-69,Fats,0.05,0.16,0.01,0.08
+Ani-75,Female,60-69,Fish,0.09,0.0,0.0,0.02
+Ani-75,Female,60-69,Fruit,0.21,0.27,0.012,1.16
+Ani-75,Female,60-69,Grains / tubers,0.3,0.43,0.118,2.06
+Ani-75,Female,60-69,Legumes / nuts,0.29,0.66,0.046,1.0
+Ani-75,Female,60-69,Meat / eggs,0.14,0.11,0.012,0.46
+Ani-75,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+Ani-75,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+Ani-75,Female,60-69,Vegetables / fungi,0.35,0.2,0.01,1.44
+Ani-75,Female,70+,Condiments,0.08,0.14,0.012,0.18
+Ani-75,Female,70+,Dairy,0.06,0.04,0.004,0.06
+Ani-75,Female,70+,Fats,0.05,0.14,0.01,0.06
+Ani-75,Female,70+,Fish,0.1,0.0,0.0,0.02
+Ani-75,Female,70+,Fruit,0.23,0.3,0.014,1.3
+Ani-75,Female,70+,Grains / tubers,0.31,0.43,0.122,2.04
+Ani-75,Female,70+,Legumes / nuts,0.27,0.61,0.042,0.9
+Ani-75,Female,70+,Meat / eggs,0.13,0.09,0.012,0.4
+Ani-75,Female,70+,Sugar,0.01,0.01,0.0,0.1
+Ani-75,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+Ani-75,Female,70+,Vegetables / fungi,0.32,0.18,0.008,1.34
+Ani-75,Male,20-29,Condiments,0.11,0.21,0.016,0.22
+Ani-75,Male,20-29,Dairy,0.05,0.04,0.004,0.06
+Ani-75,Male,20-29,Fats,0.06,0.23,0.016,0.1
+Ani-75,Male,20-29,Fish,0.08,0.0,0.0,0.02
+Ani-75,Male,20-29,Fruit,0.09,0.1,0.004,0.42
+Ani-75,Male,20-29,Grains / tubers,0.47,0.63,0.202,2.84
+Ani-75,Male,20-29,Legumes / nuts,0.38,0.79,0.054,1.12
+Ani-75,Male,20-29,Meat / eggs,0.24,0.19,0.022,0.76
+Ani-75,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+Ani-75,Male,20-29,Sweets / beverages,0.42,0.15,0.018,0.94
+Ani-75,Male,20-29,Vegetables / fungi,0.39,0.26,0.012,1.9
+Ani-75,Male,30-39,Condiments,0.1,0.17,0.012,0.22
+Ani-75,Male,30-39,Dairy,0.03,0.02,0.002,0.02
+Ani-75,Male,30-39,Fats,0.07,0.22,0.016,0.1
+Ani-75,Male,30-39,Fish,0.07,0.0,0.0,0.02
+Ani-75,Male,30-39,Fruit,0.08,0.08,0.004,0.34
+Ani-75,Male,30-39,Grains / tubers,0.43,0.59,0.19,2.62
+Ani-75,Male,30-39,Legumes / nuts,0.32,0.71,0.048,0.96
+Ani-75,Male,30-39,Meat / eggs,0.21,0.16,0.018,0.68
+Ani-75,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+Ani-75,Male,30-39,Sweets / beverages,0.6,0.2,0.02,1.24
+Ani-75,Male,30-39,Vegetables / fungi,0.39,0.25,0.012,1.86
+Ani-75,Male,40-49,Condiments,0.1,0.17,0.014,0.2
+Ani-75,Male,40-49,Dairy,0.04,0.03,0.002,0.04
+Ani-75,Male,40-49,Fats,0.07,0.24,0.016,0.1
+Ani-75,Male,40-49,Fish,0.08,0.0,0.0,0.02
+Ani-75,Male,40-49,Fruit,0.1,0.13,0.006,0.56
+Ani-75,Male,40-49,Grains / tubers,0.43,0.58,0.188,2.62
+Ani-75,Male,40-49,Legumes / nuts,0.36,0.75,0.052,1.04
+Ani-75,Male,40-49,Meat / eggs,0.23,0.18,0.02,0.76
+Ani-75,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+Ani-75,Male,40-49,Sweets / beverages,0.75,0.26,0.03,1.52
+Ani-75,Male,40-49,Vegetables / fungi,0.37,0.25,0.012,1.8
+Ani-75,Male,50-59,Condiments,0.1,0.18,0.014,0.2
+Ani-75,Male,50-59,Dairy,0.04,0.03,0.002,0.04
+Ani-75,Male,50-59,Fats,0.06,0.21,0.014,0.1
+Ani-75,Male,50-59,Fish,0.09,0.0,0.0,0.02
+Ani-75,Male,50-59,Fruit,0.12,0.15,0.006,0.66
+Ani-75,Male,50-59,Grains / tubers,0.43,0.58,0.182,2.62
+Ani-75,Male,50-59,Legumes / nuts,0.36,0.75,0.052,1.06
+Ani-75,Male,50-59,Meat / eggs,0.22,0.16,0.018,0.68
+Ani-75,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+Ani-75,Male,50-59,Sweets / beverages,0.79,0.28,0.034,1.66
+Ani-75,Male,50-59,Vegetables / fungi,0.37,0.24,0.012,1.7
+Ani-75,Male,60-69,Condiments,0.11,0.18,0.014,0.22
+Ani-75,Male,60-69,Dairy,0.05,0.04,0.004,0.04
+Ani-75,Male,60-69,Fats,0.06,0.2,0.014,0.1
+Ani-75,Male,60-69,Fish,0.11,0.0,0.0,0.02
+Ani-75,Male,60-69,Fruit,0.17,0.22,0.01,0.98
+Ani-75,Male,60-69,Grains / tubers,0.4,0.55,0.168,2.54
+Ani-75,Male,60-69,Legumes / nuts,0.34,0.74,0.052,1.14
+Ani-75,Male,60-69,Meat / eggs,0.18,0.14,0.016,0.58
+Ani-75,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+Ani-75,Male,60-69,Sweets / beverages,0.82,0.3,0.048,1.8
+Ani-75,Male,60-69,Vegetables / fungi,0.38,0.23,0.01,1.64
+Ani-75,Male,70+,Condiments,0.1,0.15,0.012,0.2
+Ani-75,Male,70+,Dairy,0.06,0.04,0.004,0.06
+Ani-75,Male,70+,Fats,0.05,0.17,0.012,0.08
+Ani-75,Male,70+,Fish,0.12,0.0,0.0,0.02
+Ani-75,Male,70+,Fruit,0.23,0.3,0.012,1.28
+Ani-75,Male,70+,Grains / tubers,0.39,0.53,0.162,2.46
+Ani-75,Male,70+,Legumes / nuts,0.32,0.71,0.048,1.02
+Ani-75,Male,70+,Meat / eggs,0.16,0.12,0.014,0.5
+Ani-75,Male,70+,Sugar,0.01,0.01,0.0,0.1
+Ani-75,Male,70+,Sweets / beverages,0.66,0.25,0.042,1.54
+Ani-75,Male,70+,Vegetables / fungi,0.36,0.21,0.01,1.52
+Flex,Female,20-29,Condiments,0.08,0.14,0.01,0.18
+Flex,Female,20-29,Dairy,0.2,0.16,0.014,0.2
+Flex,Female,20-29,Fats,0.06,0.17,0.012,0.08
+Flex,Female,20-29,Fish,0.2,0.01,0.002,0.04
+Flex,Female,20-29,Fruit,0.13,0.15,0.006,0.66
+Flex,Female,20-29,Grains / tubers,0.23,0.32,0.098,1.48
+Flex,Female,20-29,Legumes / nuts,0.25,0.63,0.044,1.22
+Flex,Female,20-29,Meat / eggs,0.14,0.15,0.014,0.46
+Flex,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+Flex,Female,20-29,Sweets / beverages,0.38,0.14,0.016,0.9
+Flex,Female,20-29,Vegetables / fungi,0.15,0.08,0.004,0.58
+Flex,Female,30-39,Condiments,0.09,0.14,0.012,0.18
+Flex,Female,30-39,Dairy,0.17,0.14,0.012,0.18
+Flex,Female,30-39,Fats,0.06,0.17,0.012,0.08
+Flex,Female,30-39,Fish,0.24,0.01,0.0,0.04
+Flex,Female,30-39,Fruit,0.13,0.16,0.006,0.7
+Flex,Female,30-39,Grains / tubers,0.23,0.33,0.094,1.52
+Flex,Female,30-39,Legumes / nuts,0.23,0.63,0.044,1.28
+Flex,Female,30-39,Meat / eggs,0.13,0.15,0.014,0.46
+Flex,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+Flex,Female,30-39,Sweets / beverages,0.47,0.16,0.016,1.1
+Flex,Female,30-39,Vegetables / fungi,0.16,0.09,0.004,0.62
+Flex,Female,40-49,Condiments,0.08,0.14,0.01,0.18
+Flex,Female,40-49,Dairy,0.2,0.16,0.014,0.2
+Flex,Female,40-49,Fats,0.06,0.17,0.012,0.08
+Flex,Female,40-49,Fish,0.24,0.01,0.002,0.04
+Flex,Female,40-49,Fruit,0.13,0.16,0.008,0.72
+Flex,Female,40-49,Grains / tubers,0.26,0.36,0.104,1.68
+Flex,Female,40-49,Legumes / nuts,0.26,0.67,0.046,1.34
+Flex,Female,40-49,Meat / eggs,0.13,0.15,0.014,0.48
+Flex,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+Flex,Female,40-49,Sweets / beverages,0.52,0.17,0.018,1.14
+Flex,Female,40-49,Vegetables / fungi,0.18,0.09,0.004,0.64
+Flex,Female,50-59,Condiments,0.09,0.16,0.012,0.18
+Flex,Female,50-59,Dairy,0.21,0.17,0.014,0.22
+Flex,Female,50-59,Fats,0.05,0.17,0.012,0.08
+Flex,Female,50-59,Fish,0.28,0.01,0.002,0.04
+Flex,Female,50-59,Fruit,0.13,0.16,0.008,0.72
+Flex,Female,50-59,Grains / tubers,0.22,0.32,0.092,1.48
+Flex,Female,50-59,Legumes / nuts,0.25,0.64,0.044,1.3
+Flex,Female,50-59,Meat / eggs,0.13,0.15,0.014,0.46
+Flex,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+Flex,Female,50-59,Sweets / beverages,0.58,0.2,0.022,1.3
+Flex,Female,50-59,Vegetables / fungi,0.19,0.1,0.004,0.7
+Flex,Female,60-69,Condiments,0.1,0.16,0.012,0.2
+Flex,Female,60-69,Dairy,0.23,0.18,0.016,0.24
+Flex,Female,60-69,Fats,0.05,0.16,0.01,0.08
+Flex,Female,60-69,Fish,0.36,0.01,0.002,0.06
+Flex,Female,60-69,Fruit,0.14,0.17,0.008,0.74
+Flex,Female,60-69,Grains / tubers,0.23,0.33,0.092,1.6
+Flex,Female,60-69,Legumes / nuts,0.26,0.69,0.048,1.4
+Flex,Female,60-69,Meat / eggs,0.14,0.16,0.016,0.5
+Flex,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+Flex,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+Flex,Female,60-69,Vegetables / fungi,0.24,0.12,0.006,0.84
+Flex,Female,70+,Condiments,0.08,0.14,0.012,0.18
+Flex,Female,70+,Dairy,0.23,0.18,0.016,0.22
+Flex,Female,70+,Fats,0.05,0.14,0.01,0.06
+Flex,Female,70+,Fish,0.39,0.01,0.002,0.08
+Flex,Female,70+,Fruit,0.14,0.18,0.008,0.78
+Flex,Female,70+,Grains / tubers,0.23,0.33,0.094,1.56
+Flex,Female,70+,Legumes / nuts,0.25,0.66,0.046,1.32
+Flex,Female,70+,Meat / eggs,0.13,0.14,0.014,0.46
+Flex,Female,70+,Sugar,0.01,0.01,0.0,0.1
+Flex,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+Flex,Female,70+,Vegetables / fungi,0.22,0.11,0.006,0.82
+Flex,Male,20-29,Condiments,0.11,0.21,0.016,0.22
+Flex,Male,20-29,Dairy,0.21,0.17,0.014,0.22
+Flex,Male,20-29,Fats,0.07,0.26,0.018,0.12
+Flex,Male,20-29,Fish,0.31,0.01,0.002,0.06
+Flex,Male,20-29,Fruit,0.16,0.2,0.008,0.84
+Flex,Male,20-29,Grains / tubers,0.35,0.47,0.15,2.1
+Flex,Male,20-29,Legumes / nuts,0.37,0.9,0.062,1.76
+Flex,Male,20-29,Meat / eggs,0.17,0.2,0.018,0.6
+Flex,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+Flex,Male,20-29,Sweets / beverages,0.42,0.15,0.018,0.94
+Flex,Male,20-29,Vegetables / fungi,0.19,0.1,0.004,0.74
+Flex,Male,30-39,Condiments,0.1,0.17,0.012,0.22
+Flex,Male,30-39,Dairy,0.12,0.09,0.008,0.12
+Flex,Male,30-39,Fats,0.08,0.29,0.02,0.12
+Flex,Male,30-39,Fish,0.3,0.01,0.002,0.04
+Flex,Male,30-39,Fruit,0.18,0.19,0.01,0.82
+Flex,Male,30-39,Grains / tubers,0.32,0.44,0.142,1.96
+Flex,Male,30-39,Legumes / nuts,0.33,0.83,0.058,1.6
+Flex,Male,30-39,Meat / eggs,0.15,0.18,0.018,0.56
+Flex,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+Flex,Male,30-39,Sweets / beverages,0.6,0.2,0.02,1.24
+Flex,Male,30-39,Vegetables / fungi,0.19,0.1,0.004,0.72
+Flex,Male,40-49,Condiments,0.1,0.17,0.014,0.2
+Flex,Male,40-49,Dairy,0.16,0.13,0.01,0.16
+Flex,Male,40-49,Fats,0.07,0.24,0.016,0.1
+Flex,Male,40-49,Fish,0.32,0.01,0.002,0.06
+Flex,Male,40-49,Fruit,0.17,0.21,0.01,0.94
+Flex,Male,40-49,Grains / tubers,0.33,0.44,0.144,2.0
+Flex,Male,40-49,Legumes / nuts,0.36,0.87,0.062,1.7
+Flex,Male,40-49,Meat / eggs,0.16,0.19,0.018,0.6
+Flex,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+Flex,Male,40-49,Sweets / beverages,0.75,0.26,0.03,1.52
+Flex,Male,40-49,Vegetables / fungi,0.18,0.1,0.004,0.74
+Flex,Male,50-59,Condiments,0.1,0.18,0.014,0.2
+Flex,Male,50-59,Dairy,0.16,0.12,0.01,0.16
+Flex,Male,50-59,Fats,0.06,0.21,0.014,0.1
+Flex,Male,50-59,Fish,0.35,0.01,0.002,0.06
+Flex,Male,50-59,Fruit,0.17,0.21,0.01,0.96
+Flex,Male,50-59,Grains / tubers,0.32,0.43,0.136,1.96
+Flex,Male,50-59,Legumes / nuts,0.36,0.87,0.06,1.7
+Flex,Male,50-59,Meat / eggs,0.17,0.2,0.018,0.6
+Flex,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+Flex,Male,50-59,Sweets / beverages,0.79,0.28,0.034,1.66
+Flex,Male,50-59,Vegetables / fungi,0.2,0.11,0.006,0.76
+Flex,Male,60-69,Condiments,0.11,0.18,0.014,0.22
+Flex,Male,60-69,Dairy,0.19,0.15,0.014,0.2
+Flex,Male,60-69,Fats,0.06,0.2,0.014,0.1
+Flex,Male,60-69,Fish,0.44,0.01,0.002,0.08
+Flex,Male,60-69,Fruit,0.16,0.21,0.01,0.94
+Flex,Male,60-69,Grains / tubers,0.29,0.4,0.122,1.86
+Flex,Male,60-69,Legumes / nuts,0.33,0.84,0.058,1.74
+Flex,Male,60-69,Meat / eggs,0.17,0.2,0.018,0.6
+Flex,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+Flex,Male,60-69,Sweets / beverages,0.82,0.3,0.048,1.8
+Flex,Male,60-69,Vegetables / fungi,0.23,0.11,0.006,0.82
+Flex,Male,70+,Condiments,0.1,0.15,0.012,0.2
+Flex,Male,70+,Dairy,0.23,0.18,0.016,0.22
+Flex,Male,70+,Fats,0.05,0.17,0.012,0.08
+Flex,Male,70+,Fish,0.47,0.01,0.002,0.08
+Flex,Male,70+,Fruit,0.15,0.2,0.008,0.86
+Flex,Male,70+,Grains / tubers,0.28,0.39,0.12,1.8
+Flex,Male,70+,Legumes / nuts,0.31,0.8,0.056,1.6
+Flex,Male,70+,Meat / eggs,0.16,0.19,0.018,0.58
+Flex,Male,70+,Sugar,0.01,0.01,0.0,0.1
+Flex,Male,70+,Sweets / beverages,0.66,0.25,0.042,1.54
+Flex,Male,70+,Vegetables / fungi,0.24,0.12,0.006,0.86
+PSC,Female,20-29,Condiments,0.08,0.14,0.01,0.18
+PSC,Female,20-29,Dairy,0.2,0.16,0.014,0.2
+PSC,Female,20-29,Fats,0.06,0.17,0.012,0.08
+PSC,Female,20-29,Fish,0.2,0.01,0.002,0.04
+PSC,Female,20-29,Fruit,0.08,0.1,0.004,0.42
+PSC,Female,20-29,Grains / tubers,0.3,0.42,0.126,1.92
+PSC,Female,20-29,Legumes / nuts,0.2,0.45,0.03,0.6
+PSC,Female,20-29,Meat / eggs,0.03,0.05,0.008,0.24
+PSC,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+PSC,Female,20-29,Sweets / beverages,0.38,0.14,0.016,0.9
+PSC,Female,20-29,Vegetables / fungi,0.26,0.16,0.008,1.16
+PSC,Female,30-39,Condiments,0.09,0.14,0.012,0.18
+PSC,Female,30-39,Dairy,0.17,0.14,0.012,0.18
+PSC,Female,30-39,Fats,0.06,0.17,0.012,0.08
+PSC,Female,30-39,Fish,0.24,0.01,0.0,0.04
+PSC,Female,30-39,Fruit,0.08,0.1,0.004,0.46
+PSC,Female,30-39,Grains / tubers,0.31,0.44,0.128,2.04
+PSC,Female,30-39,Legumes / nuts,0.17,0.41,0.028,0.6
+PSC,Female,30-39,Meat / eggs,0.04,0.06,0.008,0.24
+PSC,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+PSC,Female,30-39,Sweets / beverages,0.47,0.16,0.016,1.1
+PSC,Female,30-39,Vegetables / fungi,0.26,0.16,0.008,1.14
+PSC,Female,40-49,Condiments,0.08,0.14,0.01,0.18
+PSC,Female,40-49,Dairy,0.2,0.16,0.014,0.2
+PSC,Female,40-49,Fats,0.06,0.17,0.012,0.08
+PSC,Female,40-49,Fish,0.24,0.01,0.002,0.04
+PSC,Female,40-49,Fruit,0.1,0.12,0.006,0.54
+PSC,Female,40-49,Grains / tubers,0.33,0.45,0.134,2.12
+PSC,Female,40-49,Legumes / nuts,0.21,0.47,0.032,0.68
+PSC,Female,40-49,Meat / eggs,0.04,0.06,0.01,0.28
+PSC,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+PSC,Female,40-49,Sweets / beverages,0.52,0.17,0.018,1.14
+PSC,Female,40-49,Vegetables / fungi,0.29,0.17,0.008,1.24
+PSC,Female,50-59,Condiments,0.09,0.16,0.012,0.18
+PSC,Female,50-59,Dairy,0.21,0.17,0.014,0.22
+PSC,Female,50-59,Fats,0.05,0.17,0.012,0.08
+PSC,Female,50-59,Fish,0.28,0.01,0.002,0.04
+PSC,Female,50-59,Fruit,0.12,0.15,0.006,0.68
+PSC,Female,50-59,Grains / tubers,0.3,0.42,0.12,1.98
+PSC,Female,50-59,Legumes / nuts,0.18,0.42,0.028,0.62
+PSC,Female,50-59,Meat / eggs,0.04,0.06,0.008,0.26
+PSC,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+PSC,Female,50-59,Sweets / beverages,0.58,0.2,0.022,1.3
+PSC,Female,50-59,Vegetables / fungi,0.27,0.15,0.008,1.12
+PSC,Female,60-69,Condiments,0.1,0.16,0.012,0.2
+PSC,Female,60-69,Dairy,0.23,0.18,0.016,0.24
+PSC,Female,60-69,Fats,0.05,0.16,0.01,0.08
+PSC,Female,60-69,Fish,0.36,0.01,0.002,0.06
+PSC,Female,60-69,Fruit,0.17,0.22,0.01,0.94
+PSC,Female,60-69,Grains / tubers,0.3,0.43,0.118,2.06
+PSC,Female,60-69,Legumes / nuts,0.2,0.45,0.032,0.7
+PSC,Female,60-69,Meat / eggs,0.04,0.06,0.01,0.28
+PSC,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+PSC,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+PSC,Female,60-69,Vegetables / fungi,0.3,0.16,0.008,1.16
+PSC,Female,70+,Condiments,0.08,0.14,0.012,0.18
+PSC,Female,70+,Dairy,0.23,0.18,0.016,0.22
+PSC,Female,70+,Fats,0.05,0.14,0.01,0.06
+PSC,Female,70+,Fish,0.39,0.01,0.002,0.08
+PSC,Female,70+,Fruit,0.19,0.24,0.01,1.02
+PSC,Female,70+,Grains / tubers,0.31,0.43,0.122,2.04
+PSC,Female,70+,Legumes / nuts,0.17,0.39,0.026,0.58
+PSC,Female,70+,Meat / eggs,0.04,0.07,0.01,0.28
+PSC,Female,70+,Sugar,0.01,0.01,0.0,0.1
+PSC,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+PSC,Female,70+,Vegetables / fungi,0.27,0.15,0.008,1.08
+PSC,Male,20-29,Condiments,0.11,0.21,0.016,0.22
+PSC,Male,20-29,Dairy,0.21,0.17,0.014,0.22
+PSC,Male,20-29,Fats,0.06,0.23,0.016,0.1
+PSC,Male,20-29,Fish,0.31,0.01,0.002,0.06
+PSC,Male,20-29,Fruit,0.07,0.08,0.004,0.36
+PSC,Male,20-29,Grains / tubers,0.47,0.63,0.202,2.84
+PSC,Male,20-29,Legumes / nuts,0.3,0.63,0.044,0.88
+PSC,Male,20-29,Meat / eggs,0.04,0.07,0.01,0.3
+PSC,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+PSC,Male,20-29,Sweets / beverages,0.42,0.15,0.018,0.94
+PSC,Male,20-29,Vegetables / fungi,0.34,0.21,0.01,1.58
+PSC,Male,30-39,Condiments,0.1,0.17,0.012,0.22
+PSC,Male,30-39,Dairy,0.12,0.09,0.008,0.12
+PSC,Male,30-39,Fats,0.07,0.22,0.016,0.1
+PSC,Male,30-39,Fish,0.3,0.01,0.002,0.04
+PSC,Male,30-39,Fruit,0.07,0.07,0.004,0.3
+PSC,Male,30-39,Grains / tubers,0.43,0.59,0.19,2.62
+PSC,Male,30-39,Legumes / nuts,0.27,0.6,0.042,0.82
+PSC,Male,30-39,Meat / eggs,0.04,0.06,0.01,0.28
+PSC,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+PSC,Male,30-39,Sweets / beverages,0.6,0.2,0.02,1.24
+PSC,Male,30-39,Vegetables / fungi,0.35,0.22,0.01,1.64
+PSC,Male,40-49,Condiments,0.1,0.17,0.014,0.2
+PSC,Male,40-49,Dairy,0.16,0.13,0.01,0.16
+PSC,Male,40-49,Fats,0.07,0.24,0.016,0.1
+PSC,Male,40-49,Fish,0.32,0.01,0.002,0.06
+PSC,Male,40-49,Fruit,0.09,0.11,0.004,0.5
+PSC,Male,40-49,Grains / tubers,0.43,0.58,0.188,2.62
+PSC,Male,40-49,Legumes / nuts,0.3,0.63,0.044,0.88
+PSC,Male,40-49,Meat / eggs,0.04,0.06,0.008,0.28
+PSC,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+PSC,Male,40-49,Sweets / beverages,0.75,0.26,0.03,1.52
+PSC,Male,40-49,Vegetables / fungi,0.33,0.22,0.01,1.58
+PSC,Male,50-59,Condiments,0.1,0.18,0.014,0.2
+PSC,Male,50-59,Dairy,0.16,0.12,0.01,0.16
+PSC,Male,50-59,Fats,0.06,0.21,0.014,0.1
+PSC,Male,50-59,Fish,0.35,0.01,0.002,0.06
+PSC,Male,50-59,Fruit,0.1,0.12,0.006,0.56
+PSC,Male,50-59,Grains / tubers,0.43,0.58,0.182,2.62
+PSC,Male,50-59,Legumes / nuts,0.28,0.6,0.042,0.84
+PSC,Male,50-59,Meat / eggs,0.04,0.07,0.01,0.3
+PSC,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+PSC,Male,50-59,Sweets / beverages,0.79,0.28,0.034,1.66
+PSC,Male,50-59,Vegetables / fungi,0.32,0.2,0.01,1.44
+PSC,Male,60-69,Condiments,0.11,0.18,0.014,0.22
+PSC,Male,60-69,Dairy,0.19,0.15,0.014,0.2
+PSC,Male,60-69,Fats,0.06,0.2,0.014,0.1
+PSC,Male,60-69,Fish,0.44,0.01,0.002,0.08
+PSC,Male,60-69,Fruit,0.14,0.18,0.008,0.78
+PSC,Male,60-69,Grains / tubers,0.4,0.55,0.168,2.54
+PSC,Male,60-69,Legumes / nuts,0.24,0.53,0.036,0.82
+PSC,Male,60-69,Meat / eggs,0.05,0.07,0.01,0.32
+PSC,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+PSC,Male,60-69,Sweets / beverages,0.82,0.3,0.048,1.8
+PSC,Male,60-69,Vegetables / fungi,0.32,0.18,0.008,1.32
+PSC,Male,70+,Condiments,0.1,0.15,0.012,0.2
+PSC,Male,70+,Dairy,0.23,0.18,0.016,0.22
+PSC,Male,70+,Fats,0.05,0.17,0.012,0.08
+PSC,Male,70+,Fish,0.47,0.01,0.002,0.08
+PSC,Male,70+,Fruit,0.18,0.24,0.01,1.02
+PSC,Male,70+,Grains / tubers,0.39,0.53,0.162,2.46
+PSC,Male,70+,Legumes / nuts,0.21,0.46,0.032,0.68
+PSC,Male,70+,Meat / eggs,0.04,0.07,0.01,0.3
+PSC,Male,70+,Sugar,0.01,0.01,0.0,0.1
+PSC,Male,70+,Sweets / beverages,0.66,0.25,0.042,1.54
+PSC,Male,70+,Vegetables / fungi,0.3,0.17,0.008,1.2
+VGN,Female,20-29,Condiments,0.07,0.07,0.006,0.16
+VGN,Female,20-29,Dairy,0.0,0.0,0.0,0.0
+VGN,Female,20-29,Fats,0.05,0.2,0.014,0.08
+VGN,Female,20-29,Fish,0.0,0.0,0.0,0.0
+VGN,Female,20-29,Fruit,0.12,0.14,0.006,0.6
+VGN,Female,20-29,Grains / tubers,0.3,0.42,0.126,1.92
+VGN,Female,20-29,Legumes / nuts,0.34,0.75,0.052,1.0
+VGN,Female,20-29,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+VGN,Female,20-29,Sweets / beverages,0.38,0.14,0.016,0.9
+VGN,Female,20-29,Vegetables / fungi,0.36,0.24,0.01,1.72
+VGN,Female,30-39,Condiments,0.07,0.07,0.006,0.16
+VGN,Female,30-39,Dairy,0.0,0.0,0.0,0.0
+VGN,Female,30-39,Fats,0.05,0.21,0.014,0.08
+VGN,Female,30-39,Fish,0.0,0.0,0.0,0.0
+VGN,Female,30-39,Fruit,0.12,0.15,0.006,0.64
+VGN,Female,30-39,Grains / tubers,0.31,0.44,0.128,2.04
+VGN,Female,30-39,Legumes / nuts,0.29,0.68,0.046,1.0
+VGN,Female,30-39,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+VGN,Female,30-39,Sweets / beverages,0.47,0.16,0.016,1.1
+VGN,Female,30-39,Vegetables / fungi,0.34,0.23,0.01,1.64
+VGN,Female,40-49,Condiments,0.07,0.07,0.006,0.16
+VGN,Female,40-49,Dairy,0.0,0.0,0.0,0.0
+VGN,Female,40-49,Fats,0.05,0.21,0.014,0.08
+VGN,Female,40-49,Fish,0.0,0.0,0.0,0.0
+VGN,Female,40-49,Fruit,0.14,0.18,0.008,0.78
+VGN,Female,40-49,Grains / tubers,0.33,0.45,0.134,2.12
+VGN,Female,40-49,Legumes / nuts,0.34,0.77,0.054,1.12
+VGN,Female,40-49,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+VGN,Female,40-49,Sweets / beverages,0.52,0.17,0.018,1.14
+VGN,Female,40-49,Vegetables / fungi,0.39,0.24,0.012,1.78
+VGN,Female,50-59,Condiments,0.07,0.07,0.006,0.16
+VGN,Female,50-59,Dairy,0.0,0.0,0.0,0.0
+VGN,Female,50-59,Fats,0.05,0.22,0.014,0.08
+VGN,Female,50-59,Fish,0.0,0.0,0.0,0.0
+VGN,Female,50-59,Fruit,0.17,0.22,0.01,0.96
+VGN,Female,50-59,Grains / tubers,0.3,0.42,0.12,1.98
+VGN,Female,50-59,Legumes / nuts,0.31,0.71,0.048,1.04
+VGN,Female,50-59,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+VGN,Female,50-59,Sweets / beverages,0.58,0.2,0.022,1.3
+VGN,Female,50-59,Vegetables / fungi,0.35,0.22,0.01,1.56
+VGN,Female,60-69,Condiments,0.08,0.08,0.008,0.18
+VGN,Female,60-69,Dairy,0.0,0.0,0.0,0.0
+VGN,Female,60-69,Fats,0.04,0.2,0.014,0.08
+VGN,Female,60-69,Fish,0.0,0.0,0.0,0.0
+VGN,Female,60-69,Fruit,0.24,0.31,0.014,1.32
+VGN,Female,60-69,Grains / tubers,0.3,0.43,0.118,2.06
+VGN,Female,60-69,Legumes / nuts,0.36,0.81,0.056,1.22
+VGN,Female,60-69,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+VGN,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+VGN,Female,60-69,Vegetables / fungi,0.39,0.23,0.01,1.64
+VGN,Female,70+,Condiments,0.07,0.07,0.006,0.16
+VGN,Female,70+,Dairy,0.0,0.0,0.0,0.0
+VGN,Female,70+,Fats,0.04,0.18,0.012,0.06
+VGN,Female,70+,Fish,0.0,0.0,0.0,0.0
+VGN,Female,70+,Fruit,0.26,0.34,0.014,1.46
+VGN,Female,70+,Grains / tubers,0.31,0.43,0.122,2.04
+VGN,Female,70+,Legumes / nuts,0.34,0.75,0.052,1.1
+VGN,Female,70+,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Female,70+,Sugar,0.01,0.01,0.0,0.1
+VGN,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+VGN,Female,70+,Vegetables / fungi,0.36,0.21,0.01,1.5
+VGN,Male,20-29,Condiments,0.08,0.08,0.006,0.18
+VGN,Male,20-29,Dairy,0.0,0.0,0.0,0.0
+VGN,Male,20-29,Fats,0.07,0.3,0.02,0.12
+VGN,Male,20-29,Fish,0.0,0.0,0.0,0.0
+VGN,Male,20-29,Fruit,0.1,0.12,0.006,0.52
+VGN,Male,20-29,Grains / tubers,0.47,0.63,0.202,2.84
+VGN,Male,20-29,Legumes / nuts,0.49,1.02,0.07,1.42
+VGN,Male,20-29,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+VGN,Male,20-29,Sweets / beverages,0.42,0.15,0.018,0.94
+VGN,Male,20-29,Vegetables / fungi,0.47,0.31,0.014,2.32
+VGN,Male,30-39,Condiments,0.08,0.08,0.008,0.18
+VGN,Male,30-39,Dairy,0.0,0.0,0.0,0.0
+VGN,Male,30-39,Fats,0.06,0.27,0.018,0.1
+VGN,Male,30-39,Fish,0.0,0.0,0.0,0.0
+VGN,Male,30-39,Fruit,0.09,0.1,0.004,0.42
+VGN,Male,30-39,Grains / tubers,0.43,0.59,0.19,2.62
+VGN,Male,30-39,Legumes / nuts,0.41,0.9,0.062,1.22
+VGN,Male,30-39,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+VGN,Male,30-39,Sweets / beverages,0.6,0.2,0.02,1.24
+VGN,Male,30-39,Vegetables / fungi,0.46,0.31,0.014,2.24
+VGN,Male,40-49,Condiments,0.07,0.07,0.006,0.18
+VGN,Male,40-49,Dairy,0.0,0.0,0.0,0.0
+VGN,Male,40-49,Fats,0.06,0.29,0.02,0.1
+VGN,Male,40-49,Fish,0.0,0.0,0.0,0.0
+VGN,Male,40-49,Fruit,0.12,0.15,0.006,0.68
+VGN,Male,40-49,Grains / tubers,0.43,0.58,0.188,2.62
+VGN,Male,40-49,Legumes / nuts,0.46,0.96,0.066,1.32
+VGN,Male,40-49,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+VGN,Male,40-49,Sweets / beverages,0.75,0.26,0.03,1.52
+VGN,Male,40-49,Vegetables / fungi,0.44,0.3,0.014,2.16
+VGN,Male,50-59,Condiments,0.08,0.08,0.006,0.18
+VGN,Male,50-59,Dairy,0.0,0.0,0.0,0.0
+VGN,Male,50-59,Fats,0.06,0.28,0.018,0.1
+VGN,Male,50-59,Fish,0.0,0.0,0.0,0.0
+VGN,Male,50-59,Fruit,0.14,0.18,0.008,0.8
+VGN,Male,50-59,Grains / tubers,0.43,0.58,0.182,2.62
+VGN,Male,50-59,Legumes / nuts,0.45,0.95,0.066,1.32
+VGN,Male,50-59,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+VGN,Male,50-59,Sweets / beverages,0.79,0.28,0.034,1.66
+VGN,Male,50-59,Vegetables / fungi,0.43,0.28,0.014,2.04
+VGN,Male,60-69,Condiments,0.09,0.09,0.008,0.2
+VGN,Male,60-69,Dairy,0.0,0.0,0.0,0.0
+VGN,Male,60-69,Fats,0.06,0.25,0.016,0.1
+VGN,Male,60-69,Fish,0.0,0.0,0.0,0.0
+VGN,Male,60-69,Fruit,0.2,0.26,0.012,1.14
+VGN,Male,60-69,Grains / tubers,0.4,0.55,0.168,2.54
+VGN,Male,60-69,Legumes / nuts,0.42,0.92,0.064,1.4
+VGN,Male,60-69,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+VGN,Male,60-69,Sweets / beverages,0.82,0.3,0.048,1.8
+VGN,Male,60-69,Vegetables / fungi,0.43,0.27,0.012,1.9
+VGN,Male,70+,Condiments,0.08,0.08,0.008,0.2
+VGN,Male,70+,Dairy,0.0,0.0,0.0,0.0
+VGN,Male,70+,Fats,0.05,0.21,0.014,0.08
+VGN,Male,70+,Fish,0.0,0.0,0.0,0.0
+VGN,Male,70+,Fruit,0.26,0.34,0.014,1.46
+VGN,Male,70+,Grains / tubers,0.39,0.53,0.162,2.46
+VGN,Male,70+,Legumes / nuts,0.39,0.88,0.06,1.26
+VGN,Male,70+,Meat / eggs,0.0,0.0,0.0,0.0
+VGN,Male,70+,Sugar,0.01,0.01,0.0,0.1
+VGN,Male,70+,Sweets / beverages,0.66,0.25,0.042,1.54
+VGN,Male,70+,Vegetables / fungi,0.4,0.24,0.012,1.74
+VGT,Female,20-29,Condiments,0.08,0.14,0.01,0.18
+VGT,Female,20-29,Dairy,0.2,0.16,0.014,0.2
+VGT,Female,20-29,Fats,0.06,0.17,0.012,0.08
+VGT,Female,20-29,Fish,0.0,0.0,0.0,0.0
+VGT,Female,20-29,Fruit,0.09,0.11,0.004,0.48
+VGT,Female,20-29,Grains / tubers,0.3,0.42,0.126,1.92
+VGT,Female,20-29,Legumes / nuts,0.24,0.54,0.036,0.72
+VGT,Female,20-29,Meat / eggs,0.03,0.05,0.008,0.24
+VGT,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+VGT,Female,20-29,Sweets / beverages,0.38,0.14,0.016,0.9
+VGT,Female,20-29,Vegetables / fungi,0.29,0.18,0.008,1.34
+VGT,Female,30-39,Condiments,0.09,0.14,0.012,0.18
+VGT,Female,30-39,Dairy,0.17,0.14,0.012,0.18
+VGT,Female,30-39,Fats,0.06,0.18,0.012,0.08
+VGT,Female,30-39,Fish,0.0,0.0,0.0,0.0
+VGT,Female,30-39,Fruit,0.1,0.12,0.006,0.52
+VGT,Female,30-39,Grains / tubers,0.31,0.44,0.128,2.04
+VGT,Female,30-39,Legumes / nuts,0.21,0.5,0.034,0.74
+VGT,Female,30-39,Meat / eggs,0.04,0.06,0.008,0.24
+VGT,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+VGT,Female,30-39,Sweets / beverages,0.47,0.16,0.016,1.1
+VGT,Female,30-39,Vegetables / fungi,0.29,0.18,0.008,1.32
+VGT,Female,40-49,Condiments,0.08,0.14,0.01,0.18
+VGT,Female,40-49,Dairy,0.2,0.16,0.014,0.2
+VGT,Female,40-49,Fats,0.06,0.18,0.012,0.08
+VGT,Female,40-49,Fish,0.0,0.0,0.0,0.0
+VGT,Female,40-49,Fruit,0.12,0.14,0.006,0.62
+VGT,Female,40-49,Grains / tubers,0.33,0.45,0.134,2.12
+VGT,Female,40-49,Legumes / nuts,0.25,0.57,0.04,0.82
+VGT,Female,40-49,Meat / eggs,0.04,0.06,0.01,0.28
+VGT,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+VGT,Female,40-49,Sweets / beverages,0.52,0.17,0.018,1.14
+VGT,Female,40-49,Vegetables / fungi,0.32,0.19,0.01,1.42
+VGT,Female,50-59,Condiments,0.09,0.16,0.012,0.18
+VGT,Female,50-59,Dairy,0.21,0.17,0.014,0.22
+VGT,Female,50-59,Fats,0.06,0.17,0.012,0.08
+VGT,Female,50-59,Fish,0.0,0.0,0.0,0.0
+VGT,Female,50-59,Fruit,0.14,0.18,0.008,0.78
+VGT,Female,50-59,Grains / tubers,0.3,0.42,0.12,1.98
+VGT,Female,50-59,Legumes / nuts,0.23,0.52,0.036,0.78
+VGT,Female,50-59,Meat / eggs,0.04,0.06,0.008,0.26
+VGT,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+VGT,Female,50-59,Sweets / beverages,0.58,0.2,0.022,1.3
+VGT,Female,50-59,Vegetables / fungi,0.3,0.18,0.008,1.28
+VGT,Female,60-69,Condiments,0.1,0.16,0.012,0.2
+VGT,Female,60-69,Dairy,0.23,0.18,0.016,0.24
+VGT,Female,60-69,Fats,0.05,0.16,0.01,0.08
+VGT,Female,60-69,Fish,0.0,0.0,0.0,0.0
+VGT,Female,60-69,Fruit,0.2,0.26,0.012,1.1
+VGT,Female,60-69,Grains / tubers,0.3,0.43,0.118,2.06
+VGT,Female,60-69,Legumes / nuts,0.26,0.6,0.042,0.9
+VGT,Female,60-69,Meat / eggs,0.04,0.06,0.01,0.28
+VGT,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+VGT,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+VGT,Female,60-69,Vegetables / fungi,0.34,0.19,0.01,1.36
+VGT,Female,70+,Condiments,0.08,0.14,0.012,0.18
+VGT,Female,70+,Dairy,0.23,0.18,0.016,0.22
+VGT,Female,70+,Fats,0.05,0.14,0.01,0.06
+VGT,Female,70+,Fish,0.0,0.0,0.0,0.0
+VGT,Female,70+,Fruit,0.22,0.29,0.012,1.22
+VGT,Female,70+,Grains / tubers,0.31,0.43,0.122,2.04
+VGT,Female,70+,Legumes / nuts,0.24,0.55,0.038,0.82
+VGT,Female,70+,Meat / eggs,0.04,0.07,0.01,0.28
+VGT,Female,70+,Sugar,0.01,0.01,0.0,0.1
+VGT,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+VGT,Female,70+,Vegetables / fungi,0.31,0.17,0.008,1.26
+VGT,Male,20-29,Condiments,0.11,0.21,0.016,0.22
+VGT,Male,20-29,Dairy,0.21,0.17,0.014,0.22
+VGT,Male,20-29,Fats,0.07,0.23,0.016,0.1
+VGT,Male,20-29,Fish,0.0,0.0,0.0,0.0
+VGT,Male,20-29,Fruit,0.08,0.1,0.004,0.42
+VGT,Male,20-29,Grains / tubers,0.47,0.63,0.202,2.84
+VGT,Male,20-29,Legumes / nuts,0.37,0.76,0.052,1.06
+VGT,Male,20-29,Meat / eggs,0.04,0.07,0.01,0.3
+VGT,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+VGT,Male,20-29,Sweets / beverages,0.42,0.15,0.018,0.94
+VGT,Male,20-29,Vegetables / fungi,0.38,0.25,0.012,1.84
+VGT,Male,30-39,Condiments,0.1,0.17,0.012,0.22
+VGT,Male,30-39,Dairy,0.12,0.09,0.008,0.12
+VGT,Male,30-39,Fats,0.07,0.23,0.016,0.1
+VGT,Male,30-39,Fish,0.0,0.0,0.0,0.0
+VGT,Male,30-39,Fruit,0.08,0.08,0.004,0.36
+VGT,Male,30-39,Grains / tubers,0.43,0.59,0.19,2.62
+VGT,Male,30-39,Legumes / nuts,0.33,0.73,0.05,1.0
+VGT,Male,30-39,Meat / eggs,0.04,0.06,0.01,0.28
+VGT,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+VGT,Male,30-39,Sweets / beverages,0.6,0.2,0.02,1.24
+VGT,Male,30-39,Vegetables / fungi,0.4,0.26,0.012,1.9
+VGT,Male,40-49,Condiments,0.1,0.17,0.014,0.2
+VGT,Male,40-49,Dairy,0.16,0.13,0.01,0.16
+VGT,Male,40-49,Fats,0.07,0.24,0.016,0.1
+VGT,Male,40-49,Fish,0.0,0.0,0.0,0.0
+VGT,Male,40-49,Fruit,0.11,0.13,0.006,0.58
+VGT,Male,40-49,Grains / tubers,0.43,0.58,0.188,2.62
+VGT,Male,40-49,Legumes / nuts,0.36,0.76,0.052,1.06
+VGT,Male,40-49,Meat / eggs,0.04,0.06,0.008,0.28
+VGT,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+VGT,Male,40-49,Sweets / beverages,0.75,0.26,0.03,1.52
+VGT,Male,40-49,Vegetables / fungi,0.38,0.25,0.012,1.82
+VGT,Male,50-59,Condiments,0.1,0.18,0.014,0.2
+VGT,Male,50-59,Dairy,0.16,0.12,0.01,0.16
+VGT,Male,50-59,Fats,0.06,0.22,0.014,0.1
+VGT,Male,50-59,Fish,0.0,0.0,0.0,0.0
+VGT,Male,50-59,Fruit,0.12,0.15,0.006,0.66
+VGT,Male,50-59,Grains / tubers,0.43,0.58,0.182,2.62
+VGT,Male,50-59,Legumes / nuts,0.35,0.75,0.052,1.06
+VGT,Male,50-59,Meat / eggs,0.04,0.07,0.01,0.3
+VGT,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+VGT,Male,50-59,Sweets / beverages,0.79,0.28,0.034,1.66
+VGT,Male,50-59,Vegetables / fungi,0.37,0.23,0.012,1.7
+VGT,Male,60-69,Condiments,0.11,0.18,0.014,0.22
+VGT,Male,60-69,Dairy,0.19,0.15,0.014,0.2
+VGT,Male,60-69,Fats,0.06,0.2,0.014,0.1
+VGT,Male,60-69,Fish,0.0,0.0,0.0,0.0
+VGT,Male,60-69,Fruit,0.17,0.22,0.01,0.96
+VGT,Male,60-69,Grains / tubers,0.4,0.55,0.168,2.54
+VGT,Male,60-69,Legumes / nuts,0.32,0.71,0.05,1.08
+VGT,Male,60-69,Meat / eggs,0.05,0.07,0.01,0.32
+VGT,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+VGT,Male,60-69,Sweets / beverages,0.82,0.3,0.048,1.8
+VGT,Male,60-69,Vegetables / fungi,0.37,0.22,0.01,1.6
+VGT,Male,70+,Condiments,0.1,0.15,0.012,0.2
+VGT,Male,70+,Dairy,0.23,0.18,0.016,0.22
+VGT,Male,70+,Fats,0.06,0.17,0.012,0.08
+VGT,Male,70+,Fish,0.0,0.0,0.0,0.0
+VGT,Male,70+,Fruit,0.22,0.29,0.012,1.24
+VGT,Male,70+,Grains / tubers,0.39,0.53,0.162,2.46
+VGT,Male,70+,Legumes / nuts,0.3,0.67,0.046,0.96
+VGT,Male,70+,Meat / eggs,0.04,0.07,0.01,0.3
+VGT,Male,70+,Sugar,0.01,0.01,0.0,0.1
+VGT,Male,70+,Sweets / beverages,0.66,0.25,0.042,1.54
+VGT,Male,70+,Vegetables / fungi,0.35,0.2,0.01,1.46
+WSK,Female,20-29,Condiments,0.08,0.14,0.01,0.18
+WSK,Female,20-29,Dairy,0.2,0.16,0.014,0.2
+WSK,Female,20-29,Fats,0.06,0.17,0.012,0.08
+WSK,Female,20-29,Fish,0.26,0.01,0.002,0.06
+WSK,Female,20-29,Fruit,0.14,0.17,0.008,0.74
+WSK,Female,20-29,Grains / tubers,0.29,0.41,0.126,1.9
+WSK,Female,20-29,Legumes / nuts,0.08,0.18,0.012,0.24
+WSK,Female,20-29,Meat / eggs,0.47,0.45,0.046,1.54
+WSK,Female,20-29,Sugar,0.01,0.01,0.0,0.08
+WSK,Female,20-29,Sweets / beverages,0.33,0.1,0.01,0.72
+WSK,Female,20-29,Vegetables / fungi,0.17,0.1,0.004,0.68
+WSK,Female,30-39,Condiments,0.09,0.14,0.012,0.18
+WSK,Female,30-39,Dairy,0.17,0.14,0.012,0.18
+WSK,Female,30-39,Fats,0.06,0.17,0.012,0.08
+WSK,Female,30-39,Fish,0.29,0.01,0.002,0.04
+WSK,Female,30-39,Fruit,0.14,0.18,0.008,0.78
+WSK,Female,30-39,Grains / tubers,0.31,0.43,0.128,2.02
+WSK,Female,30-39,Legumes / nuts,0.07,0.18,0.012,0.26
+WSK,Female,30-39,Meat / eggs,0.4,0.37,0.04,1.38
+WSK,Female,30-39,Sugar,0.01,0.01,0.0,0.08
+WSK,Female,30-39,Sweets / beverages,0.42,0.13,0.012,0.9
+WSK,Female,30-39,Vegetables / fungi,0.18,0.1,0.004,0.74
+WSK,Female,40-49,Condiments,0.08,0.14,0.01,0.18
+WSK,Female,40-49,Dairy,0.2,0.16,0.014,0.2
+WSK,Female,40-49,Fats,0.06,0.17,0.012,0.08
+WSK,Female,40-49,Fish,0.3,0.01,0.002,0.06
+WSK,Female,40-49,Fruit,0.15,0.18,0.008,0.8
+WSK,Female,40-49,Grains / tubers,0.32,0.45,0.132,2.1
+WSK,Female,40-49,Legumes / nuts,0.08,0.19,0.014,0.3
+WSK,Female,40-49,Meat / eggs,0.49,0.43,0.048,1.66
+WSK,Female,40-49,Sugar,0.01,0.01,0.0,0.08
+WSK,Female,40-49,Sweets / beverages,0.47,0.14,0.014,0.96
+WSK,Female,40-49,Vegetables / fungi,0.2,0.1,0.004,0.74
+WSK,Female,50-59,Condiments,0.09,0.16,0.012,0.18
+WSK,Female,50-59,Dairy,0.21,0.17,0.014,0.22
+WSK,Female,50-59,Fats,0.05,0.17,0.012,0.08
+WSK,Female,50-59,Fish,0.34,0.01,0.002,0.06
+WSK,Female,50-59,Fruit,0.15,0.19,0.008,0.82
+WSK,Female,50-59,Grains / tubers,0.29,0.42,0.12,1.96
+WSK,Female,50-59,Legumes / nuts,0.09,0.21,0.014,0.32
+WSK,Female,50-59,Meat / eggs,0.36,0.35,0.038,1.28
+WSK,Female,50-59,Sugar,0.01,0.01,0.0,0.08
+WSK,Female,50-59,Sweets / beverages,0.56,0.18,0.018,1.22
+WSK,Female,50-59,Vegetables / fungi,0.19,0.1,0.004,0.72
+WSK,Female,60-69,Condiments,0.1,0.16,0.012,0.2
+WSK,Female,60-69,Dairy,0.23,0.18,0.016,0.24
+WSK,Female,60-69,Fats,0.05,0.16,0.01,0.08
+WSK,Female,60-69,Fish,0.43,0.01,0.002,0.08
+WSK,Female,60-69,Fruit,0.15,0.19,0.008,0.84
+WSK,Female,60-69,Grains / tubers,0.3,0.43,0.118,2.08
+WSK,Female,60-69,Legumes / nuts,0.11,0.26,0.018,0.4
+WSK,Female,60-69,Meat / eggs,0.34,0.3,0.034,1.2
+WSK,Female,60-69,Sugar,0.01,0.01,0.0,0.1
+WSK,Female,60-69,Sweets / beverages,0.55,0.18,0.018,1.24
+WSK,Female,60-69,Vegetables / fungi,0.24,0.12,0.006,0.84
+WSK,Female,70+,Condiments,0.08,0.14,0.012,0.18
+WSK,Female,70+,Dairy,0.23,0.18,0.016,0.22
+WSK,Female,70+,Fats,0.05,0.14,0.01,0.06
+WSK,Female,70+,Fish,0.45,0.02,0.002,0.1
+WSK,Female,70+,Fruit,0.15,0.19,0.008,0.8
+WSK,Female,70+,Grains / tubers,0.32,0.44,0.128,2.08
+WSK,Female,70+,Legumes / nuts,0.1,0.24,0.016,0.36
+WSK,Female,70+,Meat / eggs,0.27,0.25,0.028,0.98
+WSK,Female,70+,Sugar,0.01,0.01,0.0,0.1
+WSK,Female,70+,Sweets / beverages,0.46,0.15,0.016,1.08
+WSK,Female,70+,Vegetables / fungi,0.22,0.11,0.006,0.82
+WSK,Male,20-29,Condiments,0.11,0.21,0.016,0.22
+WSK,Male,20-29,Dairy,0.21,0.17,0.014,0.22
+WSK,Male,20-29,Fats,0.06,0.23,0.016,0.1
+WSK,Male,20-29,Fish,0.37,0.01,0.002,0.08
+WSK,Male,20-29,Fruit,0.18,0.23,0.01,0.94
+WSK,Male,20-29,Grains / tubers,0.45,0.61,0.2,2.74
+WSK,Male,20-29,Legumes / nuts,0.1,0.2,0.014,0.28
+WSK,Male,20-29,Meat / eggs,0.68,0.6,0.064,2.24
+WSK,Male,20-29,Sugar,0.01,0.01,0.0,0.08
+WSK,Male,20-29,Sweets / beverages,0.32,0.08,0.008,0.62
+WSK,Male,20-29,Vegetables / fungi,0.22,0.13,0.006,0.92
+WSK,Male,30-39,Condiments,0.1,0.17,0.012,0.22
+WSK,Male,30-39,Dairy,0.12,0.09,0.008,0.12
+WSK,Male,30-39,Fats,0.07,0.22,0.016,0.1
+WSK,Male,30-39,Fish,0.37,0.01,0.002,0.06
+WSK,Male,30-39,Fruit,0.2,0.22,0.012,0.94
+WSK,Male,30-39,Grains / tubers,0.43,0.58,0.188,2.58
+WSK,Male,30-39,Legumes / nuts,0.09,0.22,0.014,0.32
+WSK,Male,30-39,Meat / eggs,0.59,0.52,0.056,2.0
+WSK,Male,30-39,Sugar,0.01,0.01,0.0,0.08
+WSK,Male,30-39,Sweets / beverages,0.48,0.13,0.014,0.92
+WSK,Male,30-39,Vegetables / fungi,0.22,0.12,0.006,0.9
+WSK,Male,40-49,Condiments,0.1,0.17,0.014,0.2
+WSK,Male,40-49,Dairy,0.16,0.13,0.01,0.16
+WSK,Male,40-49,Fats,0.07,0.24,0.016,0.1
+WSK,Male,40-49,Fish,0.4,0.01,0.002,0.08
+WSK,Male,40-49,Fruit,0.19,0.24,0.01,1.06
+WSK,Male,40-49,Grains / tubers,0.42,0.58,0.186,2.6
+WSK,Male,40-49,Legumes / nuts,0.1,0.22,0.016,0.3
+WSK,Male,40-49,Meat / eggs,0.67,0.58,0.064,2.26
+WSK,Male,40-49,Sugar,0.01,0.01,0.0,0.08
+WSK,Male,40-49,Sweets / beverages,0.59,0.18,0.02,1.16
+WSK,Male,40-49,Vegetables / fungi,0.22,0.13,0.006,0.92
+WSK,Male,50-59,Condiments,0.1,0.18,0.014,0.2
+WSK,Male,50-59,Dairy,0.16,0.12,0.01,0.16
+WSK,Male,50-59,Fats,0.06,0.21,0.014,0.1
+WSK,Male,50-59,Fish,0.43,0.01,0.002,0.08
+WSK,Male,50-59,Fruit,0.19,0.25,0.012,1.1
+WSK,Male,50-59,Grains / tubers,0.42,0.57,0.182,2.58
+WSK,Male,50-59,Legumes / nuts,0.12,0.26,0.018,0.38
+WSK,Male,50-59,Meat / eggs,0.58,0.49,0.054,1.9
+WSK,Male,50-59,Sugar,0.01,0.01,0.0,0.08
+WSK,Male,50-59,Sweets / beverages,0.66,0.21,0.026,1.34
+WSK,Male,50-59,Vegetables / fungi,0.23,0.13,0.006,0.94
+WSK,Male,60-69,Condiments,0.11,0.18,0.014,0.22
+WSK,Male,60-69,Dairy,0.19,0.15,0.014,0.2
+WSK,Male,60-69,Fats,0.06,0.2,0.014,0.1
+WSK,Male,60-69,Fish,0.52,0.01,0.002,0.1
+WSK,Male,60-69,Fruit,0.18,0.24,0.01,1.06
+WSK,Male,60-69,Grains / tubers,0.4,0.55,0.168,2.54
+WSK,Male,60-69,Legumes / nuts,0.12,0.27,0.018,0.42
+WSK,Male,60-69,Meat / eggs,0.45,0.4,0.044,1.54
+WSK,Male,60-69,Sugar,0.01,0.01,0.0,0.1
+WSK,Male,60-69,Sweets / beverages,0.74,0.26,0.04,1.6
+WSK,Male,60-69,Vegetables / fungi,0.25,0.13,0.006,0.94
+WSK,Male,70+,Condiments,0.1,0.15,0.012,0.2
+WSK,Male,70+,Dairy,0.23,0.18,0.016,0.22
+WSK,Male,70+,Fats,0.05,0.17,0.012,0.08
+WSK,Male,70+,Fish,0.54,0.02,0.002,0.1
+WSK,Male,70+,Fruit,0.17,0.22,0.01,0.96
+WSK,Male,70+,Grains / tubers,0.39,0.53,0.162,2.46
+WSK,Male,70+,Legumes / nuts,0.12,0.27,0.018,0.4
+WSK,Male,70+,Meat / eggs,0.34,0.31,0.034,1.2
+WSK,Male,70+,Sugar,0.01,0.01,0.0,0.1
+WSK,Male,70+,Sweets / beverages,0.65,0.25,0.04,1.52
+WSK,Male,70+,Vegetables / fungi,0.24,0.12,0.006,0.88

@@ -1,0 +1,8 @@
+indicator,source,value,units,population,note
+climate,Gebara et al. (2025),0.8259892110048688,kg CO2e per person per day,7794798739,"Mean food-sector reference from Gebara et al., Supplementary Data 4, cell G12"
+cropland,EAT–Lancet (2019),4.569256955662417,m² yr per person per day,7794798739,Global annual area converted to annual occupation and divided by 2020 population and 365 days
+cropland,Springmann et al. (2018),4.428664433949727,m² yr per person per day,7794798739,Global annual area converted to annual occupation and divided by 2020 population and 365 days
+water,EAT–Lancet (2019),0.8787032607043109,m³ per person per day,7794798739,Global annual consumptive use divided by 2020 population and 365 days
+water,Springmann et al. (2018),0.6959329824778142,m³ per person per day,7794798739,Global annual consumptive use divided by 2020 population and 365 days
+mineral_p,EAT–Lancet (2019),2.811850434253795,g P per person per day,7794798739,Global annual P application divided by 2020 population and 365 days
+mineral_p,Springmann et al. (2018),5.62370086850759,g P per person per day,7794798739,Global annual P application divided by 2020 population and 365 days

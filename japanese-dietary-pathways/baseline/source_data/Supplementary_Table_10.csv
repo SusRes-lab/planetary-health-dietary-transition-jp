@@ -1,0 +1,14 @@
+Age (years),Sex,Original (g P per person per day),Corrected (g P per person per day)
+20–29,Women,7.405,0.750
+20–29,Men,9.986,1.011
+30–39,Women,7.313,0.741
+30–39,Men,9.202,0.932
+40–49,Women,7.708,0.781
+40–49,Men,9.810,0.993
+50–59,Women,7.494,0.759
+50–59,Men,9.702,0.982
+60–69,Women,7.537,0.764
+60–69,Men,9.398,0.951
+≥70,Women,6.976,0.706
+≥70,Men,8.619,0.872
+Mean,All groups,8.429,0.853

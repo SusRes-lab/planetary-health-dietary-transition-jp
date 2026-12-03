@@ -1,0 +1,100 @@
+scenario,food_group,pct_of_baseline,metric
+Ani-25,Grains / tubers,0.0,cropland_m2yr
+Ani-25,Sugar,0.0,cropland_m2yr
+Ani-25,Legumes / nuts,8.1,cropland_m2yr
+Ani-25,Vegetables / fungi,1.8,cropland_m2yr
+Ani-25,Fruit,1.4,cropland_m2yr
+Ani-25,Fish,-0.1,cropland_m2yr
+Ani-25,Meat / eggs,-6.6,cropland_m2yr
+Ani-25,Dairy,-1.8,cropland_m2yr
+Ani-25,Fats,0.0,cropland_m2yr
+Ani-25,Sweets / beverages,0.0,cropland_m2yr
+Ani-25,Condiments,0.0,cropland_m2yr
+Ani-50,Grains / tubers,0.0,cropland_m2yr
+Ani-50,Sugar,0.0,cropland_m2yr
+Ani-50,Legumes / nuts,16.1,cropland_m2yr
+Ani-50,Vegetables / fungi,3.7,cropland_m2yr
+Ani-50,Fruit,2.8,cropland_m2yr
+Ani-50,Fish,-0.2,cropland_m2yr
+Ani-50,Meat / eggs,-13.1,cropland_m2yr
+Ani-50,Dairy,-3.6,cropland_m2yr
+Ani-50,Fats,0.0,cropland_m2yr
+Ani-50,Sweets / beverages,0.0,cropland_m2yr
+Ani-50,Condiments,0.0,cropland_m2yr
+Ani-75,Grains / tubers,0.0,cropland_m2yr
+Ani-75,Sugar,0.0,cropland_m2yr
+Ani-75,Legumes / nuts,24.2,cropland_m2yr
+Ani-75,Vegetables / fungi,5.5,cropland_m2yr
+Ani-75,Fruit,4.2,cropland_m2yr
+Ani-75,Fish,-0.4,cropland_m2yr
+Ani-75,Meat / eggs,-19.7,cropland_m2yr
+Ani-75,Dairy,-5.4,cropland_m2yr
+Ani-75,Fats,0.0,cropland_m2yr
+Ani-75,Sweets / beverages,0.0,cropland_m2yr
+Ani-75,Condiments,0.0,cropland_m2yr
+Ani-100,Grains / tubers,0.0,cropland_m2yr
+Ani-100,Sugar,0.0,cropland_m2yr
+Ani-100,Legumes / nuts,32.3,cropland_m2yr
+Ani-100,Vegetables / fungi,7.3,cropland_m2yr
+Ani-100,Fruit,5.6,cropland_m2yr
+Ani-100,Fish,-0.5,cropland_m2yr
+Ani-100,Meat / eggs,-26.2,cropland_m2yr
+Ani-100,Dairy,-7.2,cropland_m2yr
+Ani-100,Fats,0.0,cropland_m2yr
+Ani-100,Sweets / beverages,0.0,cropland_m2yr
+Ani-100,Condiments,0.0,cropland_m2yr
+PSC,Grains / tubers,0.0,cropland_m2yr
+PSC,Sugar,0.0,cropland_m2yr
+PSC,Legumes / nuts,16.3,cropland_m2yr
+PSC,Vegetables / fungi,3.8,cropland_m2yr
+PSC,Fruit,2.7,cropland_m2yr
+PSC,Fish,0.0,cropland_m2yr
+PSC,Meat / eggs,-23.2,cropland_m2yr
+PSC,Dairy,0.0,cropland_m2yr
+PSC,Fats,0.0,cropland_m2yr
+PSC,Sweets / beverages,0.0,cropland_m2yr
+PSC,Condiments,0.0,cropland_m2yr
+VGT,Grains / tubers,0.0,cropland_m2yr
+VGT,Sugar,0.0,cropland_m2yr
+VGT,Legumes / nuts,22.7,cropland_m2yr
+VGT,Vegetables / fungi,5.2,cropland_m2yr
+VGT,Fruit,3.9,cropland_m2yr
+VGT,Fish,-0.5,cropland_m2yr
+VGT,Meat / eggs,-23.2,cropland_m2yr
+VGT,Dairy,0.0,cropland_m2yr
+VGT,Fats,0.2,cropland_m2yr
+VGT,Sweets / beverages,0.0,cropland_m2yr
+VGT,Condiments,0.0,cropland_m2yr
+VGN,Grains / tubers,0.0,cropland_m2yr
+VGN,Sugar,0.0,cropland_m2yr
+VGN,Legumes / nuts,32.3,cropland_m2yr
+VGN,Vegetables / fungi,7.3,cropland_m2yr
+VGN,Fruit,5.6,cropland_m2yr
+VGN,Fish,-0.5,cropland_m2yr
+VGN,Meat / eggs,-26.2,cropland_m2yr
+VGN,Dairy,-7.2,cropland_m2yr
+VGN,Fats,2.2,cropland_m2yr
+VGN,Sweets / beverages,0.0,cropland_m2yr
+VGN,Condiments,-4.0,cropland_m2yr
+WSK,Grains / tubers,-0.1,cropland_m2yr
+WSK,Sugar,0.0,cropland_m2yr
+WSK,Legumes / nuts,3.3,cropland_m2yr
+WSK,Vegetables / fungi,0.8,cropland_m2yr
+WSK,Fruit,5.6,cropland_m2yr
+WSK,Fish,0.1,cropland_m2yr
+WSK,Meat / eggs,-6.4,cropland_m2yr
+WSK,Dairy,0.0,cropland_m2yr
+WSK,Fats,0.0,cropland_m2yr
+WSK,Sweets / beverages,-1.7,cropland_m2yr
+WSK,Condiments,0.0,cropland_m2yr
+Flex,Grains / tubers,-5.8,cropland_m2yr
+Flex,Sugar,0.0,cropland_m2yr
+Flex,Legumes / nuts,28.1,cropland_m2yr
+Flex,Vegetables / fungi,0.1,cropland_m2yr
+Flex,Fruit,4.6,cropland_m2yr
+Flex,Fish,0.0,cropland_m2yr
+Flex,Meat / eggs,-18.2,cropland_m2yr
+Flex,Dairy,0.0,cropland_m2yr
+Flex,Fats,0.4,cropland_m2yr
+Flex,Sweets / beverages,0.0,cropland_m2yr
+Flex,Condiments,0.0,cropland_m2yr

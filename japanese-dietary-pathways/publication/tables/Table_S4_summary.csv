@@ -1,0 +1,11 @@
+Dietary pathway,Mean NBS,Range across groups,Mean change from 2019 (points)
+2019 baseline,96.79,93.77–99.47,0.00
+25% less animal-source food (Ani-25),97.46,96.22–99.35,+0.67
+50% less animal-source food (Ani-50),96.63,95.21–98.23,−0.16
+75% less animal-source food (Ani-75),94.03,93.23–95.40,−2.77
+100% less animal-source food (Ani-100),91.09,90.56–91.38,−5.71
+Pescatarian (PSC),98.77,98.13–99.85,+1.98
+Lacto-ovo vegetarian (VGT),92.90,92.39–93.39,−3.89
+Vegan (VGN),91.04,90.50–91.33,−5.76
+Washoku-inspired (WSK),98.66,97.11–99.84,+1.87
+Flexitarian (Flex),98.56,97.80–100.00,+1.76

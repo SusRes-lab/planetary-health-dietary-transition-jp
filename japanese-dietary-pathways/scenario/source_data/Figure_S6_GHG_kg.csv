@@ -1,0 +1,100 @@
+scenario,food_group,pct_of_baseline,metric
+Ani-25,Grains / tubers,0.0,GHG_kg
+Ani-25,Sugar,0.0,GHG_kg
+Ani-25,Legumes / nuts,2.9,GHG_kg
+Ani-25,Vegetables / fungi,1.9,GHG_kg
+Ani-25,Fruit,0.9,GHG_kg
+Ani-25,Fish,-3.0,GHG_kg
+Ani-25,Meat / eggs,-6.7,GHG_kg
+Ani-25,Dairy,-1.8,GHG_kg
+Ani-25,Fats,0.0,GHG_kg
+Ani-25,Sweets / beverages,0.0,GHG_kg
+Ani-25,Condiments,0.0,GHG_kg
+Ani-50,Grains / tubers,0.0,GHG_kg
+Ani-50,Sugar,0.0,GHG_kg
+Ani-50,Legumes / nuts,5.9,GHG_kg
+Ani-50,Vegetables / fungi,3.9,GHG_kg
+Ani-50,Fruit,1.7,GHG_kg
+Ani-50,Fish,-6.0,GHG_kg
+Ani-50,Meat / eggs,-13.5,GHG_kg
+Ani-50,Dairy,-3.6,GHG_kg
+Ani-50,Fats,0.0,GHG_kg
+Ani-50,Sweets / beverages,0.0,GHG_kg
+Ani-50,Condiments,0.0,GHG_kg
+Ani-75,Grains / tubers,0.0,GHG_kg
+Ani-75,Sugar,0.0,GHG_kg
+Ani-75,Legumes / nuts,8.8,GHG_kg
+Ani-75,Vegetables / fungi,5.8,GHG_kg
+Ani-75,Fruit,2.6,GHG_kg
+Ani-75,Fish,-9.1,GHG_kg
+Ani-75,Meat / eggs,-20.2,GHG_kg
+Ani-75,Dairy,-5.4,GHG_kg
+Ani-75,Fats,0.0,GHG_kg
+Ani-75,Sweets / beverages,0.0,GHG_kg
+Ani-75,Condiments,0.0,GHG_kg
+Ani-100,Grains / tubers,0.0,GHG_kg
+Ani-100,Sugar,0.0,GHG_kg
+Ani-100,Legumes / nuts,11.7,GHG_kg
+Ani-100,Vegetables / fungi,7.7,GHG_kg
+Ani-100,Fruit,3.4,GHG_kg
+Ani-100,Fish,-12.1,GHG_kg
+Ani-100,Meat / eggs,-27.0,GHG_kg
+Ani-100,Dairy,-7.2,GHG_kg
+Ani-100,Fats,0.0,GHG_kg
+Ani-100,Sweets / beverages,0.0,GHG_kg
+Ani-100,Condiments,0.0,GHG_kg
+PSC,Grains / tubers,0.0,GHG_kg
+PSC,Sugar,0.0,GHG_kg
+PSC,Legumes / nuts,6.0,GHG_kg
+PSC,Vegetables / fungi,4.0,GHG_kg
+PSC,Fruit,1.6,GHG_kg
+PSC,Fish,0.0,GHG_kg
+PSC,Meat / eggs,-25.5,GHG_kg
+PSC,Dairy,0.0,GHG_kg
+PSC,Fats,0.0,GHG_kg
+PSC,Sweets / beverages,0.0,GHG_kg
+PSC,Condiments,0.0,GHG_kg
+VGT,Grains / tubers,0.0,GHG_kg
+VGT,Sugar,0.0,GHG_kg
+VGT,Legumes / nuts,8.3,GHG_kg
+VGT,Vegetables / fungi,5.5,GHG_kg
+VGT,Fruit,2.4,GHG_kg
+VGT,Fish,-12.1,GHG_kg
+VGT,Meat / eggs,-25.5,GHG_kg
+VGT,Dairy,0.0,GHG_kg
+VGT,Fats,0.0,GHG_kg
+VGT,Sweets / beverages,0.0,GHG_kg
+VGT,Condiments,0.0,GHG_kg
+VGN,Grains / tubers,0.0,GHG_kg
+VGN,Sugar,0.0,GHG_kg
+VGN,Legumes / nuts,11.7,GHG_kg
+VGN,Vegetables / fungi,7.7,GHG_kg
+VGN,Fruit,3.4,GHG_kg
+VGN,Fish,-12.1,GHG_kg
+VGN,Meat / eggs,-27.0,GHG_kg
+VGN,Dairy,-7.2,GHG_kg
+VGN,Fats,-0.3,GHG_kg
+VGN,Sweets / beverages,0.0,GHG_kg
+VGN,Condiments,-0.8,GHG_kg
+WSK,Grains / tubers,-0.1,GHG_kg
+WSK,Sugar,0.0,GHG_kg
+WSK,Legumes / nuts,1.2,GHG_kg
+WSK,Vegetables / fungi,0.8,GHG_kg
+WSK,Fruit,3.5,GHG_kg
+WSK,Fish,2.4,GHG_kg
+WSK,Meat / eggs,-9.5,GHG_kg
+WSK,Dairy,0.0,GHG_kg
+WSK,Fats,0.0,GHG_kg
+WSK,Sweets / beverages,-2.3,GHG_kg
+WSK,Condiments,0.0,GHG_kg
+Flex,Grains / tubers,-3.3,GHG_kg
+Flex,Sugar,0.0,GHG_kg
+Flex,Legumes / nuts,8.5,GHG_kg
+Flex,Vegetables / fungi,0.1,GHG_kg
+Flex,Fruit,2.8,GHG_kg
+Flex,Fish,0.0,GHG_kg
+Flex,Meat / eggs,-21.4,GHG_kg
+Flex,Dairy,0.0,GHG_kg
+Flex,Fats,0.1,GHG_kg
+Flex,Sweets / beverages,0.0,GHG_kg
+Flex,Condiments,0.0,GHG_kg

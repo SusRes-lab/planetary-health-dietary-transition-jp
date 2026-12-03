@@ -1,0 +1,1 @@
+SELECT id AS PROVIDER_ID, ref_id AS PROVIDER_UUID FROM tbl_processes ORDER BY id

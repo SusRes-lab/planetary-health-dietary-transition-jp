@@ -1,0 +1,49 @@
+case,sex,oldest_minus_youngest_points
+With vitamin A,Female,5.658376243504989
+With vitamin A,Male,5.493998004216792
+Without energy adjustment,Female,12.073163984503438
+Without energy adjustment,Male,8.668132640737213
+Omit Protein,Female,5.970867874269871
+Omit Protein,Male,5.035673853875906
+Omit Dietary fiber,Female,5.911266660572423
+Omit Dietary fiber,Male,5.035673853875906
+Omit Vitamin D,Female,4.300916321352048
+Omit Vitamin D,Male,3.970236706527004
+Omit Vitamin E,Female,5.970867874269871
+Omit Vitamin E,Male,5.035673853875906
+Omit Vitamin K,Female,5.970867874269871
+Omit Vitamin K,Male,5.035673853875906
+Omit Thiamin,Female,5.970867874269871
+Omit Thiamin,Male,5.035673853875906
+Omit Riboflavin,Female,5.901591138868284
+Omit Riboflavin,Male,4.49562296646387
+Omit Niacin equivalents,Female,5.970867874269871
+Omit Niacin equivalents,Male,5.035673853875906
+Omit Vitamin B6,Female,5.611325487744381
+Omit Vitamin B6,Male,4.476859171466131
+Omit Vitamin B12,Female,5.970867874269871
+Omit Vitamin B12,Male,5.035673853875906
+Omit Folate,Female,5.970867874269871
+Omit Folate,Male,5.035673853875906
+Omit Pantothenic acid,Female,5.970867874269871
+Omit Pantothenic acid,Male,5.035673853875906
+Omit Vitamin C,Female,4.7943244350476135
+Omit Vitamin C,Male,3.742444235254368
+Omit Potassium,Female,5.970867874269871
+Omit Potassium,Male,4.958090469014309
+Omit Calcium,Female,5.254280766858216
+Omit Calcium,Male,4.284079459985037
+Omit Magnesium,Female,5.214113123144472
+Omit Magnesium,Male,4.286710114544761
+Omit Phosphorus,Female,5.970867874269871
+Omit Phosphorus,Male,5.035673853875906
+Omit Iron,Female,4.80825718630156
+Omit Iron,Male,5.035673853875906
+Omit Zinc,Female,5.970867874269871
+Omit Zinc,Male,5.035673853875906
+Omit Copper,Female,5.970867874269871
+Omit Copper,Male,5.035673853875906
+Omit n-3 fatty acids,Female,5.970867874269871
+Omit n-3 fatty acids,Male,5.035673853875906
+Omit n-6 fatty acids,Female,5.970867874269871
+Omit n-6 fatty acids,Male,5.035673853875906

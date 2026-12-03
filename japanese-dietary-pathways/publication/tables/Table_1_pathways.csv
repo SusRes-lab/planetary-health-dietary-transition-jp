@@ -1,0 +1,11 @@
+Dietary pathway,Foods removed or limited,Replacement foods or intake targets
+Baseline,None (2019 mean intakes from the National Health and Nutrition Survey for 12 age–sex groups),None
+25% less animal-source food (Ani-25),Animal-source foods (codes 48–75) reduced by 25%,Two-thirds of the energy replaced by pulses and soy foods and one-third by vegetables and fruit
+50% less animal-source food (Ani-50),Animal-source foods reduced by 50%,As in Ani-25
+75% less animal-source food (Ani-75),Animal-source foods reduced by 75%,As in Ani-25
+100% less animal-source food (Ani-100),All animal-source foods in codes 48–75 removed,As in Ani-25
+Pescatarian (PSC),"Meat from land animals removed, with fish, eggs, and dairy retained",As in Ani-25
+Lacto-ovo vegetarian (VGT),"Meat and fish removed, with eggs and dairy retained","As in Ani-25, with animal fat replaced by vegetable oil"
+Vegan (VGN),"Meat, fish, eggs, and dairy removed","As in Ani-25, with animal fat, butter, and mayonnaise replaced by vegetable oil"
+Washoku-inspired (WSK),"Protein from beef, pork, and processed meat reduced by up to 6k g per person per day. Dairy intake held at baseline","Half of the replacement protein from fresh fish and half from soy foods. Minimum intakes of 350k g/person/day for vegetables and 200k g/person/day for whole fruit. The scaling factor k is the group’s observed daily energy intake divided by 2,200 kcal/day"
+Flexitarian (Flex),"Red meat, poultry, eggs, and dairy limited, with processed meat removed","Minimum intakes for pulses, nuts and seeds, vegetables, and fruit, scaled to energy intake"

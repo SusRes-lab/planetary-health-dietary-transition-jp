@@ -1,0 +1,100 @@
+scenario,food_group,pct_of_baseline,metric
+Ani-25,Grains / tubers,0.0,P_g
+Ani-25,Sugar,0.0,P_g
+Ani-25,Legumes / nuts,3.0,P_g
+Ani-25,Vegetables / fungi,3.6,P_g
+Ani-25,Fruit,1.6,P_g
+Ani-25,Fish,-0.2,P_g
+Ani-25,Meat / eggs,-7.3,P_g
+Ani-25,Dairy,-0.6,P_g
+Ani-25,Fats,0.0,P_g
+Ani-25,Sweets / beverages,0.0,P_g
+Ani-25,Condiments,0.0,P_g
+Ani-50,Grains / tubers,0.0,P_g
+Ani-50,Sugar,0.0,P_g
+Ani-50,Legumes / nuts,6.0,P_g
+Ani-50,Vegetables / fungi,7.2,P_g
+Ani-50,Fruit,3.3,P_g
+Ani-50,Fish,-0.4,P_g
+Ani-50,Meat / eggs,-14.6,P_g
+Ani-50,Dairy,-1.2,P_g
+Ani-50,Fats,0.0,P_g
+Ani-50,Sweets / beverages,0.0,P_g
+Ani-50,Condiments,0.0,P_g
+Ani-75,Grains / tubers,0.0,P_g
+Ani-75,Sugar,0.0,P_g
+Ani-75,Legumes / nuts,9.1,P_g
+Ani-75,Vegetables / fungi,10.8,P_g
+Ani-75,Fruit,4.9,P_g
+Ani-75,Fish,-0.5,P_g
+Ani-75,Meat / eggs,-22.0,P_g
+Ani-75,Dairy,-1.8,P_g
+Ani-75,Fats,0.0,P_g
+Ani-75,Sweets / beverages,0.0,P_g
+Ani-75,Condiments,0.0,P_g
+Ani-100,Grains / tubers,0.0,P_g
+Ani-100,Sugar,0.0,P_g
+Ani-100,Legumes / nuts,12.1,P_g
+Ani-100,Vegetables / fungi,14.4,P_g
+Ani-100,Fruit,6.5,P_g
+Ani-100,Fish,-0.7,P_g
+Ani-100,Meat / eggs,-29.3,P_g
+Ani-100,Dairy,-2.5,P_g
+Ani-100,Fats,0.0,P_g
+Ani-100,Sweets / beverages,0.0,P_g
+Ani-100,Condiments,0.0,P_g
+PSC,Grains / tubers,0.0,P_g
+PSC,Sugar,0.0,P_g
+PSC,Legumes / nuts,6.1,P_g
+PSC,Vegetables / fungi,7.5,P_g
+PSC,Fruit,3.1,P_g
+PSC,Fish,0.0,P_g
+PSC,Meat / eggs,-25.7,P_g
+PSC,Dairy,0.0,P_g
+PSC,Fats,0.0,P_g
+PSC,Sweets / beverages,0.0,P_g
+PSC,Condiments,0.0,P_g
+VGT,Grains / tubers,0.0,P_g
+VGT,Sugar,0.0,P_g
+VGT,Legumes / nuts,8.5,P_g
+VGT,Vegetables / fungi,10.2,P_g
+VGT,Fruit,4.5,P_g
+VGT,Fish,-0.7,P_g
+VGT,Meat / eggs,-25.7,P_g
+VGT,Dairy,0.0,P_g
+VGT,Fats,0.0,P_g
+VGT,Sweets / beverages,0.0,P_g
+VGT,Condiments,0.0,P_g
+VGN,Grains / tubers,0.0,P_g
+VGN,Sugar,0.0,P_g
+VGN,Legumes / nuts,12.1,P_g
+VGN,Vegetables / fungi,14.4,P_g
+VGN,Fruit,6.5,P_g
+VGN,Fish,-0.7,P_g
+VGN,Meat / eggs,-29.3,P_g
+VGN,Dairy,-2.5,P_g
+VGN,Fats,0.0,P_g
+VGN,Sweets / beverages,0.0,P_g
+VGN,Condiments,-0.3,P_g
+WSK,Grains / tubers,-0.2,P_g
+WSK,Sugar,0.0,P_g
+WSK,Legumes / nuts,1.1,P_g
+WSK,Vegetables / fungi,1.5,P_g
+WSK,Fruit,6.6,P_g
+WSK,Fish,0.2,P_g
+WSK,Meat / eggs,-9.0,P_g
+WSK,Dairy,0.0,P_g
+WSK,Fats,0.0,P_g
+WSK,Sweets / beverages,-2.3,P_g
+WSK,Condiments,0.0,P_g
+Flex,Grains / tubers,-7.2,P_g
+Flex,Sugar,0.0,P_g
+Flex,Legumes / nuts,15.8,P_g
+Flex,Vegetables / fungi,0.3,P_g
+Flex,Fruit,5.3,P_g
+Flex,Fish,0.0,P_g
+Flex,Meat / eggs,-22.6,P_g
+Flex,Dairy,0.0,P_g
+Flex,Fats,0.0,P_g
+Flex,Sweets / beverages,0.0,P_g
+Flex,Condiments,0.0,P_g

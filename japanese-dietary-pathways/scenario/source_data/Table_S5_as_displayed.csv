@@ -1,0 +1,35 @@
+scenario,main_scenario,rule,fruit_vegetables_g,pulses_soy_g,fish_shellfish_g,CHD,Stroke,Colorectal cancer,Type 2 diabetes,dNBS,GHG_kg_pct,cropland_m2yr_pct,bluewater_m3_pct,P_g_pct,delta_JPY
+2019,2019,2019 baseline,318,60,63,,,,,,,,,,
+Ani-25,Ani-25,"2/3 pulses and soy, 1/3 vegetables and fruit (main)",447,133,47,3.8,5.3,3.8,2.4,+0.67,−5.8,+2.8,−1.5,+0.1,+8.2
+Ani-25_legacy_75,Ani-25,"75% pulses and soy, 25% vegetables and fruit",415,142,47,2.8,4.5,3.4,2.4,+0.59,−6.2,+3.0,−1.3,−0.8,−5.2
+Ani-25_equal_four,Ani-25,"Equal energy to grains, pulses, vegetables and fruit",495,87,47,5.4,6.0,4.9,2.4,+0.10,−5.9,+0.4,−1.4,+1.7,+21.1
+Ani-25_baseline_plant_mix,Ani-25,Baseline energy mix of these four pools,360,68,47,1.0,2.0,2.5,2.4,−1.37,−8.6,−3.5,+1.1,−2.5,−51.7
+Ani-50,Ani-50,"2/3 pulses and soy, 1/3 vegetables and fruit (main)",577,206,31,7.7,7.4,6.8,4.7,−0.16,−11.7,+5.7,−3.0,+0.3,+16.3
+Ani-50_legacy_75,Ani-50,"75% pulses and soy, 25% vegetables and fruit",512,224,31,5.5,6.4,6.0,4.7,−0.18,−12.3,+6.1,−2.5,−1.6,−10.3
+Ani-50_equal_four,Ani-50,"Equal energy to grains, pulses, vegetables and fruit",672,114,31,10.8,8.5,9.1,4.7,−1.01,−11.8,+0.8,−2.7,+3.3,+42.2
+Ani-50_baseline_plant_mix,Ani-50,Baseline energy mix of these four pools,402,75,31,1.7,3.7,4.7,4.7,−3.71,−17.2,−7.1,+2.1,−5.1,−103.4
+Ani-75,Ani-75,"2/3 pulses and soy, 1/3 vegetables and fruit (main)",707,279,16,11.4,8.7,9.4,6.9,−2.77,−17.5,+8.5,−4.5,+0.4,+24.4
+Ani-75_legacy_75,Ani-75,"75% pulses and soy, 25% vegetables and fruit",609,306,16,8.1,8.0,8.6,6.9,−2.77,−18.5,+9.1,−3.8,−2.4,−15.5
+Ani-75_equal_four,Ani-75,"Equal energy to grains, pulses, vegetables and fruit",849,142,16,15.6,10.3,11.4,6.9,−3.68,−17.7,+1.2,−4.0,+5.0,+63.4
+Ani-75_baseline_plant_mix,Ani-75,Baseline energy mix of these four pools,445,83,16,2.7,4.9,6.6,6.9,−8.07,−25.8,−10.6,+3.2,−7.7,−155.2
+Ani-100,Ani-100,"2/3 pulses and soy, 1/3 vegetables and fruit (main)",836,352,0,14.8,10.2,11.4,9.1,−5.71,−23.3,+11.3,−6.0,+0.6,+32.6
+Ani-100_legacy_75,Ani-100,"75% pulses and soy, 25% vegetables and fruit",707,388,0,10.9,8.7,10.8,9.1,−5.73,−24.7,+12.1,−5.1,−3.1,−20.6
+Ani-100_equal_four,Ani-100,"Equal energy to grains, pulses, vegetables and fruit",1026,169,0,16.5,11.1,13.0,9.1,−6.72,−23.5,+1.7,−5.4,+6.6,+84.5
+Ani-100_baseline_plant_mix,Ani-100,Baseline energy mix of these four pools,487,91,0,3.5,6.0,8.5,9.1,−14.08,−34.3,−14.2,+4.2,−10.2,−206.9
+PSC,PSC,Released meat energy to pulses and produce (main),583,207,63,14.8,7.5,13.9,9.1,+1.98,−13.8,−0.4,−8.0,−9.0,+38.8
+PSC_add_fish,PSC,Two-thirds of released meat energy to fish,583,60,170,26.7,7.5,13.9,9.1,+2.71,+0.8,−15.9,−15.1,−13.9,+221.4
+VGT,VGT,Main,683,265,0,10.1,8.4,14.9,9.1,−3.89,−21.4,+8.3,−4.5,−3.2,−25.8
+VGN,VGN,Main,836,352,0,14.8,10.2,11.4,9.1,−5.76,−24.4,+9.6,−7.0,+0.3,+29.9
+VGN_soy,VGN,Dairy energy replaced by plain soy drink,747,300,0,12.3,9.2,11.0,9.1,−5.97,−27.8,+5.7,−8.6,−4.1,−9.5
+VGN_soy_fort,VGN,Dairy energy replaced by fortified soy drink,747,300,0,12.3,9.2,11.0,9.1,−3.91,−27.8,+5.7,−8.6,−4.1,−9.5
+WSK,WSK,"Reported energy / 2,200 kcal; equal fish and soy protein exchange",465,89,76,10.1,5.7,9.6,4.0,+1.87,−4.1,+1.5,−3.7,−2.2,+49.3
+WSK_absolute,WSK,Unscaled absolute targets,529,93,78,12.8,6.9,11.0,4.6,+2.15,−4.1,+2.4,−4.4,−1.4,+73.5
+WSK_anchor2000,WSK,"Reported energy / 2,000 kcal",509,92,77,11.8,6.2,10.5,4.4,+2.05,−4.3,+2.1,−4.3,−1.7,+64.3
+WSK_fish,WSK,Absolute food targets; exchanged protein from fish only,529,60,93,15.4,6.9,11.1,4.6,+2.05,−2.1,−0.7,−5.6,−1.7,+105.8
+WSK_soy,WSK,Absolute food targets; exchanged protein from soy only,529,127,63,10.1,6.9,11.1,4.6,+1.85,−6.2,+5.5,−3.3,−1.0,+41.0
+WSK_salt7,WSK,Absolute food targets; main plus salt reduction,529,93,78,12.8,6.9,11.1,4.6,+1.98,−4.2,+2.1,−3.5,−1.4,+69.6
+Flex,Flex,"Pooled pulse target, Japanese soy/pulse mix (main)",408,216,63,9.3,4.2,13.2,8.2,+1.76,−13.3,+9.2,−12.7,−8.4,+10.8
+Flex split,Flex,Separate soy (25 g) and other pulse (50 g) targets,408,174,63,9.3,4.2,13.2,8.2,+1.26,−17.2,+0.8,−17.4,+3.9,+71.2
+Flex_S6_fixed,Flex,Targets not scaled to group energy,500,224,63,12.5,6.2,14.4,7.9,+1.70,−14.6,+8.3,−23.5,+12.1,+165.3
+Flex_fish_point,Flex,"Fish as a point value, not a minimum",408,216,22,3.6,4.2,13.2,8.2,−1.67,−20.1,+11.7,−9.2,−6.8,−74.8
+Flex_range,Flex,Japanese 2019 intake kept within the reference ranges,340,60,62,7.1,1.5,9.4,7.3,−1.71,−13.5,−3.0,−1.6,−11.5,−72.1

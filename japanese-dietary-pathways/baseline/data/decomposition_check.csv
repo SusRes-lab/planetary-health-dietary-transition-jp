@@ -1,0 +1,5 @@
+indicator,comparison,quantity_effect,composition_effect,total_difference
+Pfert,Young->Mid,0.7734,-0.1465,0.6268
+Pfert,Mid->Elderly,0.4934,-0.1342,0.3591
+GHG,Young->Mid,0.2659,-0.0007,0.2652
+GHG,Mid->Elderly,0.1692,-0.1151,0.0541
